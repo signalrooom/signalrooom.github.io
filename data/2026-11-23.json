@@ -1,0 +1,214 @@
+{
+  "date": "2026-11-23",
+  "headline": "Week-end creux côté levées : en Europe, seul Hoplite (5,5 M$, Dublin et San Francisco) tombe dans la fenêtre pour orchestrer les agents de code, pendant qu'Amazon s'approcherait d'un rachat de Decart à 7,5 Md$ et que DeepSeek lèverait environ 15 Md$.",
+  "summary": "Fenêtre du 20 au 23 novembre très calme : les récaps de la semaine confirment surtout la concentration du capital (Genesis AI pèse 87 % des 526 M€ levés par la French Tech). Le fil rouge du jour est la consolidation : les géants achètent des briques de modèles et d'inférence (Decart, Inception, Applied Compute, Taalas).",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "Ce qui se dessine",
+      "items": [
+        {
+          "title": "Les géants achètent la couche modèle et inférence",
+          "body": "Amazon serait proche d'un rachat de Decart (modèles vidéo temps réel, efficacité d'inférence) pour environ 7,5 Md$ selon The Information (22 nov.), après Palo Alto Networks sur Applied Compute à 4,5 Md$ (18 nov.), Nvidia proche d'Inception pour plus de 500 M$ (rapporté le 20 nov.) et AMD qui a finalisé Taalas (17 nov.). En dix jours, quatre acteurs établis paient pour des équipes qui rendent les modèles moins chers ou plus spécialisés. À creuser : les startups européennes d'optimisation d'inférence et de post-entraînement (ex. Daisytuner, Remanence, déjà vues ce mois-ci) ont désormais des comparables de sortie ; vérifier qui, en Seed ou Série A, pourrait devenir cible."
+        },
+        {
+          "title": "Agents de code : après les modèles, l'infrastructure d'exécution",
+          "body": "Hoplite (Dublin, San Francisco) lève 5,5 M$ le 20 nov. auprès des frères Collison pour faire tourner plusieurs agents de code en parallèle, huit jours après les 300 M$ de LangChain (12 nov.). Le même week-end, une étude relayée par The Decoder (22 nov.) montre que les agents de code bouclent moins d'une tâche sur dix dans un environnement de travail simulé. À creuser : orchestration, revue automatique, sandboxes et contrôle des coûts des agents de code ; quels éditeurs européens outillent les équipes dev (DevOps, QA, sécurité du code) plutôt que de construire l'agent lui-même."
+        },
+        {
+          "title": "Analystes financiers augmentés : la valorisation s'emballe",
+          "body": "Rogo serait proche de lever environ 350 M$ à 3,75 Md$ menés par Bessemer et General Catalyst (rapporté le 19 nov. via Bloomberg), deux jours après les 250 M$ de Model ML à 1,5 Md$ (17 nov.) et le tour de Perry AI sur le juridique du private equity (18 nov.). Rogo est passé de 41 à 77 M$ d'ARR entre juin et octobre. À creuser : les déclinaisons européennes plus étroites (due diligence mid-market, reporting LP, conformité AIFMD) qui restent dans des tickets Seed à Série B."
+        },
+        {
+          "title": "Le capital se concentre, l'amorçage se raréfie",
+          "body": "Maddyness compte 525,8 M€ levés par la French Tech cette semaine (21 nov.), dont 455 M€ pour le seul Genesis AI ; tech.eu recense plus de 6 Md€ en Europe (20 nov.), portés par les 5 Md$ d'Isomorphic Labs. Atomico rappelait le 18 nov. que les premiers tours avant Série A ont reculé de près de 30 % depuis 2021. À creuser : moins de concurrence sur les Seed et Séries A software hors IA générative, un argument pour sourcer tôt dans l'industrie et les services."
+        }
+      ]
+    },
+    {
+      "key": "eu",
+      "title": "Levées Europe",
+      "intro": "Fenêtre très maigre (vendredi 20 au lundi 23 novembre) : une seule levée software B2B européenne vérifiée. Archer (ex hackajob, 10 M$, Volition Capital) est exclue car Specter la date du 19 novembre.",
+      "items": [
+        {
+          "title": "Hoplite",
+          "amount": "5,5 M$ (≈ 4,7 M€)",
+          "stage": "Seed (non précisé)",
+          "country": "Irlande / États-Unis (Dublin, San Francisco)",
+          "investors": "John et Patrick Collison (lead), Relational Capital, Upside Ventures, Y Combinator, Paul Graham, Des Traynor",
+          "body": "Plateforme cloud pour lancer plusieurs agents de code (Claude Code, Codex…) en parallèle, chacun dans son espace de travail connecté à un dépôt GitHub ; fondée en 2026 par deux anciens de YC. Lien : LangChain (300 M$, 12 nov.) et Luminal (25 M$, 12 nov.) côté infrastructure des agents. Fit : infrastructure développeur et IA appliquée, mais siège en partie à San Francisco et tour de petite taille.",
+          "fit": false,
+          "url": "https://tech.eu/2026/11/20/ai-startup-founded-by-two-irish-yc-alumni-gets-backing-from-the-collison-brothers/",
+          "source": "Tech.eu",
+          "announced": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "key": "us",
+      "title": "Grosses levées US",
+      "intro": "Aucun gros tour US software ou IA confirmé dans la fenêtre : AI Funding Tracker ne relève aucun tour IA de plus de 2 M$ sur les 24 h au 21 nov. L'actualité passe par les discussions de méga-tours (Databricks) et par le rachat de startups de modèles ; la thèse dominante reste l'IA verticale pour la finance et les agents, qui commence à se répliquer en Europe.",
+      "items": [
+        {
+          "title": "Databricks (discussions)",
+          "amount": "Plusieurs milliards de dollars (valorisation évoquée ≈ 225 Md$)",
+          "stage": "Tour tardif, en discussion",
+          "country": "États-Unis (San Francisco)",
+          "body": "Plateforme data et IA. Selon le WSJ puis Reuters (21 nov.), Databricks est en discussions préliminaires pour lever plusieurs milliards ; rien n'est signé. Lien : la couche data reste la mieux valorisée du stack IA, ce qui soutient les comparables des éditeurs data européens.",
+          "url": "https://aifundingtracker.com/ai-funding-news-november-21-2026/",
+          "source": "AI Funding Tracker (WSJ, Reuters)",
+          "announced": "2026-11-21"
+        },
+        {
+          "title": "Crunchbase : les 10 plus gros tours US de la semaine",
+          "body": "Le récap publié le 20 nov. (tours du 14 au 20 nov.) est mené par Science (400 M$, neurotech), Model ML (250 M$), Noeri (110 M$, IA d'entreprise) et BrightAI (97 M$, IA physique) ; tous ont été annoncés avant la fenêtre. Utile pour lire la tendance : IA d'entreprise, IA physique et biotech dominent, le pur SaaS est absent.",
+          "url": "https://news.crunchbase.com/venture/biggest-startup-rounds-science-neurotech-model-ml-galvanize-therapeutics/",
+          "source": "Crunchbase News",
+          "announced": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & écosystème",
+      "items": [
+        {
+          "title": "Amazon proche d'un rachat de Decart pour environ 7,5 Md$",
+          "body": "The Information (22 nov., après un article du FT) rapporte qu'Amazon finalise l'acquisition de Decart, startup israélienne de modèles vidéo temps réel et d'optimisation d'inférence ; les discussions avaient fuité mi-octobre autour de 7 Md$. Un multiple d'environ 1,75x la valorisation de mai : les sorties par rachat stratégique dans l'IA se font vite et cher.",
+          "url": "https://www.theinformation.com/briefings/amazon-nearing-7-5-billion-purchase-decart",
+          "source": "The Information"
+        },
+        {
+          "title": "French Tech : 525,8 M€ en neuf tours, dont 455 M€ pour Genesis AI",
+          "body": "Le récap Maddyness du 21 nov. montre une semaine écrasée par la Série A de Genesis AI (robotique) ; hors ce tour, les huit autres levées totalisent environ 71 M€ (Remanence, HoloSolis, STRYX AI, MountAIn, Qluster, Previsia, Revio, Speeral). Ticket moyen affiché 58 M€, médiane bien plus basse.",
+          "url": "https://www.maddyness.com/2026/11/21/genesis-ai-propulse-les-levees-de-la-french-tech-a-526-millions-deuros-cette-semaine/",
+          "source": "Maddyness"
+        },
+        {
+          "title": "Europe : plus de 6 Md€ et 65 tours dans la semaine, EU Inc contesté",
+          "body": "Le récap tech.eu du 20 nov. compte plus de 65 tours pour plus de 6 Md€, dominés par Isomorphic Labs (5 Md$), et revient sur l'appel de l'écosystème à retirer et réécrire la proposition EU Inc ainsi que sur le fonds de 1 Md€ de Plural.",
+          "url": "https://tech.eu/2026/11/20/startup-ecosystem-calls-to-withdraw-and-re-table-eu-inc-proposal/",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "Allemagne : rétrospective de la semaine 47",
+          "body": "deutsche-startups.de (21 nov.) récapitule notamment le Série A+ de 27,2 M€ de Dcubed, la reprise de Deutsche Dienstrad par Green Mobility Holding et la première clôture de 26 M€ du second fonds d'adesso Ventures, ouvert aux investisseurs externes.",
+          "url": "https://deutsche-startups.de/2026/11/21/wochenrueckblick-47-2026",
+          "source": "deutsche-startups.de"
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "IA & software",
+      "items": [
+        {
+          "title": "DeepSeek lèverait environ 15 Md$ pour son second tour externe",
+          "body": "Selon Caixin (rapporté le 20 nov.), DeepSeek réunit environ 100 Md de yuans auprès de fonds liés à Tencent, CATL et d'opérateurs télécoms, en préparant une cotation sur le STAR Market. Pour un investisseur B2B : la pression à la baisse sur le prix des modèles ouverts va continuer, ce qui favorise les éditeurs applicatifs qui ne dépendent pas d'un seul fournisseur.",
+          "url": "https://aifundingtracker.com/ai-funding-news-november-20-2026/",
+          "source": "AI Funding Tracker (Caixin)"
+        },
+        {
+          "title": "Les agents de code échouent encore sur 9 tâches sur 10 en conditions réelles simulées",
+          "body": "Une étude relayée par The Decoder le 22 nov. mesure moins de 10 % de tâches menées à bout par des agents de code dans un environnement de travail simulé. Pour un investisseur : l'écart entre démo et production reste le marché des outils de supervision, de test et d'évaluation.",
+          "source": "The Decoder, via AI News Hub",
+          "url": "https://aienews.org/digest/2026-11-22/"
+        },
+        {
+          "title": "Signal bloque les captures d'écran face aux agents IA",
+          "body": "Signal restreint les captures d'écran mobiles (21 nov.) pour empêcher les agents qui « lisent » l'écran d'aspirer les conversations, quelques jours après les annonces d'Apple et Google sur des agents pilotant l'ordinateur. Pour le B2B : la sécurité et la gouvernance des agents qui utilisent les interfaces deviennent un sujet de conformité.",
+          "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "OpenRouter retire trois fournisseurs de son offre zéro rétention",
+          "body": "Annonce du 22 nov. après des constats d'exposition de prompts. Rappel utile en due diligence : les startups qui routent leurs appels via des agrégateurs doivent prouver où transitent les données clients.",
+          "url": "https://www.unite.ai/openrouter-cuts-three-providers-after-ai-prompt-exposure-findings/",
+          "source": "Unite.AI"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "À lire / écouter",
+      "items": [
+        {
+          "title": "Crunchbase : les 10 plus gros tours de la semaine",
+          "body": "Lecture rapide pour voir où va l'argent US (neurotech, IA financière, IA physique) et ce qui manque (le SaaS classique).",
+          "url": "https://news.crunchbase.com/venture/biggest-startup-rounds-science-neurotech-model-ml-galvanize-therapeutics/",
+          "source": "Crunchbase News"
+        },
+        {
+          "title": "TechCrunch : pourquoi les data centers cristallisent la colère contre la big tech",
+          "body": "Entretien autour du livre « Hyperscale » (22 nov.) : utile pour comprendre le risque politique et énergétique qui pèse sur la couche infrastructure de l'IA.",
+          "url": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Tech.eu : récap hebdomadaire et débat EU Inc",
+          "body": "Le point le plus complet sur la semaine européenne, avec le contexte de la proposition EU Inc qui touche directement les structures juridiques des startups.",
+          "url": "https://tech.eu/2026/11/20/startup-ecosystem-calls-to-withdraw-and-re-table-eu-inc-proposal/",
+          "source": "Tech.eu"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tech.eu : Hoplite, soutenu par les frères Collison (20 nov.)",
+      "url": "https://tech.eu/2026/11/20/ai-startup-founded-by-two-irish-yc-alumni-gets-backing-from-the-collison-brothers/"
+    },
+    {
+      "title": "Tech.eu : récap hebdomadaire et EU Inc (20 nov.)",
+      "url": "https://tech.eu/2026/11/20/startup-ecosystem-calls-to-withdraw-and-re-table-eu-inc-proposal/"
+    },
+    {
+      "title": "Maddyness : récap French Tech (21 nov.)",
+      "url": "https://www.maddyness.com/2026/11/21/genesis-ai-propulse-les-levees-de-la-french-tech-a-526-millions-deuros-cette-semaine/"
+    },
+    {
+      "title": "deutsche-startups.de : Wochenrückblick 47 (21 nov.)",
+      "url": "https://deutsche-startups.de/2026/11/21/wochenrueckblick-47-2026"
+    },
+    {
+      "title": "Crunchbase News : les 10 plus gros tours de la semaine (20 nov.)",
+      "url": "https://news.crunchbase.com/venture/biggest-startup-rounds-science-neurotech-model-ml-galvanize-therapeutics/"
+    },
+    {
+      "title": "AI Funding Tracker : 20 novembre",
+      "url": "https://aifundingtracker.com/ai-funding-news-november-20-2026/"
+    },
+    {
+      "title": "AI Funding Tracker : 21 novembre",
+      "url": "https://aifundingtracker.com/ai-funding-news-november-21-2026/"
+    },
+    {
+      "title": "The Information : Amazon proche du rachat de Decart",
+      "url": "https://www.theinformation.com/briefings/amazon-nearing-7-5-billion-purchase-decart"
+    },
+    {
+      "title": "Startup Researcher : Rogo vers 350 M$ à 3,75 Md$",
+      "url": "https://www.startupresearcher.com/news/rogo-nears-us-350-million-funding-at-us-3-75-billion-valuation"
+    },
+    {
+      "title": "FF News : Atomico State of European Tech 2026",
+      "url": "https://ffnews.com/news/new-data-europe-has-more-tech-founders-than-ever-but-fewer-early-stage-rounds-142b6289"
+    },
+    {
+      "title": "TechCrunch : Signal restreint les captures d'écran",
+      "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/"
+    },
+    {
+      "title": "TechCrunch : data centers et colère contre la big tech",
+      "url": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/"
+    },
+    {
+      "title": "Unite.AI : OpenRouter et la rétention zéro",
+      "url": "https://www.unite.ai/openrouter-cuts-three-providers-after-ai-prompt-exposure-findings/"
+    },
+    {
+      "title": "AI News Hub : digest du 22 novembre",
+      "url": "https://aienews.org/digest/2026-11-22/"
+    }
+  ]
+}
