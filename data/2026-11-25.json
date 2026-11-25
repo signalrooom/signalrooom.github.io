@@ -1,0 +1,299 @@
+{
+  "date": "2026-11-25",
+  "headline": "Le 24 novembre, VirtualBrain (Marseille, 4 M€) et Verra (5 M$) lèvent le même jour pour donner une mémoire IA aux cabinets de conseil, pendant que Zipher (53 M$) confie les workloads data à des agents et que Pliant ajoute plus de 200 M€ de dette pour ses paiements B2B.",
+  "summary": "Journée calme côté gros tours après le lundi Sierra et Marlowe, mais riche en signaux : les services professionnels (conseil, juridique des fonds, veille réglementaire) se dotent d'agents, et les agents passent de l'assistance à l'opération (data, infrastructures physiques).",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "Ce qui se dessine",
+      "items": [
+        {
+          "title": "La mémoire des cabinets de conseil devient un produit",
+          "body": "Le 24 nov., VirtualBrain (Marseille) lève 4 M€ pour sa plateforme IA dédiée aux cabinets de conseil, et le même jour Verra lève 5 M$ en seed (Kearny Jackson, a16z Speedrun) pour une couche de mémoire qui permet aux consultants de réutiliser les missions passées, déjà utilisée quotidiennement par plus de 90 % des consultants de Berkeley Research Group. Cela prolonge Model ML (250 M$, 17 nov.) et Rogo (rapporté le 19 nov.) sur les métiers de dossier de la finance. À creuser : les mêmes outils pour l'audit, l'expertise comptable et les cabinets d'avocats d'affaires en France et DACH ; question à poser : qui possède la donnée, le cabinet ou l'éditeur ?"
+        },
+        {
+          "title": "Juridique et réglementaire : troisième vague en une semaine",
+          "body": "Le 24 nov., ILS (Londres) lève 11 M$ en Série A (Aquiline et BlackFin) pour automatiser side letters et clauses MFN des fonds privés, et Reversa (Madrid) 750 k€ pour des agents de veille réglementaire. Cela suit Perry AI (fonds privés, 18 nov.), NABU (KYC, 17 nov.) puis Playbook (conformité pharma, 8 M€, 23 nov.), et Exein relie le même jour son agent Ray au Cyber Resilience Act. À creuser : les outils de mise en conformité CRA, DORA et AI Act pour les industriels et ETI européens, où la demande est réglementairement datée."
+        },
+        {
+          "title": "Les agents passent de l'assistance à l'exploitation",
+          "body": "Zipher (New York, Tel Aviv) lève 53 M$ le 24 nov. pour laisser des agents piloter les workloads data sur les clouds (Hertz annonce 25 à 40 % de calcul en moins), et Arken Labs (Berlin) se lance le même jour avec un OS agentique pour planifier, autoriser et acheter dans les projets d'infrastructure physique, soutenu par les fondateurs de n8n, Personio et FlixBus. Après les agents de code (Hoplite, 20 nov.), l'argent va aux agents qui opèrent des systèmes coûteux. À creuser : FinOps et DataOps agentiques européens, et logiciels pour gestionnaires de réseaux, BTP et collectivités."
+        },
+        {
+          "title": "Paiements B2B : la dette prend le relais de l'equity",
+          "body": "Pliant (Berlin) ajoute plus de 200 M€ de capacité de dette (Ascory Bank, Viola Credit) le 24 nov., trois semaines après sa Série C de 80 M$ (5 nov.) pour ouvrir ses rails de paiement aux agents IA ; le même jour Trustly boucle 60 M$ auprès de ses actionnaires existants après une baisse de revenus et 200 suppressions de postes. Le 24 nov. aussi, Meta lance son agent Muse au Royaume-Uni avec un portefeuille Link conçu par Stripe. À creuser : la couche d'autorisation et de contrôle des dépenses des agents en entreprise (qui valide, quel plafond, quelle piste d'audit)."
+        }
+      ]
+    },
+    {
+      "key": "eu",
+      "title": "Levées Europe",
+      "intro": "Fenêtre mince en Europe : peu de tours software B2B annoncés le 24 nov. et rien de notable dans la nuit.",
+      "items": [
+        {
+          "title": "VirtualBrain",
+          "amount": "4 M€ (4,4 M$ selon Specter)",
+          "stage": "Série A",
+          "country": "France (Marseille)",
+          "investors": "Odyssée Venture (lead), Sparking Capital, Óbuda Uni VC, Altaïr, Pragmatech Ventures, Paris Business Angels, Side Angels",
+          "body": "Plateforme IA sécurisée pour les cabinets de conseil, créée en 2023 : 50 déploiements dans une dizaine de pays européens, une vingtaine de salariés. Lien : même jour que Verra (5 M$) aux US sur la mémoire des cabinets. Fit : software B2B français, IA appliquée à la productivité des services, Série A de petite taille ; un dossier à suivre pour le prochain tour.",
+          "fit": true,
+          "url": "https://www.jaimelesstartups.fr/news/virtualbrain-levee-de-fonds-4-millions-euros/",
+          "source": "J'aime les startups",
+          "announced": "2026-11-24"
+        },
+        {
+          "title": "Arken Labs",
+          "amount": "Non communiqué (premier tour)",
+          "stage": "Seed",
+          "country": "Allemagne (Berlin)",
+          "investors": "Fondateurs de FlixBus, Jan Oberhauser (n8n), Hanno Renner (Personio), Nils Aldag (Sunfire)",
+          "body": "OS agentique pour les opérateurs d'infrastructures publiques et privées : planification, permis, achats, conduite de projet. Fondé en 2026 par Philipp Pausder (thermondo) et Tim Winter. Lien : signal agents opérateurs avec Zipher. Fit : software B2B DACH, digitalisation de l'industrie et des services, fondateur expérimenté ; stade très précoce.",
+          "fit": true,
+          "url": "https://tech.eu/2026/11/24/arken-labs-launches-to-bring-ai-driven-automation-to-physical-infrastructure/",
+          "source": "Tech.eu",
+          "announced": "2026-11-24"
+        },
+        {
+          "title": "Intelligent Legal Solutions (ProVision)",
+          "amount": "11 M$ (≈ 9,5 M€)",
+          "stage": "Série A",
+          "country": "Royaume-Uni (Londres)",
+          "investors": "Aquiline et BlackFin Capital Partners (co-leads), Chicago Ventures, The LegalTech Fund",
+          "body": "Automatisation des side letters et élections MFN des fonds privés pour avocats et GPs ; clients en Amérique du Nord, EMEA et APAC, jusqu'à des gestionnaires de plus de 300 Md$ d'encours ; ouverture d'un bureau US. Lien : Perry AI (18 nov.) sur le même problème. Fit : compliance et SaaS vertical européen, Série A ; investisseurs spécialistes de la finance.",
+          "fit": true,
+          "url": "https://tech.eu/2026/11/24/intelligent-legal-solutions-secures-11m-series-a-to-expand-provision-platform/",
+          "source": "Tech.eu",
+          "announced": "2026-11-24"
+        },
+        {
+          "title": "Reversa",
+          "amount": "750 k€",
+          "stage": "Pre-seed",
+          "country": "Espagne (Madrid)",
+          "investors": "Itnig (lead), cofondateurs de Jobandtalent, business angels (dont dirigeants de HappyRobot et Fuse Energy), Enisa, CDTI Neotec",
+          "body": "Agents IA de veille et d'analyse réglementaire multi-juridictions ; clients parmi l'Ibex 35, cabinets d'affaires publiques et d'avocats. Lien : signal juridique et réglementaire (Playbook, 23 nov.). Fit : compliance B2B, stade pre-seed.",
+          "url": "https://tech.eu/2026/11/24/reversa-raises-eur750k-to-automate-regulatory-processes-with-ai-agents/",
+          "source": "Tech.eu",
+          "announced": "2026-11-24"
+        },
+        {
+          "title": "Pliant",
+          "amount": "Plus de 200 M€ de dette",
+          "stage": "Dette",
+          "country": "Allemagne (Berlin)",
+          "investors": "Ascory Bank AG, Viola Credit",
+          "body": "Plateforme modulaire de paiements B2B (cartes, comptes, FX, gestion des dépenses) pour entreprises et agents IA, en trois opérations de dette après une Série C de 80 M$ le 5 nov. Lien : Payhawk (280 M$, 18 nov.). Fit : B2B DACH, mais fintech de croissance financée en dette, au-delà du Seed à Série B.",
+          "url": "https://tech.eu/2026/11/24/pliant-secures-over-eur200m-in-debt-financing-to-scale-european-payments-business/",
+          "source": "Tech.eu",
+          "announced": "2026-11-24"
+        },
+        {
+          "title": "Trustly",
+          "amount": "60 M$",
+          "stage": "Tour d'actionnaires existants",
+          "country": "Suède",
+          "investors": "Nordic Capital et Alfvén & Didrikson (en tête), fonds gérés par BlackRock",
+          "body": "Paiement de compte à compte (open banking) face à Visa et Mastercard ; tour de soutien après une baisse de revenus de plus de 50 M$ l'an dernier et environ 200 suppressions de postes en septembre. Fit : faible, fintech tardive en refinancement interne ; à lire comme un signal de marché.",
+          "url": "https://tech.eu/2026/11/24/trustly-completes-60m-funding-raise/",
+          "source": "Tech.eu",
+          "announced": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "key": "us",
+      "title": "Grosses levées US",
+      "intro": "Après les 1,75 Md$ de Sierra et 277 M$ de Marlowe (23 nov., déjà couverts), la fenêtre est plus calme. Le fil : des agents qui font le travail de profils chers (data engineers, consultants) et se vendent sur des économies mesurées, un argument qui arrivera vite chez les DSI européens.",
+      "items": [
+        {
+          "title": "Epochal",
+          "amount": "100 M$",
+          "stage": "Lancement",
+          "country": "États-Unis",
+          "investors": "Apport personnel du cofondateur Guodong Zhang (selon la synthèse Market News)",
+          "body": "Lancée par trois cofondateurs de xAI pour entraîner des modèles d'IA prédictifs (prévision d'événements). Détails du tour non vérifiés au-delà de la synthèse et du titre SiliconANGLE.",
+          "url": "https://siliconangle.com/2026/11/24/epochal-launches-with-100m-to-help-developers-train-predictive-ai-models/",
+          "source": "SiliconANGLE",
+          "announced": "2026-11-24"
+        },
+        {
+          "title": "Zipher",
+          "amount": "53 M$",
+          "stage": "Seed et Série A",
+          "country": "États-Unis / Israël (New York, Tel Aviv)",
+          "investors": "TLV Partners, Maor Investments, Glilot Capital Partners ; angels Tomer Shiran, Barr Moses, Lior Gavish",
+          "body": "Agents IA qui allouent ressources, frameworks et planification des workloads data sur AWS, Azure et GCP ; clients Fortune 500, 40 à 60 % de gains d'efficacité revendiqués, Hertz annonce 25 à 40 % de calcul en moins.",
+          "url": "https://siliconangle.com/2026/11/24/zipher-lands-53m-to-put-ai-agents-not-data-engineers-in-charge-of-data-workloads/",
+          "source": "SiliconANGLE",
+          "announced": "2026-11-24"
+        },
+        {
+          "title": "Verra",
+          "amount": "5 M$",
+          "stage": "Seed",
+          "country": "États-Unis",
+          "investors": "Kearny Jackson (lead), a16z Speedrun, Petra, investisseurs stratégiques",
+          "body": "Couche de mémoire pour cabinets de conseil, avec des agents qui tournent dans le cloud du client ; Berkeley Research Group et The Keystone Group clients. Lien : VirtualBrain le même jour en France.",
+          "url": "https://siliconangle.com/2026/11/24/verra-raises-5m-to-help-consulting-firms-forget-their-institutional-amnesia/",
+          "source": "SiliconANGLE",
+          "announced": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & écosystème",
+      "items": [
+        {
+          "title": "CommerzVentures lance un fonds IV de 50 M€ orienté amorçage",
+          "body": "Annoncé le 24 nov., ancré par Commerzbank : seed et début de Série A, IA pour les services financiers et secteurs voisins (supply chain, cybersécurité), Europe, Royaume-Uni et Suisse, environ 25 sociétés, premiers tickets début 2027. Un nouveau co-investisseur possible en amont des Séries A fintech et IA B2B en DACH.",
+          "url": "https://tech.eu/2026/11/24/commerzventures-launches-eur50m-fund-iv-targeting-early-stage-ai-and-fintech-startups/",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "Venture debt : Pliant illustre le relais dette après equity",
+          "body": "Plus de 200 M€ de dette (Ascory Bank, Viola Credit) le 24 nov., trois semaines après une Série C : pour les fintechs B2B à bilan, la croissance du volume se finance désormais en dette, ce qui réduit la dilution et rehausse la barre des tours equity suivants.",
+          "url": "https://tech.eu/2026/11/24/pliant-secures-over-eur200m-in-debt-financing-to-scale-european-payments-business/",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "Trustly : tour de soutien des actionnaires historiques",
+          "body": "60 M$ bouclés le 24 nov. auprès de Nordic Capital, Alfvén & Didrikson et BlackRock, après 40 M$ d'engagements annoncés en octobre et une restructuration. Exemple typique de scale-up fintech européenne financée en interne faute d'appétit externe.",
+          "url": "https://tech.eu/2026/11/24/trustly-completes-60m-funding-raise/",
+          "source": "Tech.eu"
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "IA & software",
+      "items": [
+        {
+          "title": "Anthropic enrichit MCP : Skills, tâches longues, Elicitation",
+          "body": "Mise à jour du Model Context Protocol rapportée le 25 nov. : les serveurs peuvent publier des « skills » (bêta), lancer des tâches asynchrones (GA) et demander une confirmation à l'utilisateur (Elicitation, GA), l'upload de fichiers arrivant en expérimental. Pourquoi ça compte : un SaaS B2B qui expose un serveur MCP soigné devient distribuable directement dans les assistants ; c'est une question à poser en due diligence.",
+          "url": "https://aiagentstore.ai/ai-agent-news/this-week",
+          "source": "AI Agent Store"
+        },
+        {
+          "title": "Meta lance son agent d'achat Muse au Royaume-Uni",
+          "body": "Lancement le 24 nov. avec des connecteurs Sainsbury's, Argos, M&S, easyJet et Trainline, achats validés par l'utilisateur et payés via un portefeuille Link conçu par Stripe. Pourquoi ça compte : le commerce agentique arrive en Europe ; les éditeurs B2B du retail (catalogue, pricing, paiement) doivent devenir « lisibles » par les agents.",
+          "url": "https://aiagentstore.ai/ai-agent-news/this-week",
+          "source": "AI Agent Store"
+        },
+        {
+          "title": "Exein ajoute un agent IA qui priorise les failles firmware selon le CRA",
+          "body": "Lancé le 24 nov. dans Exein Analyzer, l'agent Ray répond aux questions sur les vulnérabilités firmware, priorise les correctifs et les rattache aux exigences du Cyber Resilience Act. Pourquoi ça compte : le CRA crée un marché daté pour la cybersécurité des produits industriels européens, où un scale-up italien valorisé 1,7 Md$ (sept.) prend de l'avance.",
+          "url": "https://siliconangle.com/2026/11/24/exein-launches-ray-ai-agent-to-show-manufacturers-which-firmware-weaknesses-to-fix-first/",
+          "source": "SiliconANGLE"
+        },
+        {
+          "title": "Google réduit le détournement d'agents de 48,7 % à 0,9 %",
+          "body": "Les « semantic governance policies » de Google, testées sur AgentDojo (24 nov.), font chuter le taux de réussite des attaques par détournement d'intention pour environ 2,6 points d'utilité perdue. Pourquoi ça compte : la sécurité des agents devient une brique standard des plateformes, ce qui resserre l'espace des startups qui ne font que du filtrage d'instructions.",
+          "url": "https://aiagentstore.ai/ai-agent-news/this-week",
+          "source": "AI Agent Store"
+        },
+        {
+          "title": "AWS publie Strands Decider v2, cinq modèles de décision ouverts",
+          "body": "Modèles de 2 à 31 Md de paramètres sous Apache 2.0, bâtis sur Gemma 4, pour les étapes de décision des agents (rapporté le 24 nov.). Pourquoi ça compte : des petits modèles ouverts spécialisés baissent le coût des workflows agentiques et facilitent le déploiement souverain chez les clients européens.",
+          "url": "https://thenewstack.io/aws-strands-decider-v2",
+          "source": "The New Stack"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "À lire / écouter",
+      "items": [
+        {
+          "title": "Stratechery : The Individual Exception (24 nov.)",
+          "body": "Le dernier article de Ben Thompson, au lendemain de son analyse d'Amazon et des agents : utile pour garder le cadre stratégique sur les plateformes en pleine semaine de M&A sur l'inférence.",
+          "url": "https://stratechery.com/2026/the-individual-exception/",
+          "source": "Stratechery"
+        },
+        {
+          "title": "20VC : Anj Midha, « Fire the Bankers » (23 nov.)",
+          "body": "Pourquoi la plupart des VCs ne survivraient pas à l'IA et pourquoi la couche inférence serait ininvestissable : à écouter en contrepoint du seed de 277 M$ de Marlowe.",
+          "url": "https://www.thetwentyminutevc.com/anjney-midha-2",
+          "source": "20VC"
+        },
+        {
+          "title": "Hervé Cuviliez : Market News du 25 novembre",
+          "body": "Synthèse quotidienne marchés, IA et spatial : retour de Jensen Huang, location de calcul par SpaceX, GPT-6 et la conception de protéines, rapprochement Tesla SpaceX.",
+          "url": "https://hervecuviliez.substack.com/p/market-news-wednesday-25-november",
+          "source": "Substack"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "J'aime les startups : VirtualBrain lève 4 M€",
+      "url": "https://www.jaimelesstartups.fr/news/virtualbrain-levee-de-fonds-4-millions-euros/"
+    },
+    {
+      "title": "Tech.eu : Arken Labs",
+      "url": "https://tech.eu/2026/11/24/arken-labs-launches-to-bring-ai-driven-automation-to-physical-infrastructure/"
+    },
+    {
+      "title": "Tech.eu : Intelligent Legal Solutions, Série A de 11 M$",
+      "url": "https://tech.eu/2026/11/24/intelligent-legal-solutions-secures-11m-series-a-to-expand-provision-platform/"
+    },
+    {
+      "title": "Tech.eu : Reversa lève 750 k€",
+      "url": "https://tech.eu/2026/11/24/reversa-raises-eur750k-to-automate-regulatory-processes-with-ai-agents/"
+    },
+    {
+      "title": "Tech.eu : Pliant, plus de 200 M€ de dette",
+      "url": "https://tech.eu/2026/11/24/pliant-secures-over-eur200m-in-debt-financing-to-scale-european-payments-business/"
+    },
+    {
+      "title": "Tech.eu : Trustly boucle 60 M$",
+      "url": "https://tech.eu/2026/11/24/trustly-completes-60m-funding-raise/"
+    },
+    {
+      "title": "Tech.eu : CommerzVentures Fund IV",
+      "url": "https://tech.eu/2026/11/24/commerzventures-launches-eur50m-fund-iv-targeting-early-stage-ai-and-fintech-startups/"
+    },
+    {
+      "title": "SiliconANGLE : Zipher lève 53 M$",
+      "url": "https://siliconangle.com/2026/11/24/zipher-lands-53m-to-put-ai-agents-not-data-engineers-in-charge-of-data-workloads/"
+    },
+    {
+      "title": "SiliconANGLE : Verra lève 5 M$",
+      "url": "https://siliconangle.com/2026/11/24/verra-raises-5m-to-help-consulting-firms-forget-their-institutional-amnesia/"
+    },
+    {
+      "title": "SiliconANGLE : Epochal",
+      "url": "https://siliconangle.com/2026/11/24/epochal-launches-with-100m-to-help-developers-train-predictive-ai-models/"
+    },
+    {
+      "title": "SiliconANGLE : Exein lance Ray",
+      "url": "https://siliconangle.com/2026/11/24/exein-launches-ray-ai-agent-to-show-manufacturers-which-firmware-weaknesses-to-fix-first/"
+    },
+    {
+      "title": "AI Funding Tracker : 24 novembre 2026",
+      "url": "https://aifundingtracker.com/ai-funding-news-november-24-2026/"
+    },
+    {
+      "title": "AI Agent Store : semaine du 24 novembre",
+      "url": "https://aiagentstore.ai/ai-agent-news/this-week"
+    },
+    {
+      "title": "The New Stack : AWS Strands Decider v2",
+      "url": "https://thenewstack.io/aws-strands-decider-v2"
+    },
+    {
+      "title": "Stratechery : The Individual Exception",
+      "url": "https://stratechery.com/2026/the-individual-exception/"
+    },
+    {
+      "title": "20VC : Anj Midha",
+      "url": "https://www.thetwentyminutevc.com/anjney-midha-2"
+    },
+    {
+      "title": "Hervé Cuviliez : Market News du 25 novembre",
+      "url": "https://hervecuviliez.substack.com/p/market-news-wednesday-25-november"
+    }
+  ]
+}
