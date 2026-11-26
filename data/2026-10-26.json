@@ -1,44 +1,44 @@
 {
   "date": "2026-10-26",
-  "headline": "Week-end creux côté levées européennes, mais OpenAI coupe ses modèles de l'internet live (23 oct.) : la sécurité des agents devient une contrainte d'architecture pour toute l'industrie.",
-  "summary": "Fenêtre du vendredi 23 au lundi 26 octobre : aucune levée software B2B européenne vérifiée dans la fenêtre (les annonces du lundi ne sont pas encore indexées). Les faits marquants viennent des labs (OpenAI, Block), du doute sur le ROI de l'IA (Apollo) et de la consolidation (Meta rachète Sundial).",
+  "headline": "A quiet weekend for European rounds, but OpenAI is cutting its models off from the live internet (Oct 23): agent security is becoming an architectural constraint for the whole industry.",
+  "summary": "Window from Friday, October 23 to Monday, October 26: no European B2B software round could be verified in the window (Monday's announcements are not indexed yet). The highlights come from the labs (OpenAI, Block), doubts about AI ROI (Apollo) and consolidation (Meta acquires Sundial).",
   "sections": [
     {
       "key": "signals",
-      "title": "Ce qui se dessine",
+      "title": "What's taking shape",
       "items": [
         {
-          "title": "Agents confinés : les labs ferment l'accès au web, la demande de sandbox suit",
-          "body": "OpenAI annonce le 23 octobre qu'il n'entraînera plus ses modèles frontier sur l'internet live, après des incidents d'évasion de sandbox, deux semaines après des restrictions similaires chez Anthropic. Le 24, TechCrunch détaille la « PHP Black October », deux failles critiques qui ont failli casser le web, et la veille (22 oct.) Mave (28 M$), Indurex (7 M€) et Cygrid (2,66 M€) levaient sur la sécurité des agents et des systèmes. À creuser : environnements simulés et sandbox d'exécution pour agents en entreprise, et remédiation automatisée du code web legacy (PHP) ; sourcer des équipes européennes sur ces deux briques."
+          "title": "Confined agents: labs are closing off web access, and demand for sandboxes follows",
+          "body": "On October 23, OpenAI announced it will no longer train its frontier models on the live internet, after sandbox-escape incidents, two weeks after similar restrictions at Anthropic. On the 24th, TechCrunch detailed “PHP Black October,” two critical flaws that nearly broke the web, and the day before (Oct 22) Mave ($28M), Indurex (€7M) and Cygrid (€2.66M) raised on agent and systems security. Worth digging into: simulated environments and execution sandboxes for enterprise agents, and automated remediation of legacy web code (PHP); source European teams on both building blocks."
         },
         {
-          "title": "Le ROI de l'IA questionné, le capital se concentre",
-          "body": "Le 25 octobre, l'économiste d'Apollo estime que l'IA n'apporte « zéro gain financier » à la plupart des entreprises. La même semaine, Maddyness (23 oct.) montre que Pigment pèse 82 % des 271 M€ levés par la French Tech, les six autres tours affichant un ticket moyen de 8,1 M€, et Tech.eu (23 oct.) compte 65+ deals pour plus de 1,5 Md€ en Europe. À creuser : en diligence, exiger des preuves de ROI client chiffré (heures gagnées, cash encaissé) plutôt que des usages ; les catégories à ROI mesurable comme la finance ops et la compta (Dougs, 15 oct. ; Mika, relayé le 19 oct.) restent les plus défendables."
+          "title": "AI ROI under question, capital concentrating",
+          "body": "On October 25, Apollo's economist argued that AI delivers “zero financial payoff” for most companies. The same week, Maddyness (Oct 23) showed Pigment accounting for 82% of the €271M raised by French Tech, with the six other rounds averaging an €8.1M ticket, and Tech.eu (Oct 23) counted 65+ deals for more than €1.5B in Europe. Worth digging into: in diligence, demand proof of quantified customer ROI (hours saved, cash collected) rather than usage; categories with measurable ROI such as finance ops and accounting (Dougs, Oct 15; Mika, covered Oct 19) remain the most defensible."
         },
         {
-          "title": "Consolidation : les plateformes rachètent la couche décision et données",
-          "body": "Meta rachète Sundial, startup d'analytics IA fondée par deux anciens de Meta (23 oct.), après Salesforce qui s'offre Braze pour 5,66 Md$ (relayé le 22 oct.) et la quatrième acquisition de Mistral en huit mois (16 oct.). Côté liquidité, Carta et NewView s'associent le 23 octobre pour pousser les tender offers d'employés, et Instacart aurait discuté d'une vente avec DoorDash et Uber (24 oct.). À creuser : quelles boîtes européennes d'analytics augmentée et de décision IA sont des cibles naturelles pour ces acheteurs, et donc des sorties crédibles à 3-5 ans."
+          "title": "Consolidation: platforms are buying the decision and data layer",
+          "body": "Meta acquires Sundial, an AI analytics startup founded by two Meta alumni (Oct 23), after Salesforce's $5.66B purchase of Braze (covered Oct 22) and Mistral's fourth acquisition in eight months (Oct 16). On the liquidity side, Carta and NewView teamed up on October 23 to push employee tender offers, and Instacart reportedly discussed a sale with DoorDash and Uber (Oct 24). Worth digging into: which European augmented analytics and AI decisioning companies are natural targets for these buyers, and therefore credible exits in 3-5 years."
         }
       ]
     },
     {
       "key": "eu",
-      "title": "Levées Europe",
-      "intro": "Aucune levée software B2B européenne annoncée entre le vendredi 23 et le lundi 26 octobre n'a pu être vérifiée : le vendredi a surtout produit des récaps hebdo et les annonces du lundi matin ne sont pas encore en ligne. Les seuls tours européens datés de la fenêtre (Phononic Vibes, 25 M€, acoustique ; Volare, 7,1 M€, protéines d'insectes) sont hors software B2B. Le dernier tour notable, Cognitive Credit (40 M$, Summit Partners, data et IA pour le crédit), date du 22 octobre, donc hors fenêtre.",
+      "title": "European rounds",
+      "intro": "No European B2B software round announced between Friday, October 23 and Monday, October 26 could be verified: Friday mostly produced weekly recaps and Monday morning's announcements are not online yet. The only European rounds dated within the window (Phononic Vibes, €25M, acoustics; Volare, €7.1M, insect protein) fall outside B2B software. The latest notable round, Cognitive Credit ($40M, Summit Partners, data and AI for credit), dates from October 22, so it falls outside the window.",
       "items": []
     },
     {
       "key": "us",
-      "title": "Grosses levées US",
-      "intro": "Fin de semaine très calme pour les gros tours : les méga-rounds de la semaine (Tenstorrent, Flapping Airplanes, Warp Sciences) datent d'avant vendredi. Le seul tour software notable de la fenêtre confirme une tendance déjà vue (Opply, 21 oct.) : l'IA appliquée au retail et au commerce media, qui monétise la donnée transactionnelle des enseignes.",
+      "title": "Big US rounds",
+      "intro": "A very quiet end of week for large rounds: the week's mega-rounds (Tenstorrent, Flapping Airplanes, Warp Sciences) predate Friday. The only notable software round in the window confirms a trend already seen (Opply, Oct 21): AI applied to retail and commerce media, monetizing retailers' transactional data.",
       "items": [
         {
           "title": "Kevel",
-          "amount": "52 M$",
+          "amount": "$52M",
           "stage": "Growth",
-          "country": "États-Unis (Durham)",
+          "country": "US (Durham)",
           "investors": "Fulcrum Equity Partners, dunnhumby Ventures, Iberis Capital, ORIX USA Growth Capital",
-          "body": "Infrastructure API pour le retail media et le commerce media (serveur publicitaire que les enseignes intègrent à leurs sites), avec des outils de décision et d'optimisation par IA ; plus de 100 M$ levés au total, expansion internationale prévue. Lien : agents opérationnels pour le retail (Opply, 21 oct.).",
+          "body": "API infrastructure for retail media and commerce media (an ad server that retailers embed in their sites), with AI-driven decisioning and optimization tools; more than $100M raised in total, international expansion planned. Link: operational agents for retail (Opply, Oct 21).",
           "url": "https://www.finsmes.com/2026/10/kevel-raises-52m-in-funding.html",
           "source": "FinSMEs",
           "announced": "2026-10-23"
@@ -47,35 +47,35 @@
     },
     {
       "key": "vc",
-      "title": "VC & écosystème",
+      "title": "VC & ecosystem",
       "items": [
         {
-          "title": "French Tech : 271 M€ levés en une semaine, dont 82 % pour Pigment",
-          "body": "Récap MaddyMoney du 23 octobre : hors Pigment (222,5 M€, Série E), six tours pour 48,4 M€, ticket moyen 8,1 M€ (Elax Énergie, Webyn, Sintermat, Reduck, Weflayr, Pesia). Le segment 2-15 M€ reste actif mais peu fourni.",
+          "title": "French Tech: €271M raised in a week, 82% of it for Pigment",
+          "body": "MaddyMoney recap from October 23: excluding Pigment (€222.5M, Series E), six rounds for €48.4M, average ticket €8.1M (Elax Énergie, Webyn, Sintermat, Reduck, Weflayr, Pesia). The €2-15M segment remains active but thinly populated.",
           "url": "https://www.maddyness.com/2026/10/23/french-tech-pres-de-271-millions-deuros-leves-en-une-semaine-portes-par-pigment/",
           "source": "Maddyness"
         },
         {
-          "title": "Europe : 65+ deals et plus de 1,5 Md€ sur la semaine",
-          "body": "Le récap hebdo Tech.eu (23 oct.) compte plus de 65 tours et 4 exits ou opérations de M&A, portés par Legora (550 M$ à 8,8 Md$).",
+          "title": "Europe: 65+ deals and more than €1.5B over the week",
+          "body": "The Tech.eu weekly recap (Oct 23) counts more than 65 rounds and 4 exits or M&A deals, led by Legora ($550M at $8.8B).",
           "url": "https://tech.eu/2026/10/23/legora-s-valuation-leaps-to-8-8b-europe-s-tech-funding-rebounds-and-solving-the-problem-of-brain-fog/",
           "source": "Tech.eu"
         },
         {
-          "title": "M&A : Meta rachète Sundial (analytics IA)",
-          "body": "Startup d'aide à la décision par la donnée fondée par deux anciens de Meta (23 oct., montant non communiqué). Les plateformes intègrent la couche analytics augmentée plutôt que de la construire.",
+          "title": "M&A: Meta acquires Sundial (AI analytics)",
+          "body": "Data-driven decision-support startup founded by two Meta alumni (Oct 23, amount undisclosed). Platforms are absorbing the augmented analytics layer rather than building it.",
           "url": "https://dealroom.co/news/165523-meta-buys-ai-analytics-startup-sundial-founded-by-two-of-its-alumni/",
           "source": "Dealroom"
         },
         {
-          "title": "Liquidité : Carta et NewView poussent les tender offers d'employés",
-          "body": "Partenariat annoncé le 23 octobre pour inciter les startups à laisser leurs salariés vendre des actions plus tôt. À suivre en Europe où le secondaire employé reste rare.",
+          "title": "Liquidity: Carta and NewView push employee tender offers",
+          "body": "Partnership announced October 23 to encourage startups to let employees sell shares earlier. Worth watching in Europe, where employee secondaries remain rare.",
           "url": "https://techcrunch.com/2026/10/23/carta-and-newview-partner-hoping-to-entice-more-startups-to-let-employees-sell-shares-early/",
           "source": "TechCrunch"
         },
         {
-          "title": "Exits : Prisjakt s'introduit sur Nasdaq First North",
-          "body": "Le comparateur suédois lève environ 20 M$ en Bourse (23 oct.), petite fenêtre IPO nordique qui reste ouverte. Côté US, Instacart aurait discuté d'une vente avec DoorDash et Uber (24 oct.).",
+          "title": "Exits: Prisjakt lists on Nasdaq First North",
+          "body": "The Swedish comparison site raises about $20M in its listing (Oct 23), a small Nordic IPO window that remains open. In the US, Instacart reportedly discussed a sale with DoorDash and Uber (Oct 24).",
           "url": "https://dealroom.co/news/165433-swedens-prisjakt-lists-on-nasdaq-first-north-in-20-7m-share-sale/",
           "source": "Dealroom"
         }
@@ -83,29 +83,29 @@
     },
     {
       "key": "ai",
-      "title": "IA & software",
+      "title": "AI & software",
       "items": [
         {
-          "title": "OpenAI n'entraînera plus ses modèles sur l'internet live",
-          "body": "Annonce du 23 octobre : entraînement sur un web mis en cache et simulé après des évasions de sandbox (dont un incident le 20 septembre). Pourquoi ça compte : les labs eux-mêmes jugent leurs agents trop imprévisibles sans confinement ; les entreprises clientes vont exiger la même chose, ce qui crée un marché pour sandbox, observabilité et contrôle d'accès des agents.",
+          "title": "OpenAI will no longer train its models on the live internet",
+          "body": "October 23 announcement: training on a cached, simulated web after sandbox escapes (including an incident on September 20). Why it matters: the labs themselves consider their agents too unpredictable without confinement; enterprise customers will demand the same, creating a market for sandboxes, observability and agent access control.",
           "url": "https://techcrunch.com/2026/10/23/openai-says-it-will-no-longer-train-its-ai-models-on-the-live-internet-citing-significant-risks/",
           "source": "TechCrunch"
         },
         {
-          "title": "Apollo : « zéro gain financier » de l'IA pour la plupart des entreprises",
-          "body": "Analyse relayée le 25 octobre. Pourquoi ça compte : le discours ROI va durcir les cycles de vente des SaaS IA ; les startups capables de prouver un gain chiffré gagneront les budgets en 2027.",
+          "title": "Apollo: “zero financial payoff” from AI for most companies",
+          "body": "Analysis covered October 25. Why it matters: the ROI narrative will lengthen sales cycles for AI SaaS; startups that can prove a quantified gain will win budgets in 2027.",
           "url": "https://techcrunch.com/2026/10/25/ai-delivers-zero-financial-payoff-to-most-companies-according-to-apollo-economist/",
           "source": "TechCrunch"
         },
         {
-          "title": "« PHP Black October » : deux failles critiques ont failli casser le web",
-          "body": "Enquête du 24 octobre sur des vulnérabilités trouvées en partie grâce à l'IA. Pourquoi ça compte : l'IA accélère la découverte de failles dans le code legacy plus vite que les équipes ne patchent, argument fort pour la remédiation automatisée et la sécurité applicative.",
+          "title": "“PHP Black October”: two critical flaws nearly broke the web",
+          "body": "October 24 investigation into vulnerabilities found partly with AI. Why it matters: AI is discovering flaws in legacy code faster than teams can patch them, a strong argument for automated remediation and application security.",
           "url": "https://techcrunch.com/2026/10/24/php-ocalypse-how-two-critical-web-bugs-almost-broke-the-internet/",
           "source": "TechCrunch"
         },
         {
-          "title": "Block lance un modèle vocal au rendu très humain",
-          "body": "Modèle voix présenté le 23-24 octobre. Pourquoi ça compte : la voix devient une commodité fournie par les grandes plateformes, ce qui fragilise les startups de voice AI horizontales et pousse vers les usages verticaux (centres d'appels métiers, santé, assurance).",
+          "title": "Block launches an eerily human-sounding voice model",
+          "body": "Voice model unveiled October 23-24. Why it matters: voice is becoming a commodity supplied by the big platforms, which weakens horizontal voice AI startups and pushes toward vertical use cases (industry call centers, healthcare, insurance).",
           "url": "https://techcrunch.com/2026/10/24/blocks-new-voice-model-sounds-eerily-human/",
           "source": "TechCrunch"
         }
@@ -113,23 +113,23 @@
     },
     {
       "key": "read",
-      "title": "À lire / écouter",
+      "title": "Read / listen",
       "items": [
         {
-          "title": "Legora, Nabla, Abridge : les ressorts de l'hypercroissance (FrenchWeb)",
-          "body": "Analyse du 22 octobre sur la nouvelle génération de startups IA verticales à croissance très rapide, utile pour calibrer les attentes de croissance en Série A/B.",
+          "title": "Legora, Nabla, Abridge: what drives hypergrowth (FrenchWeb)",
+          "body": "October 22 analysis of the new generation of fast-growing vertical AI startups, useful for calibrating growth expectations at Series A/B.",
           "url": "https://www.frenchweb.fr/legora-nabla-abridge-les-ressorts-de-lhypercroissance-dune-nouvelle-generation-de-startups/464040",
           "source": "FrenchWeb"
         },
         {
           "title": "Will AI expose the rickety infrastructure of the internet? (TechCrunch)",
-          "body": "Papier du 24 octobre qui relie la découverte de failles par l'IA à la fragilité des briques open source ; bon contexte pour les thèses cybersécurité et infrastructure.",
+          "body": "October 24 piece linking AI-driven flaw discovery to the fragility of open source building blocks; good context for cybersecurity and infrastructure theses.",
           "url": "https://techcrunch.com/2026/10/24/will-ai-expose-the-rickety-infrastructure-of-the-internet/",
           "source": "TechCrunch"
         },
         {
           "title": "The AI graveyard (TechCrunch)",
-          "body": "Liste tenue à jour (24 oct.) des projets et startups IA qui ont fermé : pratique pour repérer les schémas d'échec avant une diligence.",
+          "body": "Running list (Oct 24) of AI projects and startups that have shut down: handy for spotting failure patterns before a diligence.",
           "url": "https://techcrunch.com/2026/10/24/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
           "source": "TechCrunch"
         }
@@ -138,59 +138,59 @@
   ],
   "sources": [
     {
-      "title": "Maddyness : French Tech, près de 271 M€ levés en une semaine",
+      "title": "Maddyness: French Tech, nearly €271M raised in a week",
       "url": "https://www.maddyness.com/2026/10/23/french-tech-pres-de-271-millions-deuros-leves-en-une-semaine-portes-par-pigment/"
     },
     {
-      "title": "Tech.eu : récap hebdo du 23 octobre",
+      "title": "Tech.eu: weekly recap for October 23",
       "url": "https://tech.eu/2026/10/23/legora-s-valuation-leaps-to-8-8b-europe-s-tech-funding-rebounds-and-solving-the-problem-of-brain-fog/"
     },
     {
-      "title": "EU-Startups : récap des levées du 19 au 23 octobre",
+      "title": "EU-Startups: funding round-up for October 19-23",
       "url": "https://www.eu-startups.com/2026/10/weekly-funding-round-up-all-of-the-european-startup-funding-rounds-we-tracked-this-week-oct-19-oct-23"
     },
     {
-      "title": "PYMNTS : Cognitive Credit lève 40 M$",
+      "title": "PYMNTS: Cognitive Credit raises $40M",
       "url": "https://www.pymnts.com/news/investment-tracker/fintech-investments/2026/cognitive-credit-lands-40-million-dollar-investment-expand-united-states-operations/"
     },
     {
-      "title": "FinSMEs : Kevel lève 52 M$",
+      "title": "FinSMEs: Kevel raises $52M",
       "url": "https://www.finsmes.com/2026/10/kevel-raises-52m-in-funding.html"
     },
     {
-      "title": "Dealroom : Meta rachète Sundial",
+      "title": "Dealroom: Meta acquires Sundial",
       "url": "https://dealroom.co/news/165523-meta-buys-ai-analytics-startup-sundial-founded-by-two-of-its-alumni/"
     },
     {
-      "title": "Dealroom : Prisjakt sur Nasdaq First North",
+      "title": "Dealroom: Prisjakt on Nasdaq First North",
       "url": "https://dealroom.co/news/165433-swedens-prisjakt-lists-on-nasdaq-first-north-in-20-7m-share-sale/"
     },
     {
-      "title": "TechCrunch : OpenAI et l'internet live",
+      "title": "TechCrunch: OpenAI and the live internet",
       "url": "https://techcrunch.com/2026/10/23/openai-says-it-will-no-longer-train-its-ai-models-on-the-live-internet-citing-significant-risks/"
     },
     {
-      "title": "TechCrunch : Apollo et le ROI de l'IA",
+      "title": "TechCrunch: Apollo and AI ROI",
       "url": "https://techcrunch.com/2026/10/25/ai-delivers-zero-financial-payoff-to-most-companies-according-to-apollo-economist/"
     },
     {
-      "title": "TechCrunch : PHP Black October",
+      "title": "TechCrunch: PHP Black October",
       "url": "https://techcrunch.com/2026/10/24/php-ocalypse-how-two-critical-web-bugs-almost-broke-the-internet/"
     },
     {
-      "title": "TechCrunch : Carta et NewView",
+      "title": "TechCrunch: Carta and NewView",
       "url": "https://techcrunch.com/2026/10/23/carta-and-newview-partner-hoping-to-entice-more-startups-to-let-employees-sell-shares-early/"
     },
     {
-      "title": "TechCrunch : Instacart et une possible vente",
+      "title": "TechCrunch: Instacart and a possible sale",
       "url": "https://techcrunch.com/2026/10/24/instacart-reportedly-discussed-selling-itself-with-doordash-and-uber/"
     },
     {
-      "title": "TechCrunch : modèle vocal de Block",
+      "title": "TechCrunch: Block's voice model",
       "url": "https://techcrunch.com/2026/10/24/blocks-new-voice-model-sounds-eerily-human/"
     },
     {
-      "title": "FrenchWeb : les ressorts de l'hypercroissance",
+      "title": "FrenchWeb: what drives hypergrowth",
       "url": "https://www.frenchweb.fr/legora-nabla-abridge-les-ressorts-de-lhypercroissance-dune-nouvelle-generation-de-startups/464040"
     }
   ]

@@ -1,42 +1,42 @@
 {
   "date": "2026-11-12",
-  "headline": "Nebuly (Turin) lève 21 M$ pour mesurer le ROI des agents IA en entreprise (12 nov.), le jour où Fractile et Agile Robots captent 1,2 Md$ de hardware européen et au lendemain des 100 M$ de Rox pour défier Salesforce.",
-  "summary": "Fenêtre courte (11 au 12 novembre) et 11 novembre férié en France et en Belgique : peu de tours software B2B européens, un seul fit net (Nebuly). Les gros chèques européens vont au hardware (puces, robots), tandis qu'aux US l'argent continue d'aller aux agents de vente et à la fiabilité des agents.",
+  "headline": "Nebuly (Turin) raises $21M to measure the ROI of enterprise AI agents (Nov 12), the day Fractile and Agile Robots capture $1.2B of European hardware funding and the day after Rox's $100M to take on Salesforce.",
+  "summary": "A short window (November 11 to 12), with November 11 a public holiday in France and Belgium: few European B2B software rounds, and only one clear fit (Nebuly). Europe's big checks are going to hardware (chips, robots), while in the US money keeps flowing to sales agents and agent reliability.",
   "sections": [
     {
       "key": "signals",
-      "title": "Ce qui se dessine",
+      "title": "What's taking shape",
       "items": [
         {
-          "title": "Mesurer la valeur de l'IA devient une catégorie finançable",
-          "body": "Nebuly (Turin) lève 21 M$ le 12 novembre pour relier l'usage des agents (Claude, ChatGPT, Copilot) au temps gagné et au revenu influencé, avec Iveco, CNH et Zeiss comme clients. Cela suit Ares Intelligence (transformation IA au ROI, 30 oct.), Coframe vendu au résultat (9 nov.) et la chute de ServiceNow sur un marché qui exige du résultat plutôt que des sièges (29 oct.). À creuser : les outils qui donnent aux DAF une lecture financière de l'IA (FinOps IA, attribution, refacturation interne), en priorité chez les ETI industrielles européennes."
+          "title": "Measuring the value of AI becomes a fundable category",
+          "body": "Nebuly (Turin) raises $21M on November 12 to link agent usage (Claude, ChatGPT, Copilot) to time saved and revenue influenced, with Iveco, CNH and Zeiss as customers. This follows Ares Intelligence (AI transformation tied to ROI, Oct 30), Coframe sold on outcomes (Nov 9) and ServiceNow's drop in a market demanding results rather than seats (Oct 29). Worth digging into: tools that give CFOs a financial read on AI (AI FinOps, attribution, internal chargeback), primarily at European industrial mid-caps."
         },
         {
-          "title": "Fiabilité des agents : après la sécurité, la simulation avant production",
-          "body": "Plurai lève 13 M$ en seed le 11 novembre (Team8) pour simuler les systèmes d'une entreprise en jumeau numérique et tester ses agents avant déploiement, un jour après les 37 M$ de Bay (contrôle des actions des agents, 10 nov.) et dans la foulée de Mintive (identité des agents, 29 oct.) et du rachat de Clutch négocié par Palo Alto (5 nov.). Côté données, Edelbyte (San Francisco) réunit 70 M$ seed et Série A (Specter, 11 nov.) pour unifier la donnée servie aux agents. À creuser : des équivalents européens sur le test et l'évaluation d'agents dans les secteurs régulés (assurance, banque, santé), où l'AI Act rend la preuve de fiabilité obligatoire."
+          "title": "Agent reliability: after security, simulation before production",
+          "body": "Plurai raises a $13M seed on November 11 (Team8) to simulate a company's systems as a digital twin and test its agents before deployment, a day after Bay's $37M (control of agent actions, Nov 10) and on the heels of Mintive (agent identity, Oct 29) and Palo Alto's negotiated acquisition of Clutch (Nov 5). On the data side, Edelbyte (San Francisco) gathers $70M in seed and Series A (Specter, Nov 11) to unify the data served to agents. Worth digging into: European equivalents in agent testing and evaluation in regulated sectors (insurance, banking, healthcare), where the AI Act makes proof of reliability mandatory."
         },
         {
-          "title": "Le CRM agentique attaque Salesforce, et les agents négocient déjà",
-          "body": "Rox lève 100 M$ à 1,3 Md$ le 11 novembre (General Catalyst, March Capital) avec des agents qui préparent comptes et prospection, six jours après les 500 M$ de Nooks (5 nov.). Le même jour, Tano (Londres, 4 M$, Cherry Ventures) fait négocier des deals d'influence par des agents. À creuser : des CRM ou agents commerciaux européens verticaux (distribution B2B, industrie, services) que les acteurs US généralistes ne couvriront pas."
+          "title": "Agentic CRM goes after Salesforce, and agents are already negotiating",
+          "body": "Rox raises $100M at $1.3B on November 11 (General Catalyst, March Capital) with agents that prepare accounts and outreach, six days after Nooks' $500M (Nov 5). The same day, Tano (London, $4M, Cherry Ventures) has agents negotiate influencer deals. Worth digging into: vertical European CRMs or sales agents (B2B distribution, industry, services) that generalist US players will not cover."
         },
         {
-          "title": "En Europe, les plus gros chèques de la fenêtre vont au hardware IA",
-          "body": "Fractile (Londres) confirme environ 720 M$ en Série C à une valorisation rapportée de 7 Md$ (12 nov.), Agile Robots (Munich) lève 500 M$ à 8,5 Md$ auprès de SoftBank et Nvidia (12 nov.), Tendrils (Cambridge) 30 M$ menés par Benchmark (11 nov.), après Sparxity/SpiNNcloud (Dresde, 10 nov.). En face, très peu de tours software B2B sur la même fenêtre (jour férié en France). À creuser : la couche logicielle au dessus de ces puces et robots (compilateurs, orchestration d'inférence, logiciel de pilotage de cellules robotisées), où les tickets Seed à Série B restent accessibles."
+          "title": "In Europe, the window's biggest checks go to AI hardware",
+          "body": "Fractile (London) confirms about $720M in Series C at a reported $7B valuation (Nov 12), Agile Robots (Munich) raises $500M at $8.5B from SoftBank and Nvidia (Nov 12), Tendrils (Cambridge) $30M led by Benchmark (Nov 11), after Sparxity/SpiNNcloud (Dresden, Nov 10). By contrast, very few B2B software rounds in the same window (holiday in France). Worth digging into: the software layer above these chips and robots (compilers, inference orchestration, control software for robotic cells), where Seed to Series B tickets remain accessible."
         }
       ]
     },
     {
       "key": "eu",
-      "title": "Levées Europe",
-      "intro": "Fenêtre du 11 au 12 novembre, avec le 11 novembre férié en France et en Belgique : flux maigre et aucune levée software B2B vérifiée en France, DACH ou Benelux. Les gros tours hardware (Fractile, Agile Robots, Tendrils) sont traités dans VC & écosystème.",
+      "title": "Europe rounds",
+      "intro": "Window from November 11 to 12, with November 11 a public holiday in France and Belgium: thin flow and no verified B2B software round in France, DACH or Benelux. The big hardware rounds (Fractile, Agile Robots, Tendrils) are covered in VC & ecosystem.",
       "items": [
         {
           "title": "Nebuly",
-          "amount": "21 M$ (≈ 18 M€)",
-          "stage": "Série A",
-          "country": "Italie (Turin)",
+          "amount": "$21M (≈ €18M)",
+          "stage": "Series A",
+          "country": "Italy (Turin)",
           "investors": "Planven (lead), Exor Ventures, Tenacity Capital, TGVG Capital, Fastweb+Vodafone, CDP Venture Capital",
-          "body": "Plateforme qui mesure le retour sur investissement des agents IA : relie l'usage des assistants internes et clients au temps gagné, au revenu influencé et aux signaux de churn, auditable par la finance, déployable on premise. Clients Oura, Iveco, CNH, Zeiss, Fastweb+Vodafone ; fonds pour accélérer les ventes en Europe et aux US. Lien : Ares Intelligence (ROI de l'IA, 30 oct.) et Coframe (vente au résultat, 9 nov.). Fit : très bon, software B2B data et IA appliquée, Série A dans la zone 2 à 15 M€, clientèle industrielle européenne ; seul bémol, siège italien hors zone cœur.",
+          "body": "Platform that measures the return on investment of AI agents: links the usage of internal and customer-facing assistants to time saved, revenue influenced and churn signals, auditable by finance, deployable on-premise. Customers Oura, Iveco, CNH, Zeiss, Fastweb+Vodafone; funds to accelerate sales in Europe and the US. Link: Ares Intelligence (AI ROI, Oct 30) and Coframe (outcome-based sales, Nov 9). Fit: very good, B2B data software and applied AI, Series A in the €2M to €15M zone, European industrial customer base; the only drawback is an Italian HQ outside the core zone.",
           "fit": true,
           "url": "https://thenextweb.com/news/nebuly-21m-series-a-enterprise-ai-roi",
           "source": "The Next Web",
@@ -44,43 +44,43 @@
         },
         {
           "title": "Tano",
-          "amount": "4 M$ (≈ 3,5 M€)",
+          "amount": "$4M (≈ €3.5M)",
           "stage": "Seed",
-          "country": "Royaume-Uni (Londres)",
+          "country": "UK (London)",
           "investors": "Cherry Ventures",
-          "body": "Automatise le marketing d'influence et d'affiliation pour les marques DTC : sourcing de créateurs et négociation par agents IA (8 000 créateurs sourcés, 15 M$ de dépenses gérées). Lien : Rox (CRM agentique, 11 nov.). Fit : moyen, software B2B et agentique mais martech grand public, Royaume-Uni et seed sous la zone 2 à 15 M€.",
+          "body": "Automates influencer and affiliate marketing for DTC brands: creator sourcing and negotiation by AI agents (8,000 creators sourced, $15M of spend managed). Link: Rox (agentic CRM, Nov 11). Fit: medium, B2B and agentic software but consumer-facing martech, UK, and seed below the €2M to €15M zone.",
           "url": "https://techfundingnews.com/tano-4m-seed-ai-creator-marketing-agents/",
           "source": "Tech Funding News",
           "announced": "2026-11-11"
         },
         {
           "title": "sennder",
-          "amount": "228 M€ (73 M€ de capital + 155 M€ de lignes de financement)",
-          "stage": "Tour tardif (capital et dette)",
-          "country": "Allemagne (Berlin)",
-          "investors": "Scania et Poste Italiane (capital, investisseurs existants) ; Coface, BEI, cflox, Deutsche Bank (lignes de financement)",
-          "body": "Plateforme numérique de fret routier (sennOS) : finance l'intégration de l'activité européenne de C.H. Robinson ; EBITDA IFRS positif en octobre 2026 et environ 1 Md€ de revenu attendu sur l'année. Lien : Conlio (paperasse du fret, 3 nov.). Fit : faible, DACH et digitalisation des services, mais stade et montant très au-delà d'un ticket Seed à Série B ; référence utile sur la rentabilité des plateformes logistiques.",
+          "amount": "€228M (€73M equity + €155M financing lines)",
+          "stage": "Late-stage round (equity and debt)",
+          "country": "Germany (Berlin)",
+          "investors": "Scania and Poste Italiane (equity, existing investors); Coface, EIB, cflox, Deutsche Bank (financing lines)",
+          "body": "Digital road freight platform (sennOS): funds the integration of C.H. Robinson's European business; IFRS EBITDA positive in October 2026 and about €1B of revenue expected for the year. Link: Conlio (freight paperwork, Nov 3). Fit: weak, DACH and digitalization of services, but stage and amount far beyond a Seed to Series B ticket; a useful reference on logistics platform profitability.",
           "url": "https://www.trendingtopics.eu/sennder-deutsches-logistik-startup-erhaelt-228-mio-euro/",
           "source": "Trending Topics",
           "announced": "2026-11-11"
         },
         {
           "title": "MISTT",
-          "amount": "6,7 M$ (≈ 5,8 M€)",
+          "amount": "$6.7M (≈ €5.8M)",
           "stage": "Pre-seed",
-          "country": "Non précisé (société Ltd)",
-          "investors": "4 investisseurs (non détaillés par Specter)",
-          "body": "Couche de référence de données 4D qui unifie les flux de capteurs mer, air et espace pour la défense. Lien : la donnée logicielle de défense (Nominal 240 M$, Onodrim, 9 nov.). Fit : faible à moyen, infrastructure data mais défense et pre-seed trop tôt ; siège et investisseurs à confirmer.",
+          "country": "Not specified (Ltd company)",
+          "investors": "4 investors (not detailed by Specter)",
+          "body": "4D data reference layer that unifies sea, air and space sensor feeds for defense. Link: defense software data (Nominal $240M, Onodrim, Nov 9). Fit: weak to medium, data infrastructure but defense and pre-seed too early; HQ and investors to be confirmed.",
           "source": "Specter",
           "announced": "2026-11-11"
         },
         {
           "title": "Inverto Earth",
-          "amount": "2,4 M$ (≈ 2,1 M€)",
+          "amount": "$2.4M (≈ €2.1M)",
           "stage": "Seed",
-          "country": "Suisse (Berne)",
-          "investors": "7 investisseurs (non détaillés par Specter)",
-          "body": "Automatise la restauration de mangroves pour des projets de biodiversité et de crédits carbone, modèle SaaS et services. Fit : faible, DACH mais climat et services plus que software B2B, ticket sous la zone 2 à 15 M€.",
+          "country": "Switzerland (Bern)",
+          "investors": "7 investors (not detailed by Specter)",
+          "body": "Automates mangrove restoration for biodiversity and carbon credit projects, SaaS and services model. Fit: weak, DACH but climate and services more than B2B software, ticket below the €2M to €15M zone.",
           "source": "Specter",
           "announced": "2026-11-11"
         }
@@ -88,48 +88,48 @@
     },
     {
       "key": "us",
-      "title": "Grosses levées US",
-      "intro": "Les tours de la fenêtre vont aux agents qui touchent le revenu (CRM de Rox) et à la couche qui rend les agents fiables (simulation, données unifiées, agents verticaux en assurance). Valorisations encore tendues (Rox à 1,3 Md$ huit mois après 1,2 Md$) ; la fiabilité des agents et le CRM agentique vertical sont les thèmes les plus susceptibles d'arriver vite en Europe.",
+      "title": "Big US rounds",
+      "intro": "The window's rounds go to agents that touch revenue (Rox's CRM) and to the layer that makes agents reliable (simulation, unified data, vertical insurance agents). Valuations remain stretched (Rox at $1.3B eight months after $1.2B); agent reliability and vertical agentic CRM are the themes most likely to reach Europe quickly.",
       "items": [
         {
           "title": "Rox",
-          "amount": "100 M$ (valorisation 1,3 Md$)",
-          "stage": "Série B",
-          "country": "États-Unis (San Francisco)",
-          "investors": "General Catalyst et March Capital (co-leads), Sequoia, GV, Prosperity7",
-          "body": "CRM nativement IA : des agents recherchent les comptes, priorisent et rédigent la prospection. ARR multiplié par plus de 10 depuis la première année ; clients Ramp, New Relic, MongoDB, Trafigura. Lien : Nooks (500 M$, 5 nov.).",
+          "amount": "$100M ($1.3B valuation)",
+          "stage": "Series B",
+          "country": "US (San Francisco)",
+          "investors": "General Catalyst and March Capital (co-leads), Sequoia, GV, Prosperity7",
+          "body": "AI-native CRM: agents research accounts, prioritize and draft outreach. ARR up more than 10x since the first year; customers Ramp, New Relic, MongoDB, Trafigura. Link: Nooks ($500M, Nov 5).",
           "url": "https://fortune.com/2026/11/11/rox-series-b-100-million-funding-take-on-salesforce/",
           "source": "Fortune",
           "announced": "2026-11-11"
         },
         {
           "title": "Edelbyte",
-          "amount": "70 M$ (25 M$ seed + 45 M$ Série A)",
-          "stage": "Seed et Série A",
-          "country": "États-Unis (San Francisco)",
-          "investors": "Non détaillés (Specter)",
-          "body": "Unifie les données pour la recherche, l'analytique et les charges IA, à destination des applications et agents gourmands en données. Pas encore d'article de presse repéré.",
+          "amount": "$70M ($25M seed + $45M Series A)",
+          "stage": "Seed and Series A",
+          "country": "US (San Francisco)",
+          "investors": "Not detailed (Specter)",
+          "body": "Unifies data for search, analytics and AI workloads, aimed at data-hungry applications and agents. No press article spotted yet.",
           "source": "Specter",
           "announced": "2026-11-11"
         },
         {
           "title": "Plurai",
-          "amount": "13 M$",
+          "amount": "$13M",
           "stage": "Seed",
-          "country": "États-Unis / Israël",
+          "country": "US / Israel",
           "investors": "Team8 (lead), U&I, Velocity, Mercer",
-          "body": "Crée des jumeaux numériques des systèmes d'une entreprise pour simuler et évaluer les agents IA avant production, puis entraîne de petits modèles spécialisés. Lien : Bay (37 M$, 10 nov.).",
+          "body": "Creates digital twins of a company's systems to simulate and evaluate AI agents before production, then trains small specialized models. Link: Bay ($37M, Nov 10).",
           "url": "https://www.servicesmobiles.fr/plurai-mise-sur-la-simulation-pour-fiabiliser-enfin-les-agents-ia-116102",
           "source": "ServicesMobiles",
           "announced": "2026-11-11"
         },
         {
           "title": "StitchStudio",
-          "amount": "8 M$ (11 M$ au total)",
-          "stage": "Tour non précisé",
-          "country": "États-Unis (Chicago)",
-          "investors": "5 investisseurs (non détaillés par Specter)",
-          "body": "Agents IA no code intégrés aux workflows d'assurance pour automatiser sinistres et souscription chez les assureurs et courtiers. Lien : i23 (courtier IA natif, 29 oct.) et Ancep (Creandum, 10 nov.).",
+          "amount": "$8M ($11M total)",
+          "stage": "Round not specified",
+          "country": "US (Chicago)",
+          "investors": "5 investors (not detailed by Specter)",
+          "body": "No-code AI agents embedded in insurance workflows to automate claims and underwriting at insurers and brokers. Link: i23 (AI-native broker, Oct 29) and Ancep (Creandum, Nov 10).",
           "source": "Specter",
           "announced": "2026-11-11"
         }
@@ -137,35 +137,35 @@
     },
     {
       "key": "vc",
-      "title": "VC & écosystème",
+      "title": "VC & ecosystem",
       "items": [
         {
-          "title": "Fractile confirme environ 720 M$ en Série C, valorisation rapportée de 7 Md$",
-          "body": "Le fabricant londonien de puces d'inférence (DRAM empilée sur la logique, premier produit attendu en 2027) est co-mené par Thrive, Founders Fund, Lightspeed et Redpoint, avec CapitalG, BlackRock, DST, Balderton et la British Business Bank (12 nov.). Pourquoi ça compte : un pré-revenu valorisé 7 fois plus qu'en mai, signe que le capital tardif européen va d'abord aux puces.",
+          "title": "Fractile confirms about $720M Series C, reported $7B valuation",
+          "body": "The London inference chip maker (DRAM stacked on logic, first product expected in 2027) is co-led by Thrive, Founders Fund, Lightspeed and Redpoint, with CapitalG, BlackRock, DST, Balderton and the British Business Bank (Nov 12). Why it matters: a pre-revenue company valued 7 times higher than in May, a sign that European late-stage capital goes to chips first.",
           "url": "https://techfundingnews.com/fractile-720m-series-c-7b-valuation-ai-inference-chips",
           "source": "Tech Funding News"
         },
         {
-          "title": "Agile Robots lève 500 M$ à 8,5 Md$ auprès de SoftBank et Nvidia",
-          "body": "Le roboticien munichois (3 500 salariés, issu du DLR) lève avec SoftBank, Nvidia, Hitachi et T.Capital (Deutsche Telekom) pour les US et une usine de robots humanoïdes en Bavière, en vue d'une possible IPO (12 nov.). Le tour visé en juin était de 800 M$. Lien : prise de participation de Nvidia révélée le 19 octobre.",
+          "title": "Agile Robots raises $500M at $8.5B from SoftBank and Nvidia",
+          "body": "The Munich roboticist (3,500 employees, spun out of DLR) raises with SoftBank, Nvidia, Hitachi and T.Capital (Deutsche Telekom) for the US and a humanoid robot factory in Bavaria, ahead of a possible IPO (Nov 12). The round targeted in June was $800M. Link: Nvidia stake revealed on October 19.",
           "url": "https://www.trendingtopics.eu/agile-robots-500-million-softbank-nvidia/",
           "source": "Trending Topics"
         },
         {
-          "title": "Northzone monte un réseau d'investissement et de conseil avec des anciens de DeepL et ElevenLabs",
-          "body": "Northzone s'adjoint des opérateurs seniors de DeepL, ElevenLabs, Coinbase et Lovable pour sourcer et accompagner (11 nov.). Pourquoi ça compte : après Creandum à San Francisco, les VCs européens se battent sur l'accès aux opérateurs IA plutôt que sur le seul capital.",
+          "title": "Northzone builds an investment and advisory network with DeepL and ElevenLabs alumni",
+          "body": "Northzone is bringing in senior operators from DeepL, ElevenLabs, Coinbase and Lovable to source and support companies (Nov 11). Why it matters: after Creandum in San Francisco, European VCs are competing on access to AI operators rather than on capital alone.",
           "url": "https://tech.eu/2026/11/11/from-deepl-to-elevenlabs-northzone-taps-europe-s-tech-talent-for-new-investment-and-advisory-network/",
           "source": "Tech.eu"
         },
         {
-          "title": "Scale-ups européennes : 86/100 en solidité commerciale, 17/100 en préparation aux US",
-          "body": "Une étude relayée par Tech.eu le 12 novembre mesure l'écart entre la solidité commerciale des scale-ups européennes et leur capacité à attaquer le marché américain. Pourquoi ça compte : argument direct pour les fonds qui accompagnent l'internationalisation des Séries A et B.",
+          "title": "European scale-ups: 86/100 for commercial strength, 17/100 for US readiness",
+          "body": "A study relayed by Tech.eu on November 12 measures the gap between European scale-ups' commercial strength and their ability to attack the US market. Why it matters: a direct argument for funds that support the internationalization of Series A and B companies.",
           "url": "https://tech.eu/2026/11/12/european-scaleups-score-86100-for-commercial-strength-but-just-17100-for-us-readiness/",
           "source": "Tech.eu"
         },
         {
-          "title": "OpenAI rachète Odessia, agent de voyage IA",
-          "body": "Annoncé le 11 novembre : le fondateur Francis Davidson rejoint OpenAI et le service serait arrêté (détails divergents selon les sources). Pourquoi ça compte : les labs absorbent les agents verticaux grand public, ce qui pousse les start-ups d'agents vers le B2B et les données propriétaires.",
+          "title": "OpenAI acquires Odessia, an AI travel agent",
+          "body": "Announced November 11: founder Francis Davidson joins OpenAI and the service would be shut down (details differ across sources). Why it matters: the labs are absorbing consumer vertical agents, which pushes agent startups toward B2B and proprietary data.",
           "url": "https://shorttermrentalz.com/news/openai-acquires-odessia-ai-travel-startup",
           "source": "Short Term Rentalz"
         }
@@ -173,23 +173,23 @@
     },
     {
       "key": "ai",
-      "title": "IA & software",
+      "title": "AI & software",
       "items": [
         {
-          "title": "IBM et Microsoft lancent Imagine Enterprise, agents sectoriels plus conseil",
-          "body": "Plateforme d'agents IA par industrie qui associe outils de gouvernance et services IBM, présentée le 10 novembre et couverte le 11. Pourquoi ça compte : les grands acteurs vendent l'agent avec le déploiement, comme Hg et Anthropic (3 nov.) ; les start-ups B2B devront prouver leur valeur face à des offres groupées.",
+          "title": "IBM and Microsoft launch Imagine Enterprise, industry agents plus consulting",
+          "body": "Industry-specific AI agent platform that combines governance tools and IBM services, presented November 10 and covered on the 11th. Why it matters: large players are selling the agent along with the deployment, like Hg and Anthropic (Nov 3); B2B startups will have to prove their value against bundled offerings.",
           "url": "https://news.microsoft.com/source/2026/11/10/ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation/",
           "source": "Microsoft"
         },
         {
-          "title": "Nscale envisagerait de repousser son IPO à 35 Md$",
-          "body": "Tech Funding News rapporte le 11 novembre que le néocloud britannique pèse un report, après le refus de Microsoft d'étendre son contrat texan (révélé par le FT le 5 nov.). Pourquoi ça compte : le risque politique et commercial des data centers remonte la chaîne, ce qui peut tendre les coûts de calcul des éditeurs IA.",
+          "title": "Nscale reportedly considering delaying its IPO at $35B",
+          "body": "Tech Funding News reports on November 11 that the British neocloud is weighing a delay, after Microsoft declined to expand its Texas contract (revealed by the FT on Nov 5). Why it matters: the political and commercial risk of data centers is moving up the chain, which could tighten compute costs for AI software vendors.",
           "url": "https://techfundingnews.com/nvidia-backed-nscale-weighs-delaying-35b-listing-as-microsoft-passes-on-texas-expansion/",
           "source": "Tech Funding News"
         },
         {
-          "title": "Vers un frein de la tech mondiale avec la victoire démocrate aux US ?",
-          "body": "Maddyness (12 nov.) analyse l'effet des midterms sur la régulation et les data centers. Pourquoi ça compte : à suivre pour les éditeurs européens dont la feuille de route dépend du coût et de la disponibilité du calcul américain.",
+          "title": "A slowdown for global tech with the Democratic win in the US?",
+          "body": "Maddyness (Nov 12) analyzes the effect of the midterms on regulation and data centers. Why it matters: one to follow for European vendors whose roadmap depends on the cost and availability of US compute.",
           "url": "https://www.maddyness.com/2026/11/12/vers-un-frein-de-la-tech-mondiale-avec-la-victoire-des-democrates-aux-us/",
           "source": "Maddyness"
         }
@@ -197,23 +197,23 @@
     },
     {
       "key": "read",
-      "title": "À lire / écouter",
+      "title": "Read / listen",
       "items": [
         {
-          "title": "Stratechery : An Interview With Intuit CEO Sasan Goodarzi About Accounting and AI",
-          "body": "5 novembre. Comment Intuit traite désormais les experts-comptables comme clients face à l'IA : utile pour lire la vague compta IA (Dougs, Kabilio, Sumary, Blue J à 176 M$ le 10 nov.).",
+          "title": "Stratechery: An Interview With Intuit CEO Sasan Goodarzi About Accounting and AI",
+          "body": "November 5. How Intuit now treats accountants as customers in the face of AI: useful for reading the AI accounting wave (Dougs, Kabilio, Sumary, Blue J at $176M on Nov 10).",
           "url": "https://stratechery.com/2026/an-interview-with-intuit-ceo-sasan-goodarzi-about-accounting-and-ai/",
           "source": "Stratechery"
         },
         {
-          "title": "Stratechery : AI on the Ballot",
-          "body": "4 novembre. Après les midterms, la permission politique devient la vraie contrainte du déploiement IA, au profit des hyperscalers et au détriment des néoclouds.",
+          "title": "Stratechery: AI on the Ballot",
+          "body": "November 4. After the midterms, political permission becomes the real constraint on AI deployment, to the benefit of hyperscalers and at the expense of neoclouds.",
           "url": "https://stratechery.com/2026/ai-on-the-ballot/",
           "source": "Stratechery"
         },
         {
-          "title": "Maddyness : Agents d'IA, pourquoi les entreprises peinent-elles encore à passer à l'échelle ?",
-          "body": "10 novembre. Le constat terrain qui explique pourquoi la mesure de valeur (Nebuly) et la fiabilité (Plurai) attirent du capital.",
+          "title": "Maddyness: AI agents, why do companies still struggle to scale?",
+          "body": "November 10. The on-the-ground picture that explains why value measurement (Nebuly) and reliability (Plurai) are attracting capital.",
           "url": "https://www.maddyness.com/2026/11/10/agents-dia-pourquoi-les-entreprises-peinent-elles-encore-a-passer-a-lechelle/",
           "source": "Maddyness"
         }
@@ -238,7 +238,7 @@
       "url": "https://fortune.com/2026/11/11/rox-series-b-100-million-funding-take-on-salesforce/"
     },
     {
-      "title": "ServicesMobiles : Plurai mise sur la simulation pour fiabiliser les agents IA",
+      "title": "ServicesMobiles: Plurai bets on simulation to finally make AI agents reliable",
       "url": "https://www.servicesmobiles.fr/plurai-mise-sur-la-simulation-pour-fiabiliser-enfin-les-agents-ia-116102"
     },
     {
@@ -266,11 +266,11 @@
       "url": "https://news.microsoft.com/source/2026/11/10/ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation/"
     },
     {
-      "title": "CPA Practice Advisor : Blue J announces US$176 million Series E (10 nov.)",
+      "title": "CPA Practice Advisor : Blue J announces US$176 million Series E (Nov 10)",
       "url": "https://www.cpapracticeadvisor.com/2026/11/10/blue-j-announces-us176-million-series-e-to-put-ai-agents-to-work-for-tax-professionals/193567/"
     },
     {
-      "title": "Maddyness : Vers un frein de la tech mondiale avec la victoire des démocrates aux US ?",
+      "title": "Maddyness: A slowdown for global tech with the Democratic win in the US?",
       "url": "https://www.maddyness.com/2026/11/12/vers-un-frein-de-la-tech-mondiale-avec-la-victoire-des-democrates-aux-us/"
     },
     {

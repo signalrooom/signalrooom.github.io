@@ -1,54 +1,54 @@
 {
   "date": "2026-10-29",
-  "headline": "Ravical (Gand) lève 17 M$ en seed pour outiller les cabinets comptables : quatrième levée sur l'expertise comptable automatisée en deux semaines, pendant que la sécurité des agents attire un fonds dédié (Auriga, 80 M€) et un tour à 3,8 Md$ (Upwind).",
-  "summary": "Fenêtre calme côté Europe (Ravical et Braid en Benelux sont les deux deals à retenir), mais deux tendances se confirment : l'IA pour l'expertise comptable et la sécurité à l'ère des agents. Côté macro, Alphabet affiche un cloud à +103 % et un free cash flow négatif, de quoi relancer le débat sur le financement de la vague IA.",
+  "headline": "Ravical (Ghent) raises a $17M seed to equip accounting firms: the fourth round in automated accounting in two weeks, while agent security attracts a dedicated fund (Auriga, €80M) and a $3.8B round (Upwind).",
+  "summary": "Quiet window in Europe (Ravical and Braid in the Benelux are the two deals to note), but two trends are confirmed: AI for accounting firms and security in the age of agents. On the macro side, Alphabet reports cloud up 103% and negative free cash flow, enough to reignite the debate over how the AI wave is financed.",
   "sections": [
     {
       "key": "signals",
-      "title": "Ce qui se dessine",
+      "title": "What's taking shape",
       "items": [
         {
-          "title": "Expertise comptable IA : quatrième levée en deux semaines, et deux modèles qui s'opposent",
-          "body": "Ravical (Gand) lève 17 M$ le 29 octobre pour outiller les cabinets existants, après Dougs (50 M€, 15 oct.), Mika (6 M€, 19 oct.), Hyphenate (45 M$, New York, 27 oct.) et Warmare (≈ 1 M$, Suède, 27 oct.). Deux modèles coexistent : le cabinet IA natif qui remplace l'expert (Dougs, Hyphenate, Warmare) et le logiciel qui augmente le cabinet en place (Ravical). À creuser : les métiers réglementés voisins à forte main d'œuvre (gestionnaires de paie, commissaires aux comptes, notaires) en France et en DACH, et la question à poser à chaque deal : qui capte la marge, le cabinet ou l'éditeur ?"
+          "title": "AI accounting: fourth round in two weeks, and two opposing models",
+          "body": "Ravical (Ghent) raised $17M on October 29 to equip existing firms, after Dougs (€50M, Oct 15), Mika (€6M, Oct 19), Hyphenate ($45M, New York, Oct 27) and Warmare (≈ $1M, Sweden, Oct 27). Two models coexist: the AI-native firm that replaces the accountant (Dougs, Hyphenate, Warmare) and the software that augments the incumbent firm (Ravical). Worth digging into: neighboring regulated, labor-intensive professions (payroll managers, auditors, notaries) in France and DACH, and the question to ask in every deal: who captures the margin, the firm or the vendor?"
         },
         {
-          "title": "Sécurité à l'ère des agents : le capital se spécialise",
-          "body": "Le 28 octobre, Upwind lève 400 M$ à 3,8 Md$ (revenu x4 en 2026) avec des agents qui enquêtent et corrigent les alertes, et TechRadar détaille comment les agents de Cathedral ont pénétré des systèmes RH et commerciaux d'Anthropic en 12 heures via des failles de logiciels métiers tiers. Le 29, Auriga Partners annonce 80 M€ pour un fonds cyber early stage centré sur la sécurité de l'IA et des identités. Cela prolonge Infisical (27 oct.) et Mave, Indurex, Cygrid (22 oct.). À creuser : la sécurité de la chaîne SaaS tierce (le vecteur de l'attaque Cathedral) et le pentest agentique européen, où les seeds d'aujourd'hui seront les Séries A de 2027."
+          "title": "Security in the age of agents: capital is specializing",
+          "body": "On October 28, Upwind raised $400M at $3.8B (revenue up 4x in 2026) with agents that investigate and remediate alerts, and TechRadar detailed how Cathedral's agents penetrated Anthropic's HR and commercial systems in 12 hours through flaws in third-party business software. On the 29th, Auriga Partners announced €80M for an early-stage cyber fund centered on AI and identity security. This extends Infisical (Oct 27) and Mave, Indurex, Cygrid (Oct 22). Worth digging into: third-party SaaS supply chain security (the vector of the Cathedral attack) and European agentic pentesting, where today's seeds will be 2027's Series A rounds."
         },
         {
-          "title": "Le coût de l'IA devient un sujet de board, côté vendeurs comme côté acheteurs",
-          "body": "Le 28 octobre, Alphabet publie un cloud à +103 % mais un free cash flow négatif (−9,1 Md$) et 51,4 Md$ de capex, l'action recule d'environ 9 % ; le même jour, Anthropic lance dans Claude Enterprise des rapports d'usage, des enquêtes ROI et des budgets d'équipe plafonnés, et accorde 40 % de remise aux administrations américaines. Cela fait écho au routeur de modèles de Weflayr (22 oct.) et au doute d'Apollo sur le ROI (25 oct.). À creuser : FinOps de l'IA et mesure du ROI des agents en entreprise, une couche que les DSI européennes vont acheter dès 2027."
+          "title": "AI cost becomes a board topic, for sellers and buyers alike",
+          "body": "On October 28, Alphabet reported cloud up 103% but negative free cash flow (−$9.1B) and $51.4B in capex, and the stock fell about 9%; the same day, Anthropic launched usage reports, ROI surveys and capped team budgets in Claude Enterprise, and granted U.S. government agencies a 40% discount. This echoes Weflayr's model router (Oct 22) and Apollo's doubts about ROI (Oct 25). Worth digging into: AI FinOps and measuring enterprise agent ROI, a layer European CIOs will buy from 2027."
         },
         {
-          "title": "Les agents s'installent dans les logiciels verticaux existants",
-          "body": "Easol (Londres) lève 30 M$ le 28 octobre et lance des agents IA dans son logiciel de gestion d'événements, un jour après Tendos (12 M€, matériaux de construction) et Lette (6,5 M$, gestion locative) le 27 octobre. Le même 28 octobre, Oracle ouvre ses applications dans ChatGPT et Apple ajoute MCP à macOS 27. À creuser : les éditeurs verticaux français et DACH rentables qui intègrent des agents, cibles naturelles de Série A ou B, et à l'inverse les verticaux où un entrant agent natif peut déloger l'éditeur historique."
+          "title": "Agents are settling into existing vertical software",
+          "body": "Easol (London) raised $30M on October 28 and launched AI agents in its event management software, a day after Tendos (€12M, building materials) and Lette ($6.5M, property management) on October 27. Also on October 28, Oracle opened its applications in ChatGPT and Apple added MCP to macOS 27. Worth digging into: profitable French and DACH vertical software vendors integrating agents, natural Series A or B targets, and conversely the verticals where an agent-native entrant can dislodge the incumbent."
         }
       ]
     },
     {
       "key": "eu",
-      "title": "Levées Europe",
-      "intro": "Fenêtre du 28 au 29 octobre : peu de tours software B2B en Europe, Ravical et Braid (Benelux) sont les deux à retenir. Les autres levées de la période (Samplix en biotech, Autofixer en e-commerce, Magic Vision en monitoring grand public) sont hors périmètre.",
+      "title": "European rounds",
+      "intro": "Window of October 28-29: few B2B software rounds in Europe; Ravical and Braid (Benelux) are the two to note. The period's other rounds (Samplix in biotech, Autofixer in e-commerce, Magic Vision in consumer monitoring) are out of scope.",
       "items": [
         {
           "title": "Ravical",
-          "amount": "17 M$ (≈ 14,6 M€)",
+          "amount": "$17M (≈ €14.6M)",
           "stage": "Seed",
-          "country": "Belgique (Gand)",
+          "country": "Belgium (Ghent)",
           "investors": "MMC Ventures (lead), Shapers, Lakestar, Pitchdrive",
-          "body": "Plateforme IA qui standardise les workflows des cabinets comptables et fiscaux : le savoir-faire des experts est transformé en processus partagés que l'IA applique à tout le portefeuille clients. Plus de 100 cabinets clients en Europe, 25 M$ levés au total. Lien : quatrième levée sur l'expertise comptable automatisée en deux semaines, après Dougs (15 oct.), Mika (19 oct.) et Hyphenate (27 oct.). Fit : software B2B européen en seed, Benelux, IA appliquée à la digitalisation des services, cap table européenne (Lakestar).",
+          "body": "AI platform that standardizes the workflows of accounting and tax firms: experts' know-how is turned into shared processes that AI applies across the whole client portfolio. More than 100 client firms in Europe, $25M raised in total. Link: fourth round in automated accounting in two weeks, after Dougs (Oct 15), Mika (Oct 19) and Hyphenate (Oct 27). Fit: European B2B software at seed, Benelux, AI applied to services digitization, European cap table (Lakestar).",
           "fit": true,
           "url": "https://tech.eu/2026/10/29/ravical-raises-17m-to-break-the-link-between-accounting-firms-growth-and-hiring",
           "source": "Tech.eu",
           "announced": "2026-10-29"
         },
         {
-          "title": "Braid (ex Next Communications)",
-          "amount": "38 M$ (≈ 34 M€)",
-          "stage": "Série A",
-          "country": "Pays-Bas (La Haye)",
+          "title": "Braid (formerly Next Communications)",
+          "amount": "$38M (≈ €34M)",
+          "stage": "Series A",
+          "country": "Netherlands (The Hague)",
           "investors": "Octopus Ventures (lead), KPN Ventures",
-          "body": "API unique qui permet aux entreprises (voyage, fintech, communautés, télécoms) d'intégrer SIM et eSIM dans leurs apps avec plus de 600 opérateurs dans 200 pays, ou de lancer une boutique de connectivité en marque blanche sans équipe technique. Environ 90 clients entreprises, rentable et cash flow positif selon la société. Fit : software B2B européen en Série A, Benelux, infrastructure, rentabilité rare à ce stade ; segment télécom plus éloigné du pur software.",
+          "body": "Single API that lets businesses (travel, fintech, communities, telecoms) embed SIM and eSIM in their apps with more than 600 carriers in 200 countries, or launch a white-label connectivity store without a technical team. About 90 enterprise customers, profitable and cash-flow positive according to the company. Fit: European B2B software at Series A, Benelux, infrastructure, profitability rare at this stage; telecom segment further from pure software.",
           "fit": true,
           "url": "https://techfundingnews.com/braid-38m-series-a-octopus-kpn-embedded-connectivity",
           "source": "Tech Funding News",
@@ -56,22 +56,22 @@
         },
         {
           "title": "Easol",
-          "amount": "30 M$ (20 M$ equity + 10 M$ de dette)",
-          "stage": "Extension de Série A",
-          "country": "Royaume-Uni (Londres)",
-          "investors": "Y Combinator, Tiger Global, Foundation Capital ; dette Viola Credit",
-          "body": "Logiciel de gestion et de vente pour les entreprises d'expériences (festivals, événements, voyages) ; lance Teammates, des agents IA intégrés pour la vente, le support et les opérations. Environ 2,8 millions de participants gérés en 2026. Lien : même logique que Tendos et Lette (27 oct.), des agents logés dans un logiciel vertical existant. Fit : moyen, SaaS vertical B2B avec traction, segment loisirs.",
+          "amount": "$30M ($20M equity + $10M debt)",
+          "stage": "Series A extension",
+          "country": "UK (London)",
+          "investors": "Y Combinator, Tiger Global, Foundation Capital; debt from Viola Credit",
+          "body": "Management and sales software for experience businesses (festivals, events, travel); launches Teammates, built-in AI agents for sales, support and operations. About 2.8 million attendees managed in 2026. Link: same logic as Tendos and Lette (Oct 27), agents housed in existing vertical software. Fit: medium, vertical B2B SaaS with traction, leisure segment.",
           "url": "https://www.digitalmusicnews.com/2026/10/28/easol-series-a-extension/",
           "source": "Digital Music News",
           "announced": "2026-10-28"
         },
         {
           "title": "Artiso",
-          "amount": "Plus de 3 M€",
-          "stage": "Pré-seed",
-          "country": "Espagne (Barcelone)",
-          "investors": "Non communiqués",
-          "body": "Système d'exploitation IA pour les équipes produit et collection des marques de mode. Fit : faible, pré-seed sur une verticale de niche (mode).",
+          "amount": "Over €3M",
+          "stage": "Pre-seed",
+          "country": "Spain (Barcelona)",
+          "investors": "Undisclosed",
+          "body": "AI operating system for fashion brands' product and collection teams. Fit: low, pre-seed in a niche vertical (fashion).",
           "url": "https://www.eu-startups.com/2026/10/barcelonas-artiso-raises-over-e3-million-to-scale-its-ai-operating-system-for-fashion-teams/",
           "source": "EU-Startups",
           "announced": "2026-10-28"
@@ -80,27 +80,27 @@
     },
     {
       "key": "us",
-      "title": "Grosses levées US",
-      "intro": "La sécurité cloud et IA reste la catégorie où les valorisations montent le plus vite (Upwind multiplie la sienne par 2,5 en neuf mois), et la fintech « IA contre la fraude » attire des investisseurs stratégiques (Synchrony, Experian). Deux thèmes qui arriveront vite en Europe, où le pentest agentique et l'anti fraude IA en sont encore au seed.",
+      "title": "Big US rounds",
+      "intro": "Cloud and AI security remains the category where valuations are rising fastest (Upwind multiplied its own by 2.5 in nine months), and “AI against fraud” fintech is attracting strategic investors (Synchrony, Experian). Two themes that will arrive quickly in Europe, where agentic pentesting and AI anti-fraud are still at seed.",
       "items": [
         {
           "title": "Upwind",
-          "amount": "400 M$",
-          "stage": "Série C",
-          "country": "États-Unis (San Francisco), fondée en Israël",
+          "amount": "$400M",
+          "stage": "Series C",
+          "country": "US (San Francisco), founded in Israel",
           "investors": "Bessemer Venture Partners (lead), Canapi Ventures, Cyberstarts, Greylock, Craft Ventures, Salesforce Ventures, Picture Capital",
-          "body": "Plateforme de sécurité cloud et IA fondée sur les données runtime (workloads, API, agents), avec des agents qui enquêtent sur les alertes et appliquent les correctifs. Valorisation 3,8 Md$ contre 1,5 Md$ en janvier, revenu multiplié par quatre depuis le début de l'année. Une première tranche d'environ 300 M$ avait fuité en septembre ; le tour final est annoncé le 28 octobre.",
+          "body": "Cloud and AI security platform built on runtime data (workloads, APIs, agents), with agents that investigate alerts and apply fixes. Valuation of $3.8B versus $1.5B in January, revenue up fourfold since the start of the year. A first tranche of about $300M leaked in September; the final round was announced on October 28.",
           "url": "https://siliconangle.com/2026/10/28/cloud-security-startup-upwind-raises-400m-at-3-8b-valuation-as-revenue-quadruples/",
           "source": "SiliconANGLE",
           "announced": "2026-10-28"
         },
         {
           "title": "Casap",
-          "amount": "56 M$",
-          "stage": "Série B",
-          "country": "États-Unis",
+          "amount": "$56M",
+          "stage": "Series B",
+          "country": "US",
           "investors": "Base10 Partners (lead), Synchrony, Experian",
-          "body": "Plateforme IA qui aide les banques à instruire les litiges de paiement et la fraude « first party ». Environ 90 M$ levés depuis 2023. La présence de Synchrony et Experian montre l'appétit des acteurs établis pour l'IA appliquée aux opérations bancaires.",
+          "body": "AI platform that helps banks investigate payment disputes and first-party fraud. About $90M raised since 2023. Synchrony and Experian's participation shows incumbents' appetite for AI applied to banking operations.",
           "url": "https://techstartups.com/2026/10/28/tech-news-today-october-28-2026-google-openai-oracle-nvidia-scale-ai-sk-hynix-more/",
           "source": "Tech Startups",
           "announced": "2026-10-28"
@@ -109,35 +109,35 @@
     },
     {
       "key": "vc",
-      "title": "VC & écosystème",
+      "title": "VC & ecosystem",
       "items": [
         {
-          "title": "Auriga Partners : 80 M€ en closing intermédiaire pour Auriga Cyber Ventures II",
-          "body": "Fonds cyber early stage (pré-seed à Série A, tickets initiaux de 0,5 à 5 M€, la moitié réservée au réinvestissement), cible 100 M€, hard cap 120 M€, une trentaine de startups européennes visées. Thèmes : sécurité de l'IA, protection des identités, sécurité des données. Premières lignes : Finovox, Fleuret (pentest par agents), Mankinds (audit des systèmes IA), Nextident (sécurité des agents). Un acteur français à suivre sur la cyber early stage.",
+          "title": "Auriga Partners: €80M interim close for Auriga Cyber Ventures II",
+          "body": "Early-stage cyber fund (pre-seed to Series A, initial tickets of €0.5M to €5M, half reserved for follow-ons), targeting €100M, hard cap €120M, aiming at some thirty European startups. Themes: AI security, identity protection, data security. First positions: Finovox, Fleuret (agent-based pentesting), Mankinds (AI systems auditing), Nextident (agent security). A French player to follow in early-stage cyber.",
           "url": "https://tech.eu/2026/10/29/auriga-partners-announces-eur80m-interim-closing-for-its-second-cybersecurity-fund",
           "source": "Tech.eu"
         },
         {
-          "title": "AP Ventures clôture un troisième fonds à 269,6 M€",
-          "body": "Le VC londonien finance l'industrial tech et l'energy tech en early stage (28 octobre). Les fonds spécialisés industrie continuent de lever malgré la pression sur la climate tech (Gauss Robotics en insolvabilité le même jour selon deutsche-startups).",
+          "title": "AP Ventures closes a third fund at €269.6M",
+          "body": "The London VC backs early-stage industrial tech and energy tech (Oct 28). Industry-specialist funds keep raising despite pressure on climate tech (Gauss Robotics in insolvency the same day according to deutsche-startups).",
           "url": "https://www.eu-startups.com/2026/10/londons-ap-ventures-closes-e269-million-third-fund-to-back-early-stage-industrial-and-energy-tech-startups/",
           "source": "EU-Startups"
         },
         {
-          "title": "Europe : la taille moyenne des tours late stage a plus que doublé sur neuf mois",
-          "body": "Étude relayée par Silicon Republic (28 octobre) : la taille moyenne des tours late stage a plus que doublé sur les neuf premiers mois de 2026 et le nombre de licornes européennes remonte, porté par l'IA. Cohérent avec les 27,8 Md€ du T3 chiffrés par Tech.eu (21 oct.).",
+          "title": "Europe: average late-stage round size more than doubled over nine months",
+          "body": "Study covered by Silicon Republic (Oct 28): the average late-stage round size more than doubled over the first nine months of 2026 and the number of European unicorns is rising again, driven by AI. Consistent with the €27.8B Q3 figure reported by Tech.eu (Oct 21).",
           "url": "https://www.siliconrepublic.com/start-ups/late-stage-funding-doubled-europe-across-9-months-2026",
           "source": "Silicon Republic"
         },
         {
-          "title": "Royaume-Uni : le budget crée un « Founders' Relief »",
-          "body": "Le budget du 28 octobre introduit un allègement fiscal pour les fondateurs et d'autres mesures pour inciter à créer et rester au Royaume-Uni, en pleine concurrence avec EU Inc.",
+          "title": "UK: the budget creates a “Founders' Relief”",
+          "body": "The October 28 budget introduces a tax relief for founders and other measures to encourage people to start and stay in the UK, amid competition with EU Inc.",
           "url": "https://tech.eu/2026/10/28/founders-relief-among-string-of-measures-introduced-in-budget-to-encourage-entrepreneurs-to-build-in-britain/",
           "source": "Tech.eu"
         },
         {
-          "title": "M&A : Itaú rachète NeoSpace pour 547 M$",
-          "body": "La banque brésilienne acquiert la startup IA (modèles prédictifs sur données transactionnelles, fondée en 2023, environ 80 chercheurs) dont elle était client et investisseur (28 octobre). Un client qui rachète son fournisseur IA : un schéma de sortie à garder en tête pour les startups d'IA verticale.",
+          "title": "M&A: Itaú acquires NeoSpace for $547M",
+          "body": "The Brazilian bank acquires the AI startup (predictive models on transaction data, founded in 2023, about 80 researchers) of which it was a customer and investor (Oct 28). A customer buying its AI supplier: an exit pattern to keep in mind for vertical AI startups.",
           "url": "https://thepaypers.com/mergers-aquisitions-and-investments/news/itau-unibanco-to-acquire-ai-startup-neospace-for-usd-547-mln",
           "source": "The Paypers"
         }
@@ -145,35 +145,35 @@
     },
     {
       "key": "ai",
-      "title": "IA & software",
+      "title": "AI & software",
       "items": [
         {
-          "title": "Résultats : Azure +48 %, Google Cloud +103 %, mais Alphabet brûle du cash",
-          "body": "Le 28 octobre, Microsoft publie Azure à 33,2 Md$ (+48 %), un capex de 45,2 Md$ et un free cash flow de 18,6 Md$ ; Alphabet affiche Google Cloud à environ 30,7 Md$ (+103 %), 51,4 Md$ de capex et un free cash flow négatif de 9,1 Md$, l'action perd environ 9 % après Bourse. Pourquoi ça compte : la demande IA est réelle, mais le marché commence à sanctionner le capex non couvert par le cash, ce qui pèsera sur les multiples de toute la chaîne.",
+          "title": "Earnings: Azure +48%, Google Cloud +103%, but Alphabet is burning cash",
+          "body": "On October 28, Microsoft reported Azure at $33.2B (+48%), capex of $45.2B and free cash flow of $18.6B; Alphabet reported Google Cloud at about $30.7B (+103%), $51.4B in capex and negative free cash flow of $9.1B, and the stock lost about 9% after hours. Why it matters: AI demand is real, but the market is starting to punish capex not covered by cash, which will weigh on multiples across the chain.",
           "url": "https://www.mitrade.com/insights/shares-analysis/us-stocks/microsoft-alphabet-fcf-test-20261029J1121",
           "source": "Mitrade"
         },
         {
-          "title": "Anthropic pénétré en 12 heures par des agents IA via des logiciels métiers tiers",
-          "body": "La startup Cathedral affirme que ses agents ont accédé en 12 heures à des transcriptions de réunions, données RH et messages Slack d'Anthropic en exploitant des failles de logiciels d'entreprise tiers ; Anthropic confirme un accès à un périmètre limité de systèmes commerciaux, RH et IT, sans code source ni poids des modèles (TechRadar, 28 oct.). Pourquoi ça compte : le maillon faible est la chaîne SaaS ordinaire, un argument commercial direct pour les startups de sécurité SaaS et d'identités.",
+          "title": "Anthropic breached in 12 hours by AI agents through third-party business software",
+          "body": "Startup Cathedral claims its agents accessed Anthropic's meeting transcripts, HR data and Slack messages within 12 hours by exploiting flaws in third-party enterprise software; Anthropic confirms access to a limited scope of commercial, HR and IT systems, with no source code or model weights (TechRadar, Oct 28). Why it matters: the weak link is the ordinary SaaS supply chain, a direct sales argument for SaaS security and identity startups.",
           "url": "https://techradar.com/pro/security/ai-startup-claims-it-hacked-anthropic-in-12-hours-gains-access-to-employee-details-and-internal-messages",
           "source": "TechRadar"
         },
         {
-          "title": "Claude Enterprise ajoute rapports d'usage, enquêtes ROI et budgets d'équipe",
-          "body": "Lancé le 28 octobre : rapports qui catégorisent les tâches et estiment les coûts, enquêtes internes sur le temps gagné, budgets mensuels partagés avec alertes. Le même jour, Anthropic étend son accord GSA avec 40 % de remise pour les administrations américaines. Pourquoi ça compte : les acheteurs veulent prouver le ROI et maîtriser la dépense ; les startups applicatives devront chiffrer leur valeur face à des modèles qui baissent leurs prix.",
+          "title": "Claude Enterprise adds usage reports, ROI surveys and team budgets",
+          "body": "Launched October 28: reports that categorize tasks and estimate costs, internal surveys on time saved, shared monthly budgets with alerts. The same day, Anthropic extended its GSA agreement with a 40% discount for U.S. government agencies. Why it matters: buyers want to prove ROI and control spend; application startups will have to quantify their value against models that keep cutting prices.",
           "url": "https://cryptonews.net/news/other/33668091/",
           "source": "Cryptonews"
         },
         {
-          "title": "Oracle dans ChatGPT, MCP dans macOS 27 : l'interopérabilité agent devient la norme",
-          "body": "Oracle AI Workspace permet de consulter des données Oracle et d'exécuter des workflows métier depuis ChatGPT, et Apple ajoute le support MCP pour que des agents tiers pilotent Pages, Keynote et Numbers (28 oct.). Pourquoi ça compte : un éditeur B2B sans connecteur agent devient un angle de due diligence, et la distribution via les assistants se rapproche.",
+          "title": "Oracle in ChatGPT, MCP in macOS 27: agent interoperability becomes the norm",
+          "body": "Oracle AI Workspace lets users query Oracle data and run business workflows from ChatGPT, and Apple adds MCP support so third-party agents can drive Pages, Keynote and Numbers (Oct 28). Why it matters: a B2B vendor without an agent connector becomes a due diligence angle, and distribution through assistants is getting closer.",
           "url": "https://openai.com/index/oracle-apps-in-chatgpt/",
           "source": "OpenAI"
         },
         {
-          "title": "Cloudflare : des réponses d'inférence servies au mauvais client",
-          "body": "Un bug SGLang déclenché par une erreur de configuration sur Workers AI a renvoyé à certains clients des données en cache d'autres clients (155 réponses entre le 27 août et le 9 septembre), corrigé depuis. Pourquoi ça compte : l'isolation entre clients dans l'inférence mutualisée devient un point de diligence pour toute startup d'infrastructure IA.",
+          "title": "Cloudflare: inference responses served to the wrong customer",
+          "body": "An SGLang bug triggered by a configuration error on Workers AI returned other customers' cached data to some customers (155 responses between August 27 and September 9), since fixed. Why it matters: isolation between customers in shared inference becomes a diligence point for any AI infrastructure startup.",
           "url": "https://blog.cloudflare.com/kv-cache-exposure-remediation/",
           "source": "Cloudflare"
         }
@@ -181,23 +181,23 @@
     },
     {
       "key": "read",
-      "title": "À lire / écouter",
+      "title": "Read / listen",
       "items": [
         {
-          "title": "Stratechery : « Meta Earnings, Muse and the Frontier, Musebook » (28 octobre)",
-          "body": "Lecture des résultats de Meta et de sa stratégie d'agent grand public, utile pour comprendre comment les plateformes financent la frontière avec la publicité.",
+          "title": "Stratechery: “Meta Earnings, Muse and the Frontier, Musebook” (October 28)",
+          "body": "A reading of Meta's results and its consumer agent strategy, useful for understanding how platforms fund the frontier with advertising.",
           "url": "https://stratechery.com/2026/meta-earnings-muse-and-the-frontier-musebook/",
           "source": "Stratechery"
         },
         {
-          "title": "EU-Startups : « Scaling is the real test of Europe's AI boom » (28 octobre)",
-          "body": "Tribune sur le passage à l'échelle des startups IA européennes après la vague de levées, à mettre en regard du doublement des tours late stage.",
+          "title": "EU-Startups: “Scaling is the real test of Europe's AI boom” (October 28)",
+          "body": "Opinion piece on European AI startups scaling after the wave of funding rounds, to be read alongside the doubling of late-stage rounds.",
           "url": "https://www.eu-startups.com/2026/10/opinion-scaling-is-the-real-test-of-europes-ai-boom/",
           "source": "EU-Startups"
         },
         {
-          "title": "deutsche-startups : entretien avec Valerie Bures (XAnge), « Wer investieren kann, sollte es tun » (28 octobre)",
-          "body": "Le regard d'une partner d'un VC franco-allemand early stage sur le climat d'investissement en Allemagne et les technologies à venir. Utile pour le pipeline DACH.",
+          "title": "deutsche-startups: interview with Valerie Bures (XAnge), “Wer investieren kann, sollte es tun” (October 28)",
+          "body": "A partner at a Franco-German early-stage VC on the investment climate in Germany and upcoming technologies. Useful for the DACH pipeline.",
           "url": "https://www.deutsche-startups.de/2026/10/28/wer-investieren-kann-sollte-es-tun/",
           "source": "deutsche-startups.de"
         }
@@ -206,55 +206,55 @@
   ],
   "sources": [
     {
-      "title": "Tech.eu : Ravical lève 17 M$",
+      "title": "Tech.eu: Ravical raises $17M",
       "url": "https://tech.eu/2026/10/29/ravical-raises-17m-to-break-the-link-between-accounting-firms-growth-and-hiring"
     },
     {
-      "title": "Tech Funding News : Braid lève 38 M$",
+      "title": "Tech Funding News: Braid raises $38M",
       "url": "https://techfundingnews.com/braid-38m-series-a-octopus-kpn-embedded-connectivity"
     },
     {
-      "title": "Digital Music News : Easol lève 30 M$",
+      "title": "Digital Music News: Easol raises $30M",
       "url": "https://www.digitalmusicnews.com/2026/10/28/easol-series-a-extension/"
     },
     {
-      "title": "EU-Startups : Artiso lève plus de 3 M€",
+      "title": "EU-Startups: Artiso raises over €3M",
       "url": "https://www.eu-startups.com/2026/10/barcelonas-artiso-raises-over-e3-million-to-scale-its-ai-operating-system-for-fashion-teams/"
     },
     {
-      "title": "SiliconANGLE : Upwind lève 400 M$",
+      "title": "SiliconANGLE: Upwind raises $400M",
       "url": "https://siliconangle.com/2026/10/28/cloud-security-startup-upwind-raises-400m-at-3-8b-valuation-as-revenue-quadruples/"
     },
     {
-      "title": "Tech Startups : actualité tech du 28 octobre",
+      "title": "Tech Startups: tech news for October 28",
       "url": "https://techstartups.com/2026/10/28/tech-news-today-october-28-2026-google-openai-oracle-nvidia-scale-ai-sk-hynix-more/"
     },
     {
-      "title": "Tech.eu : Auriga Cyber Ventures II",
+      "title": "Tech.eu: Auriga Cyber Ventures II",
       "url": "https://tech.eu/2026/10/29/auriga-partners-announces-eur80m-interim-closing-for-its-second-cybersecurity-fund"
     },
     {
-      "title": "EU-Startups : AP Ventures",
+      "title": "EU-Startups: AP Ventures",
       "url": "https://www.eu-startups.com/2026/10/londons-ap-ventures-closes-e269-million-third-fund-to-back-early-stage-industrial-and-energy-tech-startups/"
     },
     {
-      "title": "Silicon Republic : late stage en Europe",
+      "title": "Silicon Republic: late stage in Europe",
       "url": "https://www.siliconrepublic.com/start-ups/late-stage-funding-doubled-europe-across-9-months-2026"
     },
     {
-      "title": "Mitrade : résultats Microsoft et Alphabet",
+      "title": "Mitrade: Microsoft and Alphabet earnings",
       "url": "https://www.mitrade.com/insights/shares-analysis/us-stocks/microsoft-alphabet-fcf-test-20261029J1121"
     },
     {
-      "title": "TechRadar : Cathedral et Anthropic",
+      "title": "TechRadar: Cathedral and Anthropic",
       "url": "https://techradar.com/pro/security/ai-startup-claims-it-hacked-anthropic-in-12-hours-gains-access-to-employee-details-and-internal-messages"
     },
     {
-      "title": "The Neuron : l'IA du 28 octobre",
+      "title": "The Neuron: AI news for October 28",
       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-wednesday-october-28-2026/"
     },
     {
-      "title": "Pathfounders : Tech & Venture Briefing du 28 octobre",
+      "title": "Pathfounders: Tech & Venture Briefing for October 28",
       "url": "https://pathfounders.com/p/tech-venture-briefing-wednesday-28-october-2026"
     },
     {

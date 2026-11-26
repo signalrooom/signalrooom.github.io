@@ -1,42 +1,42 @@
 {
   "date": "2026-11-10",
-  "headline": "Nominal triple sa valorisation à 3 Md$ (240 M$, 9 nov.) avec une plateforme de données d'ingénierie pour la défense, le jour où Onodrim lève 300 M$ pour moderniser les sous-traitants européens de défense et où Anthropic retire sa fourchette d'IPO.",
-  "summary": "Lundi très creux en Europe côté software B2B : Light Frame (Suisse, 5,1 M$) est le seul tour vraiment dans la cible. Le fait marquant est ailleurs : le capital afflue vers la couche logicielle de l'industrie de défense, pendant que les labs IA se repricent avant l'IPO d'Anthropic.",
+  "headline": "Nominal triples its valuation to $3B ($240M, Nov 9) with an engineering data platform for defense, the day Onodrim raises $300M to modernize European defense subcontractors and Anthropic withdraws its IPO range.",
+  "summary": "A very quiet Monday in Europe for B2B software: Light Frame (Switzerland, $5.1M) is the only round truly on target. The real story lies elsewhere: capital is flowing into the software layer of the defense industry, while AI labs reprice ahead of Anthropic's IPO.",
   "sections": [
     {
       "key": "signals",
-      "title": "Ce qui se dessine",
+      "title": "What's taking shape",
       "items": [
         {
-          "title": "Défense : l'argent va à la couche logicielle de l'industrie",
-          "body": "Le 9 novembre, Nominal lève 240 M$ à 3 Md$ (Lightspeed, Insight) pour sa plateforme de données de test hardware, utilisée par cinq des sept plus gros industriels de défense US ; le même jour, Onodrim (Amsterdam) lève 300 M$ en Série A (Lux Capital) pour racheter et moderniser des sous-traitants européens de défense, et Marble Imaging (Brême) lève 6 M€. Cela prolonge le signal du 3 novembre (« la couche logicielle reste à prendre ») et Hypersonica (100 M€, 2 nov.). À creuser : les éditeurs européens de données de test, de qualité et de validation pour l'aéronautique, l'automobile et la défense DACH, et le software (MES, qualité, traçabilité) que les consolidateurs type Onodrim devront déployer dans leurs PME rachetées."
+          "title": "Defense: money flows to the industry's software layer",
+          "body": "On November 9, Nominal raises $240M at a $3B valuation (Lightspeed, Insight) for its hardware test data platform, used by five of the seven largest US defense contractors; the same day, Onodrim (Amsterdam) raises a $300M Series A (Lux Capital) to acquire and modernize European defense subcontractors, and Marble Imaging (Bremen) raises €6M. This extends the November 3 signal (\"the software layer is still up for grabs\") and Hypersonica (€100M, Nov 2). Worth digging into: European vendors of test, quality and validation data for DACH aerospace, automotive and defense, and the software (MES, quality, traceability) that Onodrim-style consolidators will have to deploy across their acquired SMEs."
         },
         {
-          "title": "Anthropic hésite sur son prix, les labs se repricent",
-          "body": "Le 9 novembre, Anthropic envoie aux banques une fourchette de 70 à 80 $ par action (867 M d'actions, jusqu'à 69 Md$, environ 1,4 T$ de valorisation), puis la retire en annonçant un nouveau prix ; une semaine plus tôt on parlait de 1,5 T$, et de 2 T$ en octobre. OpenAI avait réuni 11 Md$ à 1,25 T$ au lieu des 30 Md$ visés (6 nov.). À creuser : les tours européens IA en cours de levée à des multiples calés sur ces références, et les startups dont la marge brute dépend du prix des API."
+          "title": "Anthropic wavers on price, labs reprice",
+          "body": "On November 9, Anthropic sent banks a range of $70 to $80 per share (867M shares, up to $69B, about a $1.4T valuation), then withdrew it, announcing a new price; a week earlier the talk was $1.5T, and $2T in October. OpenAI had raised $11B at $1.25T instead of the $30B targeted (Nov 6). Worth digging into: European AI rounds currently being raised at multiples anchored to these benchmarks, and startups whose gross margin depends on API prices."
         },
         {
-          "title": "Les VCs européens s'installent à San Francisco",
-          "body": "Dans un entretien publié le 9 novembre par Tech.eu, Staffan Helgesson (Creandum, 750 M$ pour son Fund VIII) affirme qu'il « faut être à San Francisco pour gagner en Europe » et ouvre un bureau sur place, cinq jours après la fermeture du bureau londonien de Sequoia (4 nov.). À creuser : quelles startups européennes Seed à Série B ont besoin d'un accès US pour leur Série B, et quels co-investisseurs européens peuvent l'offrir."
+          "title": "European VCs set up in San Francisco",
+          "body": "In an interview published by Tech.eu on November 9, Staffan Helgesson (Creandum, $750M for its Fund VIII) says you \"need to be in San Francisco to win in Europe\" and is opening an office there, five days after Sequoia closed its London office (Nov 4). Worth digging into: which European Seed to Series B startups need US access for their Series B, and which European co-investors can provide it."
         },
         {
-          "title": "L'IA vendue au résultat : la conversion après le ROI",
-          "body": "Coframe (25 M$ en Série A, 9 nov., Khosla) vend des agents qui testent et réécrivent sites et publicités, et met en avant 300 M$ de revenu incrémental généré pour ses clients (Dropbox, BCG, Block). Cela suit le signal « le ROI de l'IA devient un produit » du 2 novembre (Sierra, Ares Intelligence). À creuser : des équivalents européens sur l'e-commerce B2B et la génération de leads, et la question du pricing au résultat à poser en due diligence."
+          "title": "AI sold on outcomes: conversion after ROI",
+          "body": "Coframe ($25M Series A, Nov 9, Khosla) sells agents that test and rewrite websites and ads, and highlights $300M of incremental revenue generated for its customers (Dropbox, BCG, Block). This follows the November 2 signal \"AI ROI becomes a product\" (Sierra, Ares Intelligence). Worth digging into: European equivalents in B2B e-commerce and lead generation, and the outcome-based pricing question to raise in due diligence."
         }
       ]
     },
     {
       "key": "eu",
-      "title": "Levées Europe",
-      "intro": "Fenêtre très creuse (lundi 9 et mardi 10 au matin) : deux tours software B2B seulement. Onodrim (300 M$, défense, rachat d'industriels) et Marble Imaging (6 M€, satellites) ne sont pas du software et sont traités dans les signaux et la rubrique VC ; Durcal et Memmora, repérés via Specter, sont B2C. Cleavr (8 M€), repris dans des agrégateurs, date du 6 octobre et est exclu.",
+      "title": "Europe rounds",
+      "intro": "A very thin window (Monday 9 and Tuesday 10 morning): only two B2B software rounds. Onodrim ($300M, defense, industrial roll-up) and Marble Imaging (€6M, satellites) are not software and are covered in the signals and VC sections; Durcal and Memmora, spotted via Specter, are B2C. Cleavr (€8M), picked up by aggregators, dates from October 6 and is excluded.",
       "items": [
         {
           "title": "Light Frame",
-          "amount": "5,1 M$ (≈ 4,4 M€)",
+          "amount": "$5.1M (≈ €4.4M)",
           "stage": "Seed",
-          "country": "Suisse",
+          "country": "Switzerland",
           "investors": "Fortino Ventures (lead), Sidekick Partners, Tenity, Chameleon, Altair Capital, Rogue Venture Partners, New Stack Ventures, Studio Alpha",
-          "body": "Couche logicielle cloud de gestion de fortune branchée sur le core banking des banques privées, modulaire, avec une IA qui propose (opérations sur titres, réservations) et un humain qui valide ; partenariat avec Mambu. Lien : deuxième brique d'infrastructure financière B2B de la zone DACH en une semaine, après Pliant (80 M$, 5 nov.). Fit : software B2B européen pour la digitalisation des services financiers, siège DACH, seed.",
+          "body": "Cloud wealth management software layer plugged into private banks' core banking, modular, with AI that proposes (securities transactions, bookings) and a human who validates; partnership with Mambu. Link: second B2B financial infrastructure building block from the DACH region in a week, after Pliant ($80M, Nov 5). Fit: European B2B software for digitizing financial services, DACH HQ, seed.",
           "fit": true,
           "url": "https://techfundingnews.com/light-frame-5-1m-seed-wealth-management-infrastructure/",
           "source": "Tech Funding News",
@@ -44,11 +44,11 @@
         },
         {
           "title": "Crowd Threat",
-          "amount": "1 M£ (≈ 1,1 M€)",
-          "stage": "Amorçage",
-          "country": "Royaume-Uni (Newcastle)",
+          "amount": "£1M (≈ €1.1M)",
+          "stage": "Seed",
+          "country": "UK (Newcastle)",
           "investors": "North East Accelerate Fund (Mercia Ventures), NPIF II – PXN Equity Finance (PXN Ventures)",
-          "body": "Renseignement sur les menaces sécuritaires (conflits, terrorisme, troubles) alimenté par 200 contributeurs dans 17 pays et vérifié par IA et humains, vendu aux gouvernements, sociétés de sécurité et entreprises ; un second produit d'alerte précoce sur les tensions sociales est prévu. Lien : écho à T-Unit (gestion de crise, 50 M€, 5 nov.) et au signal défense et résilience. Fit : moins aligné, tour très petit et hors France/DACH/Benelux, mais data et sécurité.",
+          "body": "Security threat intelligence (conflicts, terrorism, unrest) fed by 200 contributors in 17 countries and verified by AI and humans, sold to governments, security firms and companies; a second early-warning product on social tensions is planned. Link: echoes T-Unit (crisis management, €50M, Nov 5) and the defense and resilience signal. Fit: less aligned, very small round and outside France/DACH/Benelux, but data and security.",
           "fit": false,
           "url": "https://tech.eu/2026/11/09/former-british-army-intelligence-operators-crowd-threat-raises-ps1m-to-expand-global-threat-intelligence/",
           "source": "Tech.eu",
@@ -58,27 +58,27 @@
     },
     {
       "key": "us",
-      "title": "Grosses levées US",
-      "intro": "Deux tours software notables le 9 novembre, et deux thèmes qui arriveront en Europe : le logiciel pour l'ingénierie hardware et la défense (Nominal triple sa valorisation en huit mois), et l'IA vendue sur un résultat mesuré (Coframe). Les méga-tours IA restent en pause avant l'IPO d'Anthropic.",
+      "title": "Big US rounds",
+      "intro": "Two notable software rounds on November 9, and two themes headed for Europe: software for hardware engineering and defense (Nominal triples its valuation in eight months), and AI sold on a measured outcome (Coframe). Mega AI rounds remain on pause ahead of Anthropic's IPO.",
       "items": [
         {
           "title": "Nominal",
-          "amount": "240 M$ (valorisation 3 Md$)",
-          "stage": "Série C",
-          "country": "États-Unis",
+          "amount": "$240M ($3B valuation)",
+          "stage": "Series C",
+          "country": "US",
           "investors": "Lightspeed (lead), Insight Partners (co-lead), Lux, Sequoia, General Catalyst, Founders Fund, Avenir, Salesforce Ventures, Lockheed Martin Ventures",
-          "body": "Plateforme qui relie les données de test et d'ingénierie hardware à leur contexte, avec un agent (Nominal Analyst) pour investiguer les anomalies ; déployable en cloud, sur site, isolé ou en edge. Plus de 80 clients dont Anduril, HII et cinq des sept plus gros industriels de défense US ; valorisation à 1 Md$ en mars. Lien : même jour qu'Onodrim en Europe.",
+          "body": "Platform that links hardware test and engineering data to its context, with an agent (Nominal Analyst) to investigate anomalies; deployable in the cloud, on-prem, air-gapped or at the edge. More than 80 customers including Anduril, HII and five of the seven largest US defense contractors; valued at $1B in March. Link: same day as Onodrim in Europe.",
           "url": "https://www.globenewswire.com/news-release/2026/11/09/3398456/0/en/nominal-raises-240m-at-a-3b-valuation-to-build-the-intelligence-platform-for-hardware-engineering.html",
           "source": "GlobeNewswire",
           "announced": "2026-11-09"
         },
         {
           "title": "Coframe",
-          "amount": "25 M$ (35 M$ au total)",
-          "stage": "Série A",
-          "country": "États-Unis",
-          "investors": "Khosla Ventures et Hanabi Capital (co-leads), Antler, Nat Friedman",
-          "body": "Agents qui génèrent, testent et affinent des variantes de sites, landing pages et publicités, installés via un script ; 20 % de conversion en plus en moyenne revendiqués, clients Dropbox, BCG, Block. Lien : prolonge le signal « le ROI de l'IA devient un produit » (2 nov.).",
+          "amount": "$25M ($35M total)",
+          "stage": "Series A",
+          "country": "US",
+          "investors": "Khosla Ventures and Hanabi Capital (co-leads), Antler, Nat Friedman",
+          "body": "Agents that generate, test and refine variants of websites, landing pages and ads, installed via a script; claims 20% higher conversion on average, customers Dropbox, BCG, Block. Link: extends the \"AI ROI becomes a product\" signal (Nov 2).",
           "url": "https://www.unite.ai/coframe-raises-25m-series-a-bringing-total-funding-to-35m/",
           "source": "Unite.AI",
           "announced": "2026-11-09"
@@ -87,29 +87,29 @@
     },
     {
       "key": "vc",
-      "title": "VC & écosystème",
+      "title": "VC & ecosystem",
       "items": [
         {
-          "title": "Onodrim Industries : 300 M$ en Série A à 1,3 Md$",
-          "body": "Fondée par des anciens de Palantir, la société (Amsterdam, Londres, Vilnius, et bientôt Munich et Turin) prend le contrôle d'entreprises des chaînes d'approvisionnement de défense et leur apporte technologie et capital permanent. Tour mené par Lux Capital avec General Catalyst, Lakestar et Altimeter, après 45 M$ de seed cette année. Le modèle « roll-up + tech » quitte les services pour l'industrie.",
+          "title": "Onodrim Industries: $300M Series A at $1.3B",
+          "body": "Founded by Palantir alumni, the company (Amsterdam, London, Vilnius, and soon Munich and Turin) takes control of defense supply chain companies and brings them technology and permanent capital. Round led by Lux Capital with General Catalyst, Lakestar and Altimeter, after a $45M seed this year. The \"roll-up + tech\" model is moving from services to industry.",
           "url": "https://tech.eu/2026/11/09/onodrim-industries-hits-13b-valuation-with-300m-series-a-to-strengthen-european-defence/",
           "source": "Tech.eu"
         },
         {
-          "title": "Anthropic retire sa fourchette d'IPO",
-          "body": "Fourchette de 70 à 80 $ envoyée aux banques le 9 novembre puis retirée, nouveau prix annoncé prochainement ; cotation visée en fin de semaine prochaine selon le WSJ. La valorisation retenue servira de référence pour tous les multiples IA, cotés comme privés.",
+          "title": "Anthropic withdraws its IPO range",
+          "body": "Range of $70 to $80 sent to banks on November 9 then withdrawn, new price to be announced shortly; listing targeted for the end of next week per the WSJ. The valuation chosen will serve as the benchmark for all AI multiples, public and private.",
           "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-retracts-reported-70-80-043206772.html",
           "source": "Yahoo Finance"
         },
         {
-          "title": "Creandum ouvre un bureau à San Francisco",
-          "body": "Après la clôture de son Fund VIII à 750 M$, Creandum (Spotify, Lovable, Black Forest Labs) formalise sa présence à SF et défend un modèle transatlantique : due diligence des deux côtés, accès aux fondateurs qui lèvent aux US.",
+          "title": "Creandum opens a San Francisco office",
+          "body": "After closing its Fund VIII at $750M, Creandum (Spotify, Lovable, Black Forest Labs) formalizes its SF presence and defends a transatlantic model: due diligence on both sides, access to founders raising in the US.",
           "url": "https://tech.eu/2026/11/09/we-need-to-be-in-san-francisco-to-win-in-europe-says-spotify-and-lovable-backer/",
           "source": "Tech.eu"
         },
         {
-          "title": "Semaine européenne : 55+ deals et plus de 2,7 Md€",
-          "body": "Le récap Tech.eu du 9 novembre (semaine du 2 au 6) est tiré par Fal (1,3 Md$) et Return (835 M€) ; côté M&A, Mistral rachète SkipLabs (5e acquisition de l'année), Upwork rachète WorkMotion, Conrad Electronic rachète Hivebuy. Beaucoup de petits tours sur l'automatisation comptable et fiscale.",
+          "title": "European week: 55+ deals and over €2.7B",
+          "body": "The Tech.eu recap of November 9 (week of the 2nd to the 6th) is driven by Fal ($1.3B) and Return (€835M); on the M&A side, Mistral acquires SkipLabs (5th acquisition of the year), Upwork acquires WorkMotion, Conrad Electronic acquires Hivebuy. Many small rounds in accounting and tax automation.",
           "url": "https://tech.eu/2026/11/09/european-tech-weekly-recap-over-eur27b-invested-across-55-deals",
           "source": "Tech.eu"
         }
@@ -117,29 +117,29 @@
     },
     {
       "key": "ai",
-      "title": "IA & software",
+      "title": "AI & software",
       "items": [
         {
-          "title": "Google lance TPU 8tx (chiffrement matériel) et TPU 8i Max",
-          "body": "Annoncés le 9 novembre : le 8tx ajoute un chiffrement au niveau matériel pour les charges réglementées, le 8i Max double calcul et bande passante dans la même empreinte. Pour un investisseur B2B : l'inférence confidentielle devient une offre standard des clouds, ce qui lève un frein dans la banque, la santé et le public, et réduit la valeur des startups qui ne vendent que de l'isolation.",
+          "title": "Google launches TPU 8tx (hardware encryption) and TPU 8i Max",
+          "body": "Announced November 9: the 8tx adds hardware-level encryption for regulated workloads, the 8i Max doubles compute and bandwidth in the same footprint. For a B2B investor: confidential inference is becoming a standard cloud offering, which removes a barrier in banking, healthcare and the public sector, and reduces the value of startups that only sell isolation.",
           "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/",
           "source": "Google"
         },
         {
-          "title": "ChatGPT Work en déploiement général",
-          "body": "Depuis le 6 novembre, l'agent multi-étapes d'OpenAI (tableurs, decks, apps web) est ouvert aux offres Pro, Enterprise et Edu dans une nouvelle app desktop avec Codex et un navigateur. Pour un investisseur B2B : les outils horizontaux de productivité « agentique » se font concurrencer frontalement ; la défense passe par les données métier et l'intégration aux systèmes de l'entreprise.",
+          "title": "ChatGPT Work in general availability",
+          "body": "Since November 6, OpenAI's multi-step agent (spreadsheets, decks, web apps) has been open to Pro, Enterprise and Edu plans in a new desktop app with Codex and a browser. For a B2B investor: horizontal \"agentic\" productivity tools are now facing direct competition; the defense lies in business data and integration with company systems.",
           "url": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
           "source": "OpenAI"
         },
         {
-          "title": "Cloudflare fait tourner les harness d'agents dans ses Durable Objects",
-          "body": "Références publiées le 9 novembre pour exécuter Codex, Exo et Nanocode avec un historique et des résultats d'outils persistants entre redémarrages. Pour un investisseur B2B : l'hébergement d'agents longs devient une commodité d'infrastructure, la valeur se déplace vers l'orchestration, l'observabilité et la gouvernance.",
+          "title": "Cloudflare runs agent harnesses in its Durable Objects",
+          "body": "References published November 9 for running Codex, Exo and Nanocode with history and tool results persisted across restarts. For a B2B investor: hosting long-running agents is becoming an infrastructure commodity, and value is shifting to orchestration, observability and governance.",
           "url": "https://developers.cloudflare.com/changelog/post/2026-11-09-codex-harness/",
           "source": "Cloudflare"
         },
         {
-          "title": "Nvidia prend des participations dans des startups IA coréennes",
-          "body": "Annonce du 9 novembre : Upstage, Motif Technologies et RealWorld (LLM et « cerveaux » de robots), dans la continuité de ses prises de participation européennes (Pigment, Agile Robots). Nvidia s'impose comme co-investisseur stratégique récurrent, à surveiller dans les tables de capitalisation.",
+          "title": "Nvidia takes stakes in Korean AI startups",
+          "body": "Announcement of November 9: Upstage, Motif Technologies and RealWorld (LLMs and robot \"brains\"), continuing its European stakes (Pigment, Agile Robots). Nvidia is establishing itself as a recurring strategic co-investor, one to watch in cap tables.",
           "url": "https://dealroom.co/news/170694-nvidia-to-take-stakes-in-four-korean-ai-startups-building-llms-and-robot/",
           "source": "Dealroom"
         }
@@ -147,23 +147,23 @@
     },
     {
       "key": "read",
-      "title": "À lire / écouter",
+      "title": "Read / listen",
       "items": [
         {
-          "title": "Tech.eu : « Il faut être à San Francisco pour gagner en Europe » (Creandum)",
-          "body": "Staffan Helgesson sur le modèle transatlantique, la discipline de sélection et le risque qu'un seul fonds raté rende une firme non pertinente. Utile pour comprendre comment les fonds européens se repositionnent face au retrait de Sequoia.",
+          "title": "Tech.eu: \"We need to be in San Francisco to win in Europe\" (Creandum)",
+          "body": "Staffan Helgesson on the transatlantic model, selection discipline and the risk that a single failed fund makes a firm irrelevant. Useful for understanding how European funds are repositioning in the wake of Sequoia's withdrawal.",
           "url": "https://tech.eu/2026/11/09/we-need-to-be-in-san-francisco-to-win-in-europe-says-spotify-and-lovable-backer/",
           "source": "Tech.eu"
         },
         {
-          "title": "Renaissance Capital : le S-1 d'Anthropic en neuf graphiques",
-          "body": "Revenus, coûts de calcul et marges en graphiques avant la fixation du prix : la meilleure base pour lire les débats de valorisation de la semaine.",
+          "title": "Renaissance Capital: Anthropic's S-1 in nine charts",
+          "body": "Revenue, compute costs and margins in charts ahead of pricing: the best basis for reading this week's valuation debates.",
           "url": "https://www.renaissancecapital.com/IPO-Center/News/122612/anthropic%E2%80%99s-s-1-in-nine-charts",
           "source": "Renaissance Capital"
         },
         {
-          "title": "Nominal : l'annonce de la Série C",
-          "body": "Le billet de l'entreprise explique le positionnement « Hardware Intelligence Platform » et pourquoi les données de test sont le goulot d'étranglement de l'ingénierie de défense ; utile pour sourcer des équivalents européens.",
+          "title": "Nominal: the Series C announcement",
+          "body": "The company's post explains the \"Hardware Intelligence Platform\" positioning and why test data is the bottleneck of defense engineering; useful for sourcing European equivalents.",
           "url": "https://nominal.io/blog/series-c-news",
           "source": "Nominal"
         }
@@ -172,67 +172,67 @@
   ],
   "sources": [
     {
-      "title": "Tech.eu : Onodrim Industries, 300 M$ en Série A",
+      "title": "Tech.eu: Onodrim Industries, $300M Series A",
       "url": "https://tech.eu/2026/11/09/onodrim-industries-hits-13b-valuation-with-300m-series-a-to-strengthen-european-defence/"
     },
     {
-      "title": "Tech.eu : Crowd Threat lève 1 M£",
+      "title": "Tech.eu: Crowd Threat raises £1M",
       "url": "https://tech.eu/2026/11/09/former-british-army-intelligence-operators-crowd-threat-raises-ps1m-to-expand-global-threat-intelligence/"
     },
     {
-      "title": "Tech.eu : Marble Imaging lève 6 M€",
+      "title": "Tech.eu: Marble Imaging raises €6M",
       "url": "https://tech.eu/2026/11/09/satellite-sovereignty-takes-centre-stage-as-marble-imaging-raises-eur6m/"
     },
     {
-      "title": "Tech.eu : récap hebdo du 9 novembre",
+      "title": "Tech.eu: weekly recap of November 9",
       "url": "https://tech.eu/2026/11/09/european-tech-weekly-recap-over-eur27b-invested-across-55-deals"
     },
     {
-      "title": "Tech.eu : entretien Creandum",
+      "title": "Tech.eu: Creandum interview",
       "url": "https://tech.eu/2026/11/09/we-need-to-be-in-san-francisco-to-win-in-europe-says-spotify-and-lovable-backer/"
     },
     {
-      "title": "Tech Funding News : Light Frame lève 5,1 M$",
+      "title": "Tech Funding News: Light Frame raises $5.1M",
       "url": "https://techfundingnews.com/light-frame-5-1m-seed-wealth-management-infrastructure/"
     },
     {
-      "title": "GlobeNewswire : Nominal lève 240 M$ à 3 Md$",
+      "title": "GlobeNewswire: Nominal raises $240M at $3B",
       "url": "https://www.globenewswire.com/news-release/2026/11/09/3398456/0/en/nominal-raises-240m-at-a-3b-valuation-to-build-the-intelligence-platform-for-hardware-engineering.html"
     },
     {
-      "title": "Unite.AI : Coframe lève 25 M$",
+      "title": "Unite.AI: Coframe raises $25M",
       "url": "https://www.unite.ai/coframe-raises-25m-series-a-bringing-total-funding-to-35m/"
     },
     {
-      "title": "Yahoo Finance : Anthropic retire sa fourchette d'IPO",
+      "title": "Yahoo Finance: Anthropic withdraws its IPO range",
       "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-retracts-reported-70-80-043206772.html"
     },
     {
-      "title": "Google : TPU 8i Max et 8tx",
+      "title": "Google: TPU 8i Max and 8tx",
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/"
     },
     {
-      "title": "OpenAI : ChatGPT Work et Codex",
+      "title": "OpenAI: ChatGPT Work and Codex",
       "url": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex"
     },
     {
-      "title": "Cloudflare : harness Codex sur Durable Objects",
+      "title": "Cloudflare: Codex harness on Durable Objects",
       "url": "https://developers.cloudflare.com/changelog/post/2026-11-09-codex-harness/"
     },
     {
-      "title": "Dealroom : Nvidia investit dans des startups IA coréennes",
+      "title": "Dealroom: Nvidia invests in Korean AI startups",
       "url": "https://dealroom.co/news/170694-nvidia-to-take-stakes-in-four-korean-ai-startups-building-llms-and-robot/"
     },
     {
-      "title": "Renaissance Capital : le S-1 d'Anthropic en neuf graphiques",
+      "title": "Renaissance Capital: Anthropic's S-1 in nine charts",
       "url": "https://www.renaissancecapital.com/IPO-Center/News/122612/anthropic%E2%80%99s-s-1-in-nine-charts"
     },
     {
-      "title": "Nominal : annonce de la Série C",
+      "title": "Nominal: Series C announcement",
       "url": "https://nominal.io/blog/series-c-news"
     },
     {
-      "title": "Specter : recherches funding_rounds du 9 au 10 novembre",
+      "title": "Specter: funding_rounds searches for November 9 to 10",
       "url": "https://www.tryspecter.com/"
     }
   ]

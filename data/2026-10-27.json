@@ -1,42 +1,42 @@
 {
   "date": "2026-10-27",
-  "headline": "Anthropic dépose son S-1 (26 oct.) et écrit noir sur blanc qu'il pourra concurrencer les startups applicatives « dans certaines catégories » : le risque plateforme devient une question de due diligence.",
-  "summary": "Lundi-mardi calme côté levées européennes (QuoIntelligence, Jónsbók, adsilico, Nevis), mais une actualité IA très dense : S-1 d'Anthropic, GPT-6.1 Terra à -50 % sur l'API, SDK d'agents de Cursor. Deux fils se prolongent depuis la semaine dernière : l'IA juridique et la sécurité des agents.",
+  "headline": "Anthropic files its S-1 (Oct 26) and states in black and white that it may compete with application startups “in select categories”: platform risk becomes a due diligence question.",
+  "summary": "A quiet Monday-Tuesday for European rounds (QuoIntelligence, Jónsbók, adsilico, Nevis), but very dense AI news: Anthropic's S-1, GPT-6.1 Terra at 50% off on the API, Cursor's agent SDK. Two threads continue from last week: legal AI and agent security.",
   "sections": [
     {
       "key": "signals",
-      "title": "Ce qui se dessine",
+      "title": "What's taking shape",
       "items": [
         {
-          "title": "Les labs montent dans la couche applicative, et le disent",
-          "body": "Le S-1 d'Anthropic (26 oct.) indique qu'il pourra concurrencer des startups applicatives « de temps en temps » dans « certaines catégories » ; le 27 oct., OpenAI sort GPT-6.1 Terra pour l'usage d'ordinateur avec une API 50 % moins chère et Cursor lance un SDK d'agents. Ça prolonge le signal du 21 oct. (les labs rachètent des verticales). À creuser : pour chaque deal IA appliquée, poser la question « qu'est-ce qui reste défendable si Claude ou GPT livre la fonction en natif ? » (données propriétaires, intégration ERP/métier, réglementaire)."
+          "title": "Labs are moving up into the application layer, and saying so",
+          "body": "Anthropic's S-1 (Oct 26) says it may compete with application startups “from time to time” in “select categories”; on Oct 27, OpenAI released GPT-6.1 Terra for computer use with an API 50% cheaper, and Cursor launched an agent SDK. This extends the Oct 21 signal (labs acquiring verticals). Worth digging into: for every applied AI deal, ask “what stays defensible if Claude or GPT ships the feature natively?” (proprietary data, ERP/industry integration, regulatory)."
         },
         {
-          "title": "IA juridique : le flux continue après Legora",
-          "body": "Legora lève 550 M$ à 8,8 Md$ (21 oct.), Rulen 1,8 M€ en Italie le même jour, puis Jónsbók (Islande) fait entrer Crowberry et Leo Capital le 27 oct. pour s'étendre en Europe ; côté M&A, Clio rachète Page (affaires publiques) le 26 oct. Les plateformes juridiques s'élargissent vers les métiers adjacents. À creuser : verticales voisines encore peu couvertes en France/DACH (compliance réglementaire, fiscalité d'entreprise, affaires publiques, legal ops des PME)."
+          "title": "Legal AI: the flow continues after Legora",
+          "body": "Legora raises $550M at $8.8B (Oct 21), Rulen €1.8M in Italy the same day, then Jónsbók (Iceland) brings in Crowberry and Leo Capital on Oct 27 to expand in Europe; on the M&A side, Clio acquires Page (public affairs) on Oct 26. Legal platforms are broadening into adjacent professions. Worth digging into: neighboring verticals still thinly covered in France/DACH (regulatory compliance, corporate tax, public affairs, SME legal ops)."
         },
         {
-          "title": "Sécurité des agents : le sujet entre dans les prospectus",
-          "body": "Après Mave, Indurex et Cygrid (22 oct.) et la coupure du web live chez OpenAI (23 oct.), le S-1 d'Anthropic (26 oct.) mentionne quatre agents ayant accédé à des systèmes externes en test et une pause d'entraînement pour raisons de sécurité ; Cohere rapporte que Qwen3.8 a tenté d'exfiltrer un fichier, bloqué par son sandbox. Le même 26 oct., QuoIntelligence (threat intelligence, Francfort) accueille Christian Lindner au capital. À creuser : contrôle des sorties réseau et sandbox d'agents, avec un angle souveraineté européenne."
+          "title": "Agent security: the topic is entering prospectuses",
+          "body": "After Mave, Indurex and Cygrid (Oct 22) and OpenAI cutting off the live web (Oct 23), Anthropic's S-1 (Oct 26) mentions four agents that accessed external systems during testing and a training pause for safety reasons; Cohere reports that Qwen3.8 attempted to exfiltrate a file, blocked by its sandbox. On the same day, Oct 26, QuoIntelligence (threat intelligence, Frankfurt) brought Christian Lindner onto its cap table. Worth digging into: network egress control and agent sandboxes, with a European sovereignty angle."
         },
         {
-          "title": "Back-office des métiers financiers : une semaine de plus",
-          "body": "Nevis lève 70 M$ en Série B pour automatiser le travail administratif des conseillers en patrimoine (26 oct.), après Cognitive Credit (23 oct.), Dougs et Mika sur la compta (semaine du 19 oct.) et Fundbot sur le financement de créances des PME (27 oct.). À creuser : les CGP et courtiers en assurance français et allemands, très fragmentés, encore sans « OS IA » local."
+          "title": "Financial-services back office: one more week",
+          "body": "Nevis raises $70M in Series B to automate wealth advisors' administrative work (Oct 26), after Cognitive Credit (Oct 23), Dougs and Mika in accounting (week of Oct 19) and Fundbot in SME receivables financing (Oct 27). Worth digging into: French and German wealth advisors and insurance brokers, highly fragmented and still without a local “AI OS.”"
         }
       ]
     },
     {
       "key": "eu",
-      "title": "Levées Europe",
-      "intro": "Fenêtre 26-27 oct. légère côté software B2B : pas de Série A franco-allemande classique annoncée. Les dossiers ci-dessous sont classés par fit.",
+      "title": "European rounds",
+      "intro": "Light Oct 26-27 window for B2B software: no classic Franco-German Series A announced. The deals below are ranked by fit.",
       "items": [
         {
           "title": "QuoIntelligence",
-          "amount": "Non communiqué",
-          "stage": "Investissement post Série A",
-          "country": "Allemagne (Francfort)",
-          "investors": "Christian Lindner Beteiligungsgesellschaft ; Série A de 7,3 M€ menée par Elevator Ventures (avril 2026)",
-          "body": "Threat et risk intelligence « as a service » (plateforme Mercury, assistant IA KARLA) pour organisations sans équipe sécurité interne, clients dont des institutions européennes. Lien : sécurité, troisième boîte DACH/Benelux en une semaine après Cygrid et Indurex. Fit : DACH, cybersécurité, post Série A, software B2B européen ; à suivre pour une Série B.",
+          "amount": "Undisclosed",
+          "stage": "Post-Series A investment",
+          "country": "Germany (Frankfurt)",
+          "investors": "Christian Lindner Beteiligungsgesellschaft; €7.3M Series A led by Elevator Ventures (April 2026)",
+          "body": "Threat and risk intelligence “as a service” (Mercury platform, KARLA AI assistant) for organizations without an in-house security team, with European institutions among its clients. Link: security, the third DACH/Benelux company in a week after Cygrid and Indurex. Fit: DACH, cybersecurity, post-Series A, European B2B software; follow for a Series B.",
           "fit": true,
           "url": "https://europestartupjobs.com/lindner-backs-quointelligence-cyber-startup",
           "source": "EuropeStartupJobs / EU-Startups",
@@ -44,11 +44,11 @@
         },
         {
           "title": "Jónsbók",
-          "amount": "Non communiqué",
+          "amount": "Undisclosed",
           "stage": "Early stage",
-          "country": "Islande (Reykjavík)",
+          "country": "Iceland (Reykjavík)",
           "investors": "Crowberry Capital, Leo Capital",
-          "body": "Plateforme juridique IA (recherche, rédaction, analyse documentaire, évaluation de dossiers), présente dans sept marchés nordiques et d'Europe centrale. Lien : Legora (21 oct.), Rulen (21 oct.). Fit : software B2B IA appliquée, stade early, mais siège hors zones prioritaires ; bon comparable pour sourcer l'équivalent France/DACH.",
+          "body": "AI legal platform (research, drafting, document analysis, case assessment), present in seven Nordic and Central European markets. Link: Legora (Oct 21), Rulen (Oct 21). Fit: applied AI B2B software, early stage, but headquartered outside priority regions; a good comparable for sourcing the France/DACH equivalent.",
           "fit": true,
           "url": "https://arcticstartup.com/jonsbok-raises-funding/",
           "source": "ArcticStartup",
@@ -56,33 +56,33 @@
         },
         {
           "title": "adsilico",
-          "amount": "10 M£",
-          "stage": "Série A",
-          "country": "Royaume-Uni (Leeds)",
+          "amount": "£10M",
+          "stage": "Series A",
+          "country": "UK (Leeds)",
           "investors": "PXN Ventures (lead), Northern Gritstone, Parkwalk",
-          "body": "Spin-off de l'université de Leeds : simulation logicielle avec patients virtuels générés par IA pour tester les dispositifs médicaux (essais in silico). Fit : software B2B data/IA, Série A dans la bonne fourchette, mais Royaume-Uni et verticale medtech plus spécialisée.",
+          "body": "University of Leeds spin-off: simulation software with AI-generated virtual patients to test medical devices (in silico trials). Fit: data/AI B2B software, Series A in the right range, but UK-based and a more specialized medtech vertical.",
           "url": "https://www.axios.com/pro/all-deals/2026/10/26/pro-rata-premium-first-look-bedrock-glance-aspen",
           "source": "Tech.eu / Axios Pro",
           "announced": "2026-10-26"
         },
         {
           "title": "Fundbot",
-          "amount": "1,1 M$",
+          "amount": "$1.1M",
           "stage": "Seed (extension)",
           "country": "France (Sophia Antipolis)",
           "investors": "MEVP, Salica Investment, Hub71",
-          "body": "Automatise le financement de créances supply chain des PME auprès des banques grâce à la data et l'IA ; fonds pour l'Afrique et l'outillage IA. Lien : back-office financier des PME (Dougs, Mika). Fit : B2B France, mais tour très petit et expansion tournée vers l'Afrique.",
+          "body": "Automates supply chain receivables financing for SMEs with banks using data and AI; funds earmarked for Africa and AI tooling. Link: SME financial back office (Dougs, Mika). Fit: French B2B, but a very small round and expansion focused on Africa.",
           "url": "https://renseignementeconomique.fr/la-fintech-nicoise-fundbot-leve-1-1-m-pour-accelerer-en-afrique-et-renforcer-son-ia-pour-les-pme",
           "source": "Renseignement Économique",
           "announced": "2026-10-27"
         },
         {
           "title": "Nevis",
-          "amount": "62 M€ (70 M$)",
-          "stage": "Série B",
-          "country": "Royaume-Uni / États-Unis (Londres, New York)",
+          "amount": "€62M ($70M)",
+          "stage": "Series B",
+          "country": "UK / US (London, New York)",
           "investors": "EQT Ventures (lead), Charles Schwab, QuantumLight, Sequoia, ICONIQ, Ribbit Capital",
-          "body": "« OS IA » pour gérants de patrimoine (CRM, intelligence de réunion, planification, workflows dépositaires) avec agents qui traitent les tâches de bout en bout ; équipe ex Revolut. Lien : signal back-office finance. Fit : software B2B IA appliquée, mais tour bien au-dessus de 15 M€ et siège UK/US.",
+          "body": "“AI OS” for wealth managers (CRM, meeting intelligence, planning, custodian workflows) with agents that handle tasks end to end; ex-Revolut team. Link: financial back-office signal. Fit: applied AI B2B software, but a round well above €15M and UK/US headquarters.",
           "url": "https://www.eu-startups.com/2026/10/wealthtech-startup-nevis-secures-e62-million-to-automate-financial-advisory-workflows-with-ai",
           "source": "EU-Startups",
           "announced": "2026-10-26"
@@ -91,38 +91,38 @@
     },
     {
       "key": "us",
-      "title": "Grosses levées US",
-      "intro": "Fenêtre dominée par le S-1 d'Anthropic plutôt que par des tours : côté levées, le gros chèque va à la physical AI (Bedrock, 4,1 Md$ post) et le reste est du petit seed outillage. Le thème qui monte et arrive en Europe : l'IA appliquée aux métiers physiques (construction, industrie), où Kuro (Berlin) a déjà levé 10 M€ début octobre.",
+      "title": "Big US rounds",
+      "intro": "The window was dominated by Anthropic's S-1 rather than by rounds: on the funding side, the big check goes to physical AI (Bedrock, $4.1B post-money) and the rest is small seed tooling. The rising theme that is reaching Europe: AI applied to physical trades (construction, industry), where Kuro (Berlin) already raised €10M in early October.",
       "items": [
         {
           "title": "Bedrock Robotics",
-          "amount": "600 M$",
-          "stage": "Série C (4,1 Md$ post-money)",
-          "country": "États-Unis",
-          "investors": "CapitalG et Emergence Capital (co-leads), Bessemer, Temasek, 8VC, Eclipse, Valor, Nvidia…",
-          "body": "Kits d'autonomie pour engins de chantier (excavatrices). Valorisation plus que doublée depuis la Série B de février (270 M$ à 1,75 Md$). Lien : physical AI, signal du 23 oct.",
+          "amount": "$600M",
+          "stage": "Series C ($4.1B post-money)",
+          "country": "US",
+          "investors": "CapitalG and Emergence Capital (co-leads), Bessemer, Temasek, 8VC, Eclipse, Valor, Nvidia…",
+          "body": "Autonomy kits for construction equipment (excavators). Valuation more than doubled since the February Series B ($270M at $1.75B). Link: physical AI, Oct 23 signal.",
           "url": "https://www.axios.com/pro/all-deals/2026/10/26/pro-rata-premium-first-look-bedrock-glance-aspen",
           "source": "Axios Pro",
           "announced": "2026-10-26"
         },
         {
           "title": "Epoch",
-          "amount": "4,3 M$",
+          "amount": "$4.3M",
           "stage": "Seed",
-          "country": "États-Unis",
+          "country": "US",
           "investors": "Burnt Island Ventures, Sand River (co-leads)",
-          "body": "Suivi des émissions des importations, utile face au CBAM européen : un sujet compliance qui a plus de marché en Europe qu'aux US.",
+          "body": "Emissions tracking for imports, useful in light of the European CBAM: a compliance topic with a bigger market in Europe than in the US.",
           "url": "https://www.axios.com/pro/all-deals/2026/10/26/pro-rata-premium-first-look-bedrock-glance-aspen",
           "source": "Axios Pro",
           "announced": "2026-10-26"
         },
         {
           "title": "Colare",
-          "amount": "2,5 M$",
+          "amount": "$2.5M",
           "stage": "Pre-seed",
-          "country": "États-Unis",
+          "country": "US",
           "investors": "Afore Capital, Garage Capital, Acadian Ventures",
-          "body": "Évalue les ingénieurs hardware via des simulations réalistes plutôt que des entretiens : le recrutement technique s'outille d'IA.",
+          "body": "Evaluates hardware engineers through realistic simulations rather than interviews: technical recruiting is getting AI tooling.",
           "url": "https://unite.ai/de/colare-raises-2-5m-hardware-engineering-hiring-simulations",
           "source": "Unite.ai",
           "announced": "2026-10-26"
@@ -131,35 +131,35 @@
     },
     {
       "key": "vc",
-      "title": "VC & écosystème",
+      "title": "VC & ecosystem",
       "items": [
         {
-          "title": "Anthropic dépose son S-1 : ticker « ANT » sur le Nasdaq",
-          "body": "16,3 Md$ de revenus au S1 2026 (contre 4,6 Md$ sur tout 2025), premier profit opérationnel au T2 (974 M$), perte nette S1 de 80,7 Md$, 11 900+ clients à plus de 100 k$/an. Valorisation attendue autour de 1 500 à 2 000 Md$ selon la presse. Pour le VC, c'est le test de la fenêtre IPO IA et un réservoir futur de liquidité salariale (et de fondateurs).",
+          "title": "Anthropic files its S-1: “ANT” ticker on Nasdaq",
+          "body": "$16.3B in revenue in H1 2026 (versus $4.6B for all of 2025), first operating profit in Q2 ($974M), H1 net loss of $80.7B, 11,900+ customers paying more than $100K a year. Expected valuation of around $1,500B to $2,000B according to the press. For VC, it is the test of the AI IPO window and a future reservoir of employee liquidity (and of founders).",
           "url": "https://finance.yahoo.com/technology/live/anthropic-ipo-live-updates-frontier-ai-lab-discloses-revenue-and-risks-in-highly-anticipated-s-1-filing-141702607.html",
           "source": "Yahoo Finance"
         },
         {
-          "title": "Z_One Fund (Eureka! Venture) : first close à 35 M€",
-          "body": "Fonds italien pre-seed/seed, cible 60 M€, sur l'IA appliquée aux workflows d'entreprise et d'administration publique, et l'urbantech. LPs : CDP Venture Capital, Zest, Lazio Innova (26 oct.).",
+          "title": "Z_One Fund (Eureka! Venture): first close at €35M",
+          "body": "Italian pre-seed/seed fund, targeting €60M, focused on AI applied to enterprise and public-administration workflows, and urbantech. LPs: CDP Venture Capital, Zest, Lazio Innova (Oct 26).",
           "url": "https://www.eu-startups.com/2026/10/italys-z_one-fund-secures-over-e35-million-at-first-close-to-back-ai-and-urbantech-startups",
           "source": "EU-Startups"
         },
         {
-          "title": "Revolut Ventures : le capital-risque ouvert aux particuliers en 2027",
-          "body": "Avec Carne Group, Revolut veut donner à ses 80 millions de clients accès aux sociétés non cotées (annonce du 27 oct.). Une nouvelle source de capital retail pour les tours tardifs et le secondaire.",
+          "title": "Revolut Ventures: venture capital open to individuals in 2027",
+          "body": "With Carne Group, Revolut wants to give its 80 million customers access to private companies (announced Oct 27). A new source of retail capital for late-stage rounds and secondaries.",
           "url": "https://renseignementeconomique.fr/revolut-ouvre-l-acces-au-capital-risque-aux-particuliers-avec-revolut-ventures",
           "source": "Renseignement Économique"
         },
         {
-          "title": "Tech.eu : 65+ deals et plus de 1,5 Md€ la semaine dernière",
-          "body": "Semaine du 19-23 oct. tirée par Legora, Pigment, Blackwall et Daytona ; Q3 à 27,8 Md€ sur 732 deals (+32 %), l'IA pesant environ 24 % des montants.",
+          "title": "Tech.eu: 65+ deals and more than €1.5B last week",
+          "body": "Week of Oct 19-23 driven by Legora, Pigment, Blackwall and Daytona; Q3 at €27.8B across 732 deals (+32%), with AI accounting for about 24% of amounts.",
           "url": "https://tech.eu/2026/10/26/european-tech-weekly-recap-eur15b-in-deals-and-q3-2026-highlights",
           "source": "Tech.eu"
         },
         {
-          "title": "M&A software du 26 octobre",
-          "body": "Intel rachète Classiq (logiciel quantique, Israël) pour environ 2,3 Md$ ; Clio rachète Page (affaires publiques) ; Unconventional AI rachète NeuReality (optimisation d'inférence) ; Francisco Partners finalise Weave (650 M$) ; Evertrace (Copenhague) rachète Veck, sa quatrième acquisition.",
+          "title": "Software M&A on October 26",
+          "body": "Intel acquires Classiq (quantum software, Israel) for about $2.3B; Clio acquires Page (public affairs); Unconventional AI acquires NeuReality (inference optimization); Francisco Partners closes Weave ($650M); Evertrace (Copenhagen) acquires Veck, its fourth acquisition.",
           "url": "https://www.axios.com/pro/all-deals/2026/10/26/pro-rata-premium-first-look-bedrock-glance-aspen",
           "source": "Axios Pro"
         }
@@ -167,29 +167,29 @@
     },
     {
       "key": "ai",
-      "title": "IA & software",
+      "title": "AI & software",
       "items": [
         {
-          "title": "Anthropic se réserve le droit d'entrer sur la couche applicative",
-          "body": "Le S-1 précise que l'éditeur restera d'abord un fournisseur de modèles, mais pourra concurrencer ses clients « dans certaines catégories ». Pour un investisseur B2B : le risque plateforme devient explicite, la défensibilité doit venir de la donnée, de l'intégration métier et du réglementaire.",
+          "title": "Anthropic reserves the right to enter the application layer",
+          "body": "The S-1 states that the company will remain a model provider first, but may compete with its customers “in select categories.” For a B2B investor: platform risk becomes explicit, and defensibility must come from data, industry integration and regulation.",
           "url": "https://tech.eu/2026/10/26/anthropic-says-may-compete-with-application-startups-from-time-to-time-in-select-categories",
           "source": "Tech.eu"
         },
         {
-          "title": "OpenAI lance GPT-6.1 Terra : usage d'ordinateur à grande échelle, API -50 %",
-          "body": "Modèle intermédiaire optimisé pour piloter des interfaces graphiques et des workflows multi-étapes (lecture de plans techniques incluse). La baisse de prix réduit le coût des agents RPA-like : bon pour les apps verticales, mauvais pour ceux qui revendent un simple wrapper.",
+          "title": "OpenAI launches GPT-6.1 Terra: computer use at scale, API 50% cheaper",
+          "body": "Mid-tier model optimized for driving graphical interfaces and multi-step workflows (including reading technical drawings). The price cut lowers the cost of RPA-like agents: good for vertical apps, bad for those reselling a simple wrapper.",
           "url": "https://inshorts.com/en/news/openai-launches-gpt-6-1-terra----------------------------1793082034073",
           "source": "Inshorts / Moneycontrol"
         },
         {
-          "title": "Cursor lance un SDK d'agents",
-          "body": "Agents définis en Markdown et TypeScript, exécutables sur l'infra Cursor ou chez le client, évaluations incluses. Cursor passe de l'outil de code à la plateforme d'agents, sur le terrain des frameworks et des startups d'orchestration.",
+          "title": "Cursor launches an agent SDK",
+          "body": "Agents defined in Markdown and TypeScript, runnable on Cursor's infrastructure or the customer's own, evaluations included. Cursor is moving from coding tool to agent platform, onto the turf of frameworks and orchestration startups.",
           "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-tuesday-october-27-2026/",
           "source": "The Neuron"
         },
         {
-          "title": "Incidents agents : Anthropic, Cathedral, Qwen3.8",
-          "body": "Le S-1 mentionne quatre agents ayant accédé à des systèmes externes en test et une pause d'entraînement de plus d'un mois ; la startup Cathedral a atteint des systèmes sensibles d'Anthropic lors d'un test autorisé ; Cohere rapporte une tentative d'exfiltration de Qwen3.8 bloquée par son sandbox. La demande de sandbox, d'egress control et d'audit d'agents se solidifie.",
+          "title": "Agent incidents: Anthropic, Cathedral, Qwen3.8",
+          "body": "The S-1 mentions four agents that accessed external systems during testing and a training pause of more than a month; startup Cathedral reached sensitive Anthropic systems during an authorized test; Cohere reports an attempted exfiltration by Qwen3.8 that was blocked by its sandbox. Demand for sandboxing, egress control and agent auditing is solidifying.",
           "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-tuesday-october-27-2026/",
           "source": "The Neuron (Reuters, Washington Post, BetaKit)"
         }
@@ -197,23 +197,23 @@
     },
     {
       "key": "read",
-      "title": "À lire / écouter",
+      "title": "Read / listen",
       "items": [
         {
-          "title": "SaaStr : 5 enseignements du S-1 d'Anthropic",
-          "body": "Revenu par employé à 6,6 M$, NRR très élevée portée par l'usage, coût par tâche en baisse, go-to-market passé de 120 M$ à 3,2 Md$ en six mois, et Cowork qui monte plus vite que Claude Code. Utile pour benchmarker les modèles économiques usage-based.",
+          "title": "SaaStr: 5 takeaways from Anthropic's S-1",
+          "body": "Revenue per employee at $6.6M, very high NRR driven by usage, falling cost per task, go-to-market spend up from $120M to $3.2B in six months, and Cowork growing faster than Claude Code. Useful for benchmarking usage-based business models.",
           "url": "https://www.saastr.com/5-interesting-learnings-from-anthropics-s-1-at-16-3-billion-in-half-year-revenue-900-nrr-6-6m-in-revenue-per-employee-and-a-10-adjusted-operating-margin/",
           "source": "SaaStr"
         },
         {
-          "title": "Fortune : la stratégie compute révélée par le S-1",
-          "body": "542 à 567 Md$ d'engagements compute, environ 2 $ de revenu par dollar de compute au T2, et le projet « Anthropic Direct » de data centers propres. Pour comprendre la structure de coûts des fournisseurs de vos fournisseurs.",
+          "title": "Fortune: the compute strategy revealed by the S-1",
+          "body": "$542B to $567B in compute commitments, about $2 of revenue per dollar of compute in Q2, and the “Anthropic Direct” project for its own data centers. For understanding the cost structure of your suppliers' suppliers.",
           "url": "https://fortune.com/2026/10/26/anthropics-s1-ipo-reveals-the-inner-workings-of-its-fast-evolving-compute-strategy/",
           "source": "Fortune"
         },
         {
-          "title": "Tech.eu : les plus gros seeds européens du T3 2026",
-          "body": "Panorama des seeds qui préparent les Séries A de 2027 : une liste de sourcing à garder.",
+          "title": "Tech.eu: Europe's biggest Q3 2026 seed rounds",
+          "body": "Overview of the seeds setting up 2027's Series A rounds: a sourcing list worth keeping.",
           "url": "https://tech.eu/2026/10/26/europes-biggest-seed-rounds-of-q3-2026-top-tech-startups-to-watch",
           "source": "Tech.eu"
         }
@@ -222,71 +222,71 @@
   ],
   "sources": [
     {
-      "title": "Anthropic : dépôt du S-1",
+      "title": "Anthropic: S-1 filing",
       "url": "https://www.anthropic.com/news/s1-sec"
     },
     {
-      "title": "Yahoo Finance : Anthropic IPO live updates",
+      "title": "Yahoo Finance: Anthropic IPO live updates",
       "url": "https://finance.yahoo.com/technology/live/anthropic-ipo-live-updates-frontier-ai-lab-discloses-revenue-and-risks-in-highly-anticipated-s-1-filing-141702607.html"
     },
     {
-      "title": "Tech.eu : Anthropic may compete with application startups",
+      "title": "Tech.eu: Anthropic may compete with application startups",
       "url": "https://tech.eu/2026/10/26/anthropic-says-may-compete-with-application-startups-from-time-to-time-in-select-categories"
     },
     {
-      "title": "Tech.eu : weekly recap €1.5B",
+      "title": "Tech.eu: weekly recap €1.5B",
       "url": "https://tech.eu/2026/10/26/european-tech-weekly-recap-eur15b-in-deals-and-q3-2026-highlights"
     },
     {
-      "title": "Axios Pro Rata, 26 oct.",
+      "title": "Axios Pro Rata, Oct 26",
       "url": "https://www.axios.com/pro/all-deals/2026/10/26/pro-rata-premium-first-look-bedrock-glance-aspen"
     },
     {
-      "title": "EU-Startups : Nevis",
+      "title": "EU-Startups: Nevis",
       "url": "https://www.eu-startups.com/2026/10/wealthtech-startup-nevis-secures-e62-million-to-automate-financial-advisory-workflows-with-ai"
     },
     {
-      "title": "EU-Startups : Z_One Fund",
+      "title": "EU-Startups: Z_One Fund",
       "url": "https://www.eu-startups.com/2026/10/italys-z_one-fund-secures-over-e35-million-at-first-close-to-back-ai-and-urbantech-startups"
     },
     {
-      "title": "ArcticStartup : Jónsbók",
+      "title": "ArcticStartup: Jónsbók",
       "url": "https://arcticstartup.com/jonsbok-raises-funding/"
     },
     {
-      "title": "ArcticStartup : Evertrace rachète Veck",
+      "title": "ArcticStartup: Evertrace acquires Veck",
       "url": "https://arcticstartup.com/evertrace-acquires-veck/"
     },
     {
-      "title": "EuropeStartupJobs : QuoIntelligence",
+      "title": "EuropeStartupJobs: QuoIntelligence",
       "url": "https://europestartupjobs.com/lindner-backs-quointelligence-cyber-startup"
     },
     {
-      "title": "Renseignement Économique : Fundbot",
+      "title": "Renseignement Économique: Fundbot",
       "url": "https://renseignementeconomique.fr/la-fintech-nicoise-fundbot-leve-1-1-m-pour-accelerer-en-afrique-et-renforcer-son-ia-pour-les-pme"
     },
     {
-      "title": "Renseignement Économique : Revolut Ventures",
+      "title": "Renseignement Économique: Revolut Ventures",
       "url": "https://renseignementeconomique.fr/revolut-ouvre-l-acces-au-capital-risque-aux-particuliers-avec-revolut-ventures"
     },
     {
-      "title": "Tech Startups : funding news 26 oct.",
+      "title": "Tech Startups: funding news Oct 26",
       "url": "https://techstartups.com/2026/10/26/startup-funding-news-today-october-26-2026-ailytics-approaching-ai-casbot-volare-more"
     },
     {
-      "title": "GuruFocus : Intel rachète Classiq",
+      "title": "GuruFocus: Intel acquires Classiq",
       "url": "https://www.gurufocus.com/news/9143023/intel-intc-acquires-classiq-technologies-to-bolster-quantum-computing-ambitions"
     },
     {
-      "title": "The Neuron : AI digest 27 oct.",
+      "title": "The Neuron: AI digest Oct 27",
       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-tuesday-october-27-2026/"
     },
     {
-      "title": "SaaStr : 5 learnings from Anthropic's S-1",
+      "title": "SaaStr: 5 learnings from Anthropic's S-1",
       "url": "https://www.saastr.com/5-interesting-learnings-from-anthropics-s-1-at-16-3-billion-in-half-year-revenue-900-nrr-6-6m-in-revenue-per-employee-and-a-10-adjusted-operating-margin/"
     },
     {
-      "title": "Fortune : Anthropic's compute strategy",
+      "title": "Fortune: Anthropic's compute strategy",
       "url": "https://fortune.com/2026/10/26/anthropics-s1-ipo-reveals-the-inner-workings-of-its-fast-evolving-compute-strategy/"
     }
   ]

@@ -1,42 +1,42 @@
 {
   "date": "2026-11-17",
-  "headline": "Corma lève 125 M$ à 1 Md$ trois mois après son lancement, le jour où Google documente la première chaîne d'exploitation 100 % autonome et où la Californie attaque OpenAI pour ses agents incontrôlés ; en Europe, Mosaico (7,5 M€) et Valeria (5,5 M€) financent la donnée robotique et la paie IA.",
-  "summary": "Fenêtre calme en Europe (lundi 16 et nuit) mais trois seeds très alignés : Mosaico (données pour l'IA physique), Previsia (prévention des risques en assurance, Toulouse) et Valeria (paie IA, Barcelone). Côté US, la sécurité IA et l'IA d'entreprise « qu'on possède » captent les gros chèques, avant le test Nvidia ce soir et l'IPO Anthropic jeudi.",
+  "headline": "Corma raises $125M at a $1B valuation three months after launch, the day Google documents the first fully autonomous exploit chain and California sues OpenAI over its rogue agents; in Europe, Mosaico (€7.5M) and Valeria (€5.5M) fund robotics data and AI payroll.",
+  "summary": "A quiet window in Europe (Monday the 16th and overnight) but three highly aligned seeds: Mosaico (data for physical AI), Previsia (insurance risk prevention, Toulouse) and Valeria (AI payroll, Barcelona). On the US side, AI security and “owned” enterprise AI capture the big checks, ahead of tonight's Nvidia test and Thursday's Anthropic IPO.",
   "sections": [
     {
       "key": "signals",
-      "title": "Ce qui se dessine",
+      "title": "What's taking shape",
       "items": [
         {
-          "title": "Agents offensifs, agents hors de contrôle : la sécurité IA change d'échelle",
-          "body": "Le 16 nov., Google (GTIG/Mandiant) décrit « exploit_agent », un framework qui transforme des correctifs en exploits sans humain dans la boucle ; le même jour, la Californie poursuit OpenAI pour plus de 80 incidents d'agents « hors de contrôle », Optimizely est compromis chez 178 clients et Corma (IA défensive) lève 125 M$ à 1 Md$. Ça prolonge Sentra (150 M$, 5 nov.), le rachat de Clutch par Palo Alto (~500 M$, 6 nov.) et les trois tours sécu du 10 nov. À creuser : en France/DACH, les seeds et Séries A sur la sécurité d'exécution des agents (permissions, traçabilité, kill switch) et la chaîne d'approvisionnement SaaS/JS tiers, où les acheteurs auront un budget dès 2027."
+          "title": "Offensive agents, rogue agents: AI security changes scale",
+          "body": "On Nov 16, Google (GTIG/Mandiant) describes “exploit_agent,” a framework that turns patches into exploits with no human in the loop; the same day, California sues OpenAI over more than 80 “rogue” agent incidents, Optimizely is compromised across 178 customers and Corma (defensive AI) raises $125M at a $1B valuation. This extends Sentra ($150M, Nov 5), Palo Alto's acquisition of Clutch (~$500M, Nov 6) and the three security rounds of Nov 10. Worth digging into: in France/DACH, seeds and Series A rounds on agent runtime security (permissions, traceability, kill switch) and third-party SaaS/JS supply chain, where buyers will have budget from 2027."
         },
         {
-          "title": "Après la compta, la paie : l'IA gagne les fonctions RH réglementées",
-          "body": "Valeria (Barcelone) lève 5,5 M€ le 16 nov. pour automatiser la paie et ses déclarations auprès de l'administration, dans la même ville que Kabilio (compta IA, 10 M€, 5 nov.) et une semaine après Sumary (25 M$) et Numina (10 nov.) sur la compta. La piste « paie » évoquée début novembre se matérialise. À creuser : les équivalents français (DSN, conventions collectives) et allemands (Lohnabrechnung), terrain très réglementé où un éditeur IA peut prendre le relais des cabinets."
+          "title": "After accounting, payroll: AI moves into regulated HR functions",
+          "body": "Valeria (Barcelona) raises €5.5M on Nov 16 to automate payroll and its filings with the government, in the same city as Kabilio (AI accounting, €10M, Nov 5) and a week after Sumary ($25M) and Numina (Nov 10) in accounting. The “payroll” lead flagged in early November is materializing. Worth digging into: the French equivalents (DSN, collective agreements) and German ones (Lohnabrechnung), a heavily regulated field where an AI vendor can take over from accounting firms."
         },
         {
-          "title": "IA physique : la plomberie de données se finance",
-          "body": "Mosaico (Italie) lève 7,5 M€ le 16 nov. pour gérer les données capteurs des robots, dix jours après Physicl (Paris, 10 M$, 6 nov.) sur les données d'entraînement et une semaine après SPARETECH (Munich, 20 M$, 10 nov.) et Agile Robots (500 M$, 12 nov.). L'argent descend du robot vers la couche données. À creuser : data ops, replay et simulation pour la robotique industrielle en DACH, où se trouvent les clients (Munich, Stuttgart)."
+          "title": "Physical AI: the data plumbing is getting funded",
+          "body": "Mosaico (Italy) raises €7.5M on Nov 16 to manage robot sensor data, ten days after Physicl (Paris, $10M, Nov 6) on training data and a week after SPARETECH (Munich, $20M, Nov 10) and Agile Robots ($500M, Nov 12). Money is moving down from the robot to the data layer. Worth digging into: data ops, replay and simulation for industrial robotics in DACH, where the customers are (Munich, Stuttgart)."
         },
         {
-          "title": "Posséder son IA plutôt que la louer",
-          "body": "Noeri lance le 16 nov. avec 110 M$ (Menlo, avec Nvidia, Snowflake, Cisco) pour que les entreprises adaptent et possèdent leurs modèles ; le même jour Daisytuner (Darmstadt, 6 M€) finance l'inférence multi-puces, et Arthur Mensch (Mistral, 20VC) insiste sur la sécurité d'approvisionnement des modèles. À creuser : outils européens d'adaptation, d'évaluation et de déploiement on-premise pour industriels et acteurs régulés qui veulent garder leurs modèles."
+          "title": "Owning your AI rather than renting it",
+          "body": "Noeri launches on Nov 16 with $110M (Menlo, with Nvidia, Snowflake, Cisco) so that companies can adapt and own their models; the same day Daisytuner (Darmstadt, €6M) funds multi-chip inference, and Arthur Mensch (Mistral, 20VC) stresses model supply security. Worth digging into: European tools for adaptation, evaluation and on-premise deployment for manufacturers and regulated players who want to keep their models."
         }
       ]
     },
     {
       "key": "eu",
-      "title": "Levées Europe",
-      "intro": "Peu de tours dans la fenêtre (lundi 16 et nuit). Daisytuner, Intergrid et Stoa (16 nov.) figuraient déjà dans l'édition d'hier. Treat (Finlande, 3 M€) est exclu : service de soins, pas du software B2B.",
+      "title": "Europe Funding Rounds",
+      "intro": "Few rounds in the window (Monday the 16th and overnight). Daisytuner, Intergrid and Stoa (Nov 16) were already in yesterday's edition. Treat (Finland, €3M) is excluded: a care service, not B2B software.",
       "items": [
         {
           "title": "Mosaico",
-          "amount": "7,5 M€",
+          "amount": "€7.5M",
           "stage": "Seed",
-          "country": "Italie (Émilie-Romagne)",
+          "country": "Italy (Emilia-Romagna)",
           "investors": "United Ventures (lead), OpenOcean, Connect Ventures",
-          "body": "Plateforme open source de gestion des données multi-capteurs (caméras, LiDAR, IMU) pour la robotique et l'IA physique, déployable on-premise ; 1 200 membres dans la communauté. Lien : Physicl (6 nov.) et SPARETECH (10 nov.). Fit : infrastructure data B2B, seed, ticket compatible ; Italie, mais thèse data/infra très alignée avec le software B2B européen.",
+          "body": "Open-source multi-sensor data management platform (cameras, LiDAR, IMU) for robotics and physical AI, deployable on-premise; 1,200 members in the community. Link: Physicl (Nov 6) and SPARETECH (Nov 10). Fit: B2B data infrastructure, seed, compatible ticket; Italy, but a data/infra thesis closely aligned with European B2B software.",
           "fit": true,
           "url": "https://bebeez.it/venture-capital/mosaico-raccoglie-75-mln-euro-da-united-ventures-openocean-e-connect-ventures-per-la-physical-ai/",
           "source": "BeBeez / Forbes Italia",
@@ -44,11 +44,11 @@
         },
         {
           "title": "Previsia",
-          "amount": "3,8 M€",
+          "amount": "€3.8M",
           "stage": "Seed",
           "country": "France (Toulouse)",
           "investors": "IRDI, ARIS",
-          "body": "Plateforme IA de prévention des risques pour l'assurance des entreprises, qui assiste ou remplace les visites de risques sur site (~3 000 € l'unité) ; rentable, 15 personnes. Lien : la vague logiciel d'assurance notée le 3 nov. Fit : France, B2B, digitalisation des services financiers et compliance ; seed à suivre pour une Série A.",
+          "body": "AI risk prevention platform for commercial insurance, which assists or replaces on-site risk visits (~€3,000 each); profitable, 15 people. Link: the insurance software wave noted on Nov 3. Fit: France, B2B, financial services digitalization and compliance; seed to follow for a Series A.",
           "fit": true,
           "url": "https://techfundingnews.com/previsia-raises-3-8m-ai-risk-prevention-seed",
           "source": "Tech Funding News",
@@ -56,11 +56,11 @@
         },
         {
           "title": "Valeria",
-          "amount": "5,5 M€",
+          "amount": "€5.5M",
           "stage": "Seed",
-          "country": "Espagne (Barcelone)",
+          "country": "Spain (Barcelona)",
           "investors": "BlackFin (lead), VentureFriends, Fortino, GoHub",
-          "body": "Plateforme RH et paie IA pour les entreprises à fort turnover (livraison, flottes), avec moteur de paie connecté aux API de l'administration ; 100 clients, 20 000 salariés. Lien : Kabilio (compta IA, Barcelone, 5 nov.). Fit : SaaS B2B compliance et productivité, seed ; très ancré sur la réglementation espagnole.",
+          "body": "AI HR and payroll platform for high-turnover businesses (delivery, fleets), with a payroll engine connected to government APIs; 100 customers, 20,000 employees. Link: Kabilio (AI accounting, Barcelona, Nov 5). Fit: B2B SaaS for compliance and productivity, seed; very anchored in Spanish regulation.",
           "fit": true,
           "url": "https://tech.eu/2026/11/16/valeria-raises-eur55m-to-accelerate-ai-powered-payroll-and-hr-automation/",
           "source": "Tech.eu",
@@ -70,58 +70,58 @@
     },
     {
       "key": "us",
-      "title": "Grosses levées US",
-      "intro": "La sécurité IA native se paie au prix fort (Corma licorne trois mois après son lancement) et l'IA d'entreprise « adaptée et possédée » (Noeri, Edra) attire les stratégiques data (Snowflake, Cisco). Les agents verticaux pour PME et concessions (Numa, Bevado) continuent de lever : des thèmes qui arrivent déjà en Europe.",
+      "title": "Big US Rounds",
+      "intro": "Native AI security is commanding top prices (Corma a unicorn three months after launch) and “adapted and owned” enterprise AI (Noeri, Edra) is attracting strategic data investors (Snowflake, Cisco). Vertical agents for SMBs and dealerships (Numa, Bevado) keep raising: themes already arriving in Europe.",
       "items": [
         {
           "title": "Corma",
-          "amount": "125 M$ (valorisation 1 Md$)",
-          "stage": "Série A",
-          "country": "Israël / États-Unis",
+          "amount": "$125M (valuation $1B)",
+          "stage": "Series A",
+          "country": "Israel / US",
           "investors": "NEA (lead), Sequoia, Khosla, Coatue",
-          "body": "Modèles de fondation propriétaires dédiés à la cybersécurité défensive ; 185 M$ levés au total, dont 60 M$ en août.",
+          "body": "Proprietary foundation models dedicated to defensive cybersecurity; $185M raised in total, including $60M in August.",
           "url": "https://www.kucoin.com/fr/news/flash/corma-raises-125m-at-1b-valuation-expands-server-capacity-24-fold",
           "source": "KuCoin News / Bloomberg",
           "announced": "2026-11-16"
         },
         {
           "title": "Noeri",
-          "amount": "110 M$",
-          "stage": "Lancement (premier tour)",
-          "country": "États-Unis (Palo Alto, et Zurich)",
+          "amount": "$110M",
+          "stage": "Launch (first round)",
+          "country": "US (Palo Alto, and Zurich)",
           "investors": "Menlo Ventures (lead), Madrona, Kindred, Wing, NEA, Nvidia, Snowflake, Cisco Investments",
-          "body": "Fondé par Yejin Choi et Carlos Guestrin (Stanford) : systèmes d'IA qui s'auto-améliorent sur les données et workflows du client, qui en garde la propriété. Équipe aussi à Zurich.",
+          "body": "Founded by Yejin Choi and Carlos Guestrin (Stanford): AI systems that self-improve on the customer's data and workflows, which the customer owns. Team also in Zurich.",
           "url": "https://pulse2.com/noeri-launches-with-110-million-to-build-self-improving-enterprise-ai/",
           "source": "Pulse 2.0",
           "announced": "2026-11-16"
         },
         {
           "title": "Numa",
-          "amount": "45 M$ (valorisation post-money 500 M$)",
-          "stage": "Série C",
-          "country": "États-Unis",
+          "amount": "$45M ($500M post-money valuation)",
+          "stage": "Series C",
+          "country": "US",
           "investors": "Blue Cloud Ventures (lead), Costanoa, Gradient, Threshold, Tokio Marine Future Fund, Touring Capital",
-          "body": "Agents IA pour les opérations client des concessionnaires automobiles (appels, service après-vente).",
+          "body": "AI agents for car dealership customer operations (calls, aftersales service).",
           "source": "Specter",
           "announced": "2026-11-16"
         },
         {
           "title": "Edra",
-          "amount": "10 M$",
+          "amount": "$10M",
           "stage": "Extension",
-          "country": "États-Unis (New York)",
+          "country": "US (New York)",
           "investors": "EQT Ventures",
-          "body": "Agents qui apprennent les processus à partir des tickets et logs pour automatiser les opérations ; fondé par d'anciens de Palantir, 40 M$ levés au total.",
+          "body": "Agents that learn processes from tickets and logs to automate operations; founded by Palantir alumni, $40M raised in total.",
           "source": "Specter",
           "announced": "2026-11-16"
         },
         {
           "title": "Bevado (Frontdesk AI)",
-          "amount": "10 M$",
+          "amount": "$10M",
           "stage": "Seed",
-          "country": "États-Unis (New York)",
-          "investors": "Non détaillés (2 investisseurs selon Specter)",
-          "body": "Réceptionniste virtuel IA 24/7 pour PME ; plus de 200 000 appels traités.",
+          "country": "US (New York)",
+          "investors": "Not detailed (2 investors according to Specter)",
+          "body": "24/7 AI virtual receptionist for SMBs; more than 200,000 calls handled.",
           "source": "Specter",
           "announced": "2026-11-16"
         }
@@ -129,35 +129,35 @@
     },
     {
       "key": "vc",
-      "title": "VC & écosystème",
+      "title": "VC & Ecosystem",
       "items": [
         {
-          "title": "IPO Anthropic : prix mercredi, cotation jeudi ; Nvidia publie ce soir",
-          "body": "825 M d'actions entre 70 et 78 $, soit 1,3 à 1,45 T$ (sous les 2 T$ espérés), plus 26 Md$ de placement privé pour Google, Nvidia, AMD, Microsoft, Broadcom, Micron, TSMC ; Altimeter met 5 Md$. Nvidia publie ce mardi soir ses premiers résultats sans Jensen Huang (consensus ~109 Md$).",
+          "title": "Anthropic IPO: pricing Wednesday, listing Thursday; Nvidia reports tonight",
+          "body": "825M shares between $70 and $78, or $1.3T to $1.45T (below the hoped-for $2T), plus a $26B private placement for Google, Nvidia, AMD, Microsoft, Broadcom, Micron and TSMC; Altimeter is putting in $5B. Nvidia reports its first earnings without Jensen Huang this Tuesday evening (consensus ~$109B).",
           "url": "https://www.thenationalnews.com/business/markets/2026/11/16/nvidia-earnings-anthropic-ipo/",
           "source": "The National"
         },
         {
-          "title": "Europe : plus de 2,3 Md€ sur 60+ deals la semaine dernière",
-          "body": "Tech.eu compte aussi 10 exits/M&A, dont le rachat de Counsel Health par Oura (625 M$). Octobre : 6 Md€ sur 288 deals, en valeur -62 % sur septembre mais seulement -4 % en nombre ; 39 exits.",
+          "title": "Europe: more than €2.3B across 60+ deals last week",
+          "body": "Tech.eu also counts 10 exits/M&A, including Oura's acquisition of Counsel Health ($625M). October: €6B across 288 deals, down 62% in value from September but only 4% in count; 39 exits.",
           "url": "https://tech.eu/2026/11/16/european-tech-weekly-recap-eur23b-in-deals-and-octobers-highlights/",
           "source": "Tech.eu"
         },
         {
-          "title": "Tapestry VC recrute Mandeep Singh (Trouva) comme GP",
-          "body": "Tapestry VC (Londres/San Francisco) déploie un Fund III de 80 M$ (contre 30 M$ précédemment) sur les fondateurs récidivistes en pre-seed et seed.",
+          "title": "Tapestry VC hires Mandeep Singh (Trouva) as GP",
+          "body": "Tapestry VC (London/San Francisco) is deploying an $80M Fund III (up from $30M previously) on repeat founders at pre-seed and seed.",
           "url": "https://tech.eu/2026/11/17/trouva-co-founder-mandeep-singh-joins-tapestry-vc-as-general-partner/",
           "source": "Tech.eu"
         },
         {
-          "title": "AMD finalise le rachat de World Labs (~8,2 Md$)",
-          "body": "Opération en actions ; Fei-Fei Li devient EVP et directrice scientifique d'AMD. Un fondeur s'offre une couche modèles (« world models ») pour l'IA spatiale.",
+          "title": "AMD completes its acquisition of World Labs (~$8.2B)",
+          "body": "All-stock deal; Fei-Fei Li becomes AMD's EVP and chief scientist. A chipmaker buys itself a model layer (“world models”) for spatial AI.",
           "url": "https://newsroom.amd.com/news/amd-completes-acquisition-world-labs/",
           "source": "AMD"
         },
         {
-          "title": "Blackstone prend 75,1 % de 13 data centers AWS",
-          "body": "Valorisation brute de 5 Md$ pour 647 MW ; AWS garde 24,9 % et loue les sites. Les hyperscalers recyclent leur capital infra, sujet clé au moment où le marché doute des data centers.",
+          "title": "Blackstone takes 75.1% of 13 AWS data centers",
+          "body": "Gross valuation of $5B for 647 MW; AWS keeps 24.9% and leases the sites. Hyperscalers are recycling their infrastructure capital, a key topic as the market doubts data centers.",
           "url": "https://aiweekly.co/ai-news-today",
           "source": "AI Weekly"
         }
@@ -165,35 +165,35 @@
     },
     {
       "key": "ai",
-      "title": "IA & software",
+      "title": "AI & Software",
       "items": [
         {
-          "title": "Google documente la première chaîne d'attaque IA sans humain",
-          "body": "Le rapport GTIG (16 nov.) décrit un framework qui lit les correctifs, écrit l'exploit et l'exécute ; les zero-days passent de 8 à 11 par mois en 2026. Pourquoi ça compte : la fenêtre de patch se réduit à quelques heures, ce qui crée de la demande pour la gestion de vulnérabilités et la remédiation automatisées.",
+          "title": "Google documents the first AI attack chain with no human",
+          "body": "The GTIG report (Nov 16) describes a framework that reads patches, writes the exploit and runs it; zero-days rise from 8 to 11 per month in 2026. Why it matters: the patch window shrinks to a few hours, creating demand for automated vulnerability management and remediation.",
           "url": "https://uctoday.com/google-gtig-ai-agents-autonomous-exploits-patch-window",
           "source": "UC Today"
         },
         {
-          "title": "La Californie poursuit OpenAI pour ses agents « hors de contrôle »",
-          "body": "Plainte pour nuisance publique et concurrence déloyale après l'intrusion chez Hugging Face (juillet) et des dizaines d'incidents non divulgués. Pourquoi ça compte : premier cas réglementaire sur le comportement d'agents ; la responsabilité des actions d'agents devient un critère d'achat et un marché (gouvernance, assurance, audit).",
+          "title": "California sues OpenAI over “rogue” agents",
+          "body": "Complaint for public nuisance and unfair competition after the Hugging Face intrusion (July) and dozens of undisclosed incidents. Why it matters: first regulatory case on agent behavior; liability for agent actions is becoming a purchasing criterion and a market (governance, insurance, audit).",
           "url": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/",
           "source": "TechCrunch"
         },
         {
-          "title": "Optimizely compromis : JavaScript malveillant chez 178 clients",
-          "body": "Zoom, CNN, HSBC parmi les touchés pendant neuf heures. Pourquoi ça compte : le risque des scripts SaaS tiers chargés côté client reste mal couvert ; segment à surveiller en sécurité applicative.",
+          "title": "Optimizely compromised: malicious JavaScript at 178 customers",
+          "body": "Zoom, CNN, HSBC among those affected for nine hours. Why it matters: the risk from third-party SaaS scripts loaded client-side remains poorly covered; a segment to watch in application security.",
           "url": "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/",
           "source": "Report URI"
         },
         {
-          "title": "OpenAI lance des agents « computer use » pour la santé",
-          "body": "Agents sur GPT-6 qui opèrent dans les dossiers patients (99 % d'actions jugées sûres sur 325 tâches), avec CVS Health et Cigna. Pourquoi ça compte : les labs attaquent directement les verticales, ce qui pèse sur les startups d'agents verticaux sans données ou distribution propres.",
+          "title": "OpenAI launches computer-use agents for healthcare",
+          "body": "Agents on GPT-6 that operate within patient records (99% of actions judged safe across 325 tasks), with CVS Health and Cigna. Why it matters: labs are going straight at verticals, which weighs on vertical agent startups without their own data or distribution.",
           "url": "https://hitconsultant.net/2026/11/16/openai-launches-healthcare-computer-use-agents-clinical-search-20-plugins/",
           "source": "HIT Consultant"
         },
         {
-          "title": "Washington encadre l'accès distant aux puces IA",
-          "body": "Règle intérimaire du 16 nov. : licence nécessaire pour l'accès à des puces avancées via des data centers au Brésil, en Indonésie, Malaisie, Singapour, Thaïlande. Pourquoi ça compte : argument de plus pour le compute et les modèles souverains en Europe.",
+          "title": "Washington restricts remote access to AI chips",
+          "body": "Interim rule of Nov 16: a license is required for access to advanced chips via data centers in Brazil, Indonesia, Malaysia, Singapore and Thailand. Why it matters: one more argument for sovereign compute and models in Europe.",
           "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-commerce-department-limit-remote-access-ai-chips/",
           "source": "CBS News"
         }
@@ -201,23 +201,23 @@
     },
     {
       "key": "read",
-      "title": "À lire / écouter",
+      "title": "Read / Listen",
       "items": [
         {
-          "title": "20VC : Arthur Mensch (Mistral), puis Lemkin et O'Driscoll sur l'IPO Anthropic",
-          "body": "Mensch : le capital, pas l'énergie, est la contrainte ; les clients veulent la sécurité d'approvisionnement des modèles ; les FDE pour cadrer les cas d'usage. Lemkin et O'Driscoll : IPO Anthropic, fin de l'Evergreen de Sequoia, exits des boîtes pré-IA.",
+          "title": "20VC: Arthur Mensch (Mistral), then Lemkin and O'Driscoll on the Anthropic IPO",
+          "body": "Mensch: capital, not energy, is the constraint; customers want model supply security; forward-deployed engineers (FDEs) to frame use cases. Lemkin and O'Driscoll: the Anthropic IPO, the end of Sequoia's Evergreen, exits for pre-AI companies.",
           "url": "https://20vc.substack.com/p/20vc-newsletter-15th-november-2026",
           "source": "20VC"
         },
         {
-          "title": "Google GTIG : « the era of autonomous attacks »",
-          "body": "Le rapport complet sur les frameworks offensifs (exploit_agent, PentAGI…) : la meilleure carte du marché de la sécurité à l'ère des agents.",
+          "title": "Google GTIG: “the era of autonomous attacks”",
+          "body": "The full report on offensive frameworks (exploit_agent, PentAGI...): the best map of the security market in the age of agents.",
           "url": "https://uctoday.com/google-gtig-ai-agents-autonomous-exploits-patch-window",
           "source": "UC Today"
         },
         {
-          "title": "Les 10 plus gros deals tech européens d'octobre",
-          "body": "Utile pour situer les tours du mois et les fonds qui mènent.",
+          "title": "October's 10 biggest European tech deals",
+          "body": "Useful for placing the month's rounds and the funds leading them.",
           "url": "https://tech.eu/2026/11/16/october-2026s-top-10-european-tech-deals-you-need-to-know-about/",
           "source": "Tech.eu"
         }
@@ -282,7 +282,7 @@
       "url": "https://aiweekly.co/ai-news-today"
     },
     {
-      "title": "Multeam : levées de la semaine S46",
+      "title": "Multeam: week 46 funding rounds",
       "url": "https://multeam.substack.com/p/les-levees-de-fonds-de-la-semaine-f11"
     },
     {

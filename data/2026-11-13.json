@@ -1,42 +1,42 @@
 {
   "date": "2026-11-13",
-  "headline": "Jensen Huang quitte Nvidia (12 nov.) en pleine roadshow d'une IPO Anthropic six fois sursouscrite ; côté software, LangChain lève 300 M$ à 3 Md$, et en Europe Horus (Liège) cède 40 % sur une valorisation de 300 M€ pendant que SE3 Labs (Munich) lève 30 M$ auprès d'Accel.",
-  "summary": "Fenêtre du 12 au 13 novembre dominée par le choc de gouvernance chez Nvidia et la demande record pour l'IPO d'Anthropic. En Europe, peu de tours software B2B mais deux signaux nets : la compta pour PME et cabinets continue d'attirer le capital (Horus, Well), et Lakestar enchaîne les deals de logiciel de défense (SE3 Labs, UFORCE).",
+  "headline": "Jensen Huang steps down from Nvidia (Nov 12) in the middle of Anthropic's six-times-oversubscribed IPO roadshow; on the software side, LangChain raises $300M at $3B, and in Europe Horus (Liège) sells 40% at a €300M valuation while SE3 Labs (Munich) raises $30M from Accel.",
+  "summary": "The November 12 to 13 window was dominated by the governance shock at Nvidia and record demand for Anthropic's IPO. In Europe, few B2B software rounds but two clear signals: accounting for SMEs and firms keeps attracting capital (Horus, Well), and Lakestar keeps stacking defense software deals (SE3 Labs, UFORCE).",
   "sections": [
     {
       "key": "signals",
-      "title": "Ce qui se dessine",
+      "title": "What's taking shape",
       "items": [
         {
-          "title": "Compta PME : après les challengers IA, l'argent va aussi aux éditeurs installés",
-          "body": "Le 12 novembre, Horus Software (Liège, 4 000 comptables utilisateurs, quasi autofinancé) cède 40 % à Verto Growth sur une valorisation de 300 M€ (Dealroom), en s'appuyant sur l'obligation belge de facture électronique B2B en vigueur depuis janvier 2026 ; le même jour, Well (Paris) lève 3,6 M€ en pré-seed mené par Speedinvest pour récupérer automatiquement les factures fournisseurs des TPE. Cela prolonge la série Dougs (50 M€, 15 oct.), Ravical (29 oct.), Kabilio (10 M€, 5 nov.), Sumary et Numina (10 nov.). À creuser : les éditeurs comptables régionaux bootstrappés (France, DACH, Benelux) que la facture électronique rend stratégiques, cibles de growth minoritaire ou de rachat par les challengers IA mieux financés."
+          "title": "SME accounting: after the AI challengers, money also goes to established vendors",
+          "body": "On November 12, Horus Software (Liège, 4,000 accountant users, nearly self-funded) sells 40% to Verto Growth at a €300M valuation (Dealroom), leaning on Belgium's B2B e-invoicing mandate in force since January 2026; the same day, Well (Paris) raises €3.6M in pre-seed led by Speedinvest to automatically retrieve supplier invoices for very small businesses. This extends the series of Dougs (€50M, Oct 15), Ravical (Oct 29), Kabilio (€10M, Nov 5), Sumary and Numina (Nov 10). Worth digging into: bootstrapped regional accounting vendors (France, DACH, Benelux) that e-invoicing makes strategic, targets for minority growth deals or acquisition by better-funded AI challengers."
         },
         {
-          "title": "Lakestar enchaîne trois deals de logiciel de défense en huit jours",
-          "body": "Le 12 novembre, Lakestar participe à la Série A de 30 M$ de SE3 Labs (Munich, IA spatiale pour drones et systèmes autonomes, lead Accel) et aux 700 M$ d'UFORCE (Londres, 6 Md$), après avoir mené les 50 M€ de T-Unit (gestion de crise, 4 nov.). Cela confirme le signal du 10 novembre (Nominal, Onodrim) : la valeur se déplace vers la couche logicielle des systèmes de défense. À creuser : la perception, la fusion de capteurs et l'aide à la décision vendables aussi à l'industrie civile (inspection, logistique, sécurité des sites), où un ticket Série A reste accessible."
+          "title": "Lakestar stacks three defense software deals in eight days",
+          "body": "On November 12, Lakestar takes part in the $30M Series A of SE3 Labs (Munich, spatial AI for drones and autonomous systems, lead Accel) and in UFORCE's $700M (London, $6B), after leading T-Unit's €50M (crisis management, Nov 4). This confirms the November 10 signal (Nominal, Onodrim): value is shifting to the software layer of defense systems. Worth digging into: perception, sensor fusion and decision support that can also be sold to civilian industry (inspection, logistics, site security), where a Series A ticket remains accessible."
         },
         {
-          "title": "Outillage des agents : la consolidation se fait au sommet, aux US",
-          "body": "Le 12 novembre, LangChain lève 300 M$ à environ 3 Md$ (CapitalG) et prévoit de doubler ses effectifs, Mirendil lève 1 Md$ en Série A (Kleiner Perkins, Clearlake) pour automatiser la recherche en IA, et Luminal 25 M$ pour compiler et servir les modèles. La veille, Databricks lançait un agent Genie qui tourne en continu (11 nov.). En Europe, Nebuly (21 M$, 12 nov.) et Plurai (13 M$, 11 nov.) occupent l'évaluation et la mesure. À creuser : les briques européennes d'observabilité, d'évaluation et de gouvernance d'agents pour secteurs régulés, qui deviendront des cibles naturelles pour LangChain et les plateformes data."
+          "title": "Agent tooling: consolidation happens at the top, in the US",
+          "body": "On November 12, LangChain raises $300M at about $3B (CapitalG) and plans to double headcount, Mirendil raises $1B in Series A (Kleiner Perkins, Clearlake) to automate AI research, and Luminal $25M to compile and serve models. The day before, Databricks launched a Genie agent that runs continuously (Nov 11). In Europe, Nebuly ($21M, Nov 12) and Plurai ($13M, Nov 11) occupy evaluation and measurement. Worth digging into: European building blocks for agent observability, evaluation and governance for regulated sectors, which will become natural targets for LangChain and the data platforms."
         },
         {
-          "title": "Choc de gouvernance chez Nvidia, appétit intact pour Anthropic",
-          "body": "Nvidia confirme le 12 novembre la démission de Jensen Huang (acceptée le 11) et nomme sa DAF Colette Kress directrice générale par intérim ; l'action perd plus de 11 % en pré-ouverture. Le même jour, Bloomberg rapporte que l'IPO d'Anthropic (environ 1,4 T$, jusqu'à 64,4 Md$ levés plus 26 Md$ en placement privé, Nvidia y prenant environ 10 Md$) est six fois sursouscrite, alors qu'une gouverneure de la Fed alerte sur une correction possible. À creuser : l'exposition des startups européennes aux engagements de calcul et au financement fournisseur de Nvidia, et ce qu'une IPO réussie changerait aux valorisations des tours IA en cours."
+          "title": "Governance shock at Nvidia, appetite intact for Anthropic",
+          "body": "Nvidia confirms on November 12 the resignation of Jensen Huang (accepted on the 11th) and names its CFO Colette Kress interim CEO; the stock falls more than 11% in pre-market. The same day, Bloomberg reports that Anthropic's IPO (about $1.4T, up to $64.4B raised plus $26B in private placement, with Nvidia taking about $10B) is six times oversubscribed, while a Fed governor warns of a possible correction. Worth digging into: European startups' exposure to compute commitments and Nvidia's vendor financing, and what a successful IPO would change for the valuations of AI rounds in progress."
         }
       ]
     },
     {
       "key": "eu",
-      "title": "Levées Europe",
-      "intro": "Fenêtre du 12 au 13 novembre : flux software B2B modeste en Europe, dominé par la défense et la compta. Les gros tours hardware et défense (UFORCE, Agile Robots, Fractile) sont dans VC & écosystème ou déjà couverts hier ; Nebuly, Tano et sennder figuraient dans l'édition du 12.",
+      "title": "Europe rounds",
+      "intro": "Window from November 12 to 13: modest B2B software flow in Europe, dominated by defense and accounting. The big hardware and defense rounds (UFORCE, Agile Robots, Fractile) are in VC & ecosystem or were already covered yesterday; Nebuly, Tano and sennder appeared in the November 12 edition.",
       "items": [
         {
           "title": "SE3 Labs",
-          "amount": "30 M$ (25,5 M€ selon FrenchWeb)",
-          "stage": "Série A",
-          "country": "Allemagne (Munich)",
+          "amount": "$30M (€25.5M per FrenchWeb)",
+          "stage": "Series A",
+          "country": "Germany (Munich)",
           "investors": "Accel (lead), Lakestar, Keen Venture Partners, Seedcamp",
-          "body": "IA spatiale (vision 3D et LLM) qui permet aux drones et systèmes autonomes de comprendre leur environnement et d'obéir à la voix ; Hensoldt partenaire stratégique, seed de 5,5 M$ en juin. Lien : troisième deal défense de Lakestar en huit jours (T-Unit le 4 nov., UFORCE le 12). Fit : software B2B européen en Série A, IA appliquée en DACH ; tour au dessus de 15 M€ et verticale défense.",
+          "body": "Spatial AI (3D vision and LLMs) that lets drones and autonomous systems understand their environment and obey voice commands; Hensoldt is a strategic partner, $5.5M seed in June. Link: Lakestar's third defense deal in eight days (T-Unit on Nov 4, UFORCE on the 12th). Fit: European B2B software at Series A, applied AI in DACH; round above €15M and defense vertical.",
           "fit": true,
           "url": "https://www.thecodew.com/2026/11/venture-capital-watch-november-13.html",
           "source": "FrenchWeb, Specter",
@@ -44,11 +44,11 @@
         },
         {
           "title": "Griffin",
-          "amount": "20 M$",
-          "stage": "Série B",
-          "country": "Royaume-Uni (Londres)",
+          "amount": "$20M",
+          "stage": "Series B",
+          "country": "UK (London)",
           "investors": "Octagon Partners (lead), Breega, Notion Capital, NordicNinja, A+ Ventures, MassMutual Ventures",
-          "body": "Banque agréée qui fournit l'infrastructure bancaire en API (comptes, paiements, conformité) aux fintechs et plateformes ; post-money de 100 M$ selon Specter. Fit : Série B, montant compatible, infrastructure B2B avec Breega et Notion comme co-investisseurs européens ; modèle bancaire régulé et siège UK, moins cœur de thèse.",
+          "body": "Licensed bank that provides banking infrastructure via API (accounts, payments, compliance) to fintechs and platforms; $100M post-money per Specter. Fit: Series B, compatible amount, B2B infrastructure with Breega and Notion as European co-investors; regulated banking model and UK HQ, less core to the thesis.",
           "fit": true,
           "url": "https://tech.eu/2026/11/12/uk-banking-infrastructure-fintech-griffin-raises-20m/",
           "source": "Tech.eu",
@@ -56,33 +56,33 @@
         },
         {
           "title": "Horus Software",
-          "amount": "Non communiqué (40 % du capital, valorisation 300 M€)",
-          "stage": "Growth (minoritaire)",
-          "country": "Belgique (Liège)",
+          "amount": "Undisclosed (40% of equity, €300M valuation)",
+          "stage": "Growth (minority)",
+          "country": "Belgium (Liège)",
           "investors": "Verto Growth",
-          "body": "Logiciel de comptabilité et de facturation pour fiduciaires et PME, 4 000 comptables utilisateurs, vise la Flandre et le Luxembourg face à Exact Online et Yuki ; Specter affiche un montant de 332 M$ qui ressemble à une valorisation, non retenu. Lien : prolonge la vague compta (Dougs, Kabilio, Sumary) et Well le même jour. Fit : SaaS compta et compliance au Benelux, mais opération growth hors stade Seed à Série B.",
+          "body": "Accounting and invoicing software for accounting firms and SMEs, 4,000 accountant users, targeting Flanders and Luxembourg against Exact Online and Yuki; Specter shows an amount of $332M that looks like a valuation, not used. Link: extends the accounting wave (Dougs, Kabilio, Sumary) and Well the same day. Fit: accounting and compliance SaaS in Benelux, but a growth deal outside the Seed to Series B stage.",
           "url": "https://dealroom.co/news/172026-belgium-s-horus-raises-growth-round-at-300m-valuation-to-take-on-flander/",
           "source": "Dealroom, De Tijd via ITdaily",
           "announced": "2026-11-12"
         },
         {
           "title": "Well",
-          "amount": "3,6 M€ (4 M$)",
-          "stage": "Pré-seed",
+          "amount": "€3.6M ($4M)",
+          "stage": "Pre-seed",
           "country": "France",
           "investors": "Speedinvest (lead), Kima Ventures, 199 Ventures, Purple Ventures, Relics Ventures, Source Ventures, OPRTRS Club",
-          "body": "Automatise la récupération des factures fournisseurs et les tâches finance des TPE et PME, avec un assistant IA sur WhatsApp. Lien : même jour que Horus, et suite de Dougs et Numina côté outil direct aux PME. Fit : France, productivité finance pour PME, mais encore au stade pré-seed.",
+          "body": "Automates supplier invoice retrieval and finance tasks for very small businesses and SMEs, with an AI assistant on WhatsApp. Link: same day as Horus, and a follow-on to Dougs and Numina on the direct-to-SME tool side. Fit: France, finance productivity for SMEs, but still at pre-seed stage.",
           "url": "https://www.frenchweb.fr/breaking-news/well-lance-son-assistant-ia-sur-whatsapp-et-annonce-une-levee-de-3-6-millions-d-euros/311dda84-d953-4de4-8526-9db6d5b373e3",
           "source": "FrenchWeb, Specter",
           "announced": "2026-11-12"
         },
         {
           "title": "Opdo",
-          "amount": "2,3 M$ (≈ 2 M€)",
-          "stage": "Pré-seed",
-          "country": "Allemagne (Berlin) et États-Unis",
+          "amount": "$2.3M (≈ €2M)",
+          "stage": "Pre-seed",
+          "country": "Germany (Berlin) and US",
           "investors": "Angular Ventures (lead), Inflection, Tiny.vc",
-          "body": "IA qui automatise l'ingénierie optique, de la conception aux composants, en se branchant dans Zemax et CODE V et en bouclant sur les données de fabrication. Lien : même logique que SPARETECH (10 nov.), le logiciel qui digitalise un métier d'ingénieur industriel. Fit : digitalisation de l'industrie, DACH, mais très tôt et en partie US.",
+          "body": "AI that automates optical engineering, from design to components, by plugging into Zemax and CODE V and closing the loop on manufacturing data. Link: same logic as SPARETECH (Nov 10), software that digitizes an industrial engineering discipline. Fit: digitalization of industry, DACH, but very early and partly US.",
           "url": "https://tech.eu/2026/11/12/berlin-la-startup-opdo-raises-23m-to-automate-optical-engineering-with-ai/",
           "source": "Tech.eu",
           "announced": "2026-11-12"
@@ -91,70 +91,70 @@
     },
     {
       "key": "us",
-      "title": "Grosses levées US",
-      "intro": "Les plus gros chèques vont à la couche outils et recherche de l'IA (Mirendil, LangChain, Luminal) et aux infrastructures de données financières (Databento) : le capital se concentre sur ceux qui équipent les agents plutôt que sur les applications. Pour l'Europe, la fenêtre se ferme sur les frameworks horizontaux, mais l'évaluation, la gouvernance et l'IA pour les MSP (Hatz AI) restent des angles exportables.",
+      "title": "Big US rounds",
+      "intro": "The biggest checks go to the AI tooling and research layer (Mirendil, LangChain, Luminal) and to financial data infrastructure (Databento): capital is concentrating on those equipping agents rather than on applications. For Europe, the window is closing on horizontal frameworks, but evaluation, governance and AI for MSPs (Hatz AI) remain exportable angles.",
       "items": [
         {
           "title": "Mirendil",
-          "amount": "1 Md$ (valorisation rapportée autour de 5 Md$)",
-          "stage": "Série A",
-          "country": "États-Unis (San Francisco)",
-          "investors": "Kleiner Perkins et Clearlake Capital (leads), Battery Ventures, Doerr Capital, Google, M13, Pear VC",
-          "body": "Fondée par d'anciens d'Anthropic, construit des systèmes qui automatisent l'entraînement de modèles, le code et les expériences scientifiques ; 200 M$ en seed fin juin, soit cinq fois plus en moins de cinq mois.",
+          "amount": "$1B (reported valuation around $5B)",
+          "stage": "Series A",
+          "country": "US (San Francisco)",
+          "investors": "Kleiner Perkins and Clearlake Capital (leads), Battery Ventures, Doerr Capital, Google, M13, Pear VC",
+          "body": "Founded by Anthropic alumni, builds systems that automate model training, coding and scientific experiments; $200M seed in late June, five times more in under five months.",
           "url": "https://www.securities.io/mirendil-raises-1-billion-series-a-for-agent-led-ai-research-tools/",
           "source": "Securities.io",
           "announced": "2026-11-12"
         },
         {
           "title": "LangChain",
-          "amount": "300 M$ (valorisation environ 3 Md$)",
-          "stage": "Série C",
-          "country": "États-Unis",
+          "amount": "$300M (valuation about $3B)",
+          "stage": "Series C",
+          "country": "US",
           "investors": "CapitalG (lead), IVP, Sapphire Ventures, GIC, DFJ Growth",
-          "body": "Frameworks open source d'agents (LangChain, LangGraph, Deep Agents) et LangSmith pour évaluer et superviser les agents en production ; vise 850 salariés fin 2027. Lien : écho direct à Nebuly et Plurai (11 et 12 nov.).",
+          "body": "Open source agent frameworks (LangChain, LangGraph, Deep Agents) and LangSmith to evaluate and monitor agents in production; targets 850 employees by end of 2027. Link: direct echo of Nebuly and Plurai (Nov 11 and 12).",
           "url": "https://siliconangle.com/2026/11/12/ai-agent-tooling-provider-langchain-secures-300m-investment/",
           "source": "SiliconANGLE",
           "announced": "2026-11-12"
         },
         {
           "title": "Imprint",
-          "amount": "130 M$ (valorisation environ 1,9 Md$)",
-          "stage": "Tour non précisé",
-          "country": "États-Unis",
+          "amount": "$130M (valuation about $1.9B)",
+          "stage": "Round not specified",
+          "country": "US",
           "investors": "Khosla Ventures (lead), Hedosophia, Ribbit Capital, Thrive Capital",
-          "body": "Infrastructure de cartes co-marquées, crédit, fidélité et données client pour les marques grand public.",
+          "body": "Co-branded card, credit, loyalty and customer data infrastructure for consumer brands.",
           "url": "https://techstartups.com/2026/11/12/startup-funding-news-today-november-12-2026-fractile-uforce-agile-robots-imprint-more/",
           "source": "Tech Startups",
           "announced": "2026-11-12"
         },
         {
           "title": "Databento",
-          "amount": "100 M$ (valorisation 1,1 Md$)",
-          "stage": "Série C",
-          "country": "États-Unis (Salt Lake City)",
+          "amount": "$100M ($1.1B valuation)",
+          "stage": "Series C",
+          "country": "US (Salt Lake City)",
           "investors": "Fifth Down Capital (lead), NEA, DRW VC, Tribe Capital, Hedosophia, Fitch Ventures",
-          "body": "Données de marché temps réel et historiques par API (futures, options, actions) ; deuxième tour en quatre mois après 97 M$ en juillet.",
+          "body": "Real-time and historical market data via API (futures, options, equities); second round in four months after $97M in July.",
           "url": "https://infotechlead.com/tech/vc-funding-deals-firmly-mirendil-langchain-databento-99604",
           "source": "InfotechLead",
           "announced": "2026-11-12"
         },
         {
           "title": "Luminal",
-          "amount": "25 M$",
-          "stage": "Série A",
-          "country": "États-Unis (San Francisco)",
+          "amount": "$25M",
+          "stage": "Series A",
+          "country": "US (San Francisco)",
           "investors": "Standard Capital (lead), Felicis, Liquid 2 Ventures, Saga Ventures, Y Combinator",
-          "body": "Compile les modèles PyTorch en code natif optimisé et propose de l'inférence serverless, plus de 100 clients entreprises revendiqués.",
+          "body": "Compiles PyTorch models into optimized native code and offers serverless inference, claims more than 100 enterprise customers.",
           "source": "Specter",
           "announced": "2026-11-12"
         },
         {
           "title": "Hatz AI",
-          "amount": "24 M$",
-          "stage": "Série A",
-          "country": "États-Unis (New York)",
+          "amount": "$24M",
+          "stage": "Series A",
+          "country": "US (New York)",
           "investors": "Nadia Partners (lead), The Private Shares Fund, Vestigo Ventures",
-          "body": "Système d'exploitation IA qui permet aux MSP (infogérants) de revendre de l'IA en service à leurs clients PME ; canal de distribution transposable en Europe.",
+          "body": "AI operating system that lets MSPs (managed service providers) resell AI as a service to their SME customers; a distribution channel transferable to Europe.",
           "source": "Specter",
           "announced": "2026-11-12"
         }
@@ -162,41 +162,41 @@
     },
     {
       "key": "vc",
-      "title": "VC & écosystème",
+      "title": "VC & ecosystem",
       "items": [
         {
-          "title": "Jensen Huang démissionne de Nvidia, Colette Kress directrice générale par intérim",
-          "body": "Démission acceptée le 11 novembre et confirmée le 12, quelques jours après la révélation d'une liaison avec une personne présentée comme une espionne présumée ; Harvey Jones devient le premier président du conseil. L'action perd plus de 11 % en pré-ouverture. Nvidia est aussi un investisseur majeur de l'écosystème (Agile Robots, Pigment, Anthropic).",
+          "title": "Jensen Huang resigns from Nvidia, Colette Kress interim CEO",
+          "body": "Resignation accepted on November 11 and confirmed on the 12th, days after the revelation of a relationship with a person described as an alleged spy; Harvey Jones becomes the first board chair. The stock falls more than 11% in pre-market. Nvidia is also a major investor in the ecosystem (Agile Robots, Pigment, Anthropic).",
           "url": "https://techcrunch.com/2026/11/12/nvidias-jensen-huang-resigns-chipmaker-names-cfo-colette-kress-as-interim-ceo/",
           "source": "TechCrunch"
         },
         {
-          "title": "IPO Anthropic : six fois sursouscrite",
-          "body": "Selon Bloomberg (12 nov.), les ordres représentent environ six fois les titres offerts pour une valorisation d'environ 1,4 T$ et jusqu'à 90,4 Md$ levés avec le placement privé ; cotation prévue le 19 novembre selon CNBC, ticker ANT. Le revenu annualisé atteint 81 Md$ fin octobre.",
+          "title": "Anthropic IPO: six times oversubscribed",
+          "body": "Per Bloomberg (Nov 12), orders represent about six times the shares offered at a valuation of about $1.4T and up to $90.4B raised including the private placement; listing planned for November 19 per CNBC, ticker ANT. Annualized revenue reached $81B at the end of October.",
           "url": "https://finance.yahoo.com/markets/stocks/articles/ai-trade-barometer-anthropic-ipo-231418743.html",
           "source": "Yahoo Finance, Bloomberg"
         },
         {
-          "title": "UFORCE lève 700 M$ en Série A à 6 Md$",
-          "body": "Le spécialiste des drones et systèmes autonomes fondé en Ukraine et basé à Londres lève auprès de Valor Equity Partners et du UK National Wealth Fund (co-leads), avec Menlo, Lakestar et Hiro Capital ; tour précédent à environ 1 Md$ en mars.",
+          "title": "UFORCE raises $700M Series A at $6B",
+          "body": "The drone and autonomous systems specialist founded in Ukraine and based in London raises from Valor Equity Partners and the UK National Wealth Fund (co-leads), with Menlo, Lakestar and Hiro Capital; previous round at about $1B in March.",
           "url": "https://tech.eu/2026/11/12/ukrainian-defence-tech-uforce-raises-700m-series-a-at-6b-valuation/",
           "source": "Tech.eu"
         },
         {
-          "title": "Norwest boucle 4 Md$ pour son fonds 18",
-          "body": "Plus gros fonds de son histoire, avec Wells Fargo comme unique LP, pour investir aux US, en Inde et en Israël ; environ 18 Md$ sous gestion.",
+          "title": "Norwest closes $4B for its fund 18",
+          "body": "Largest fund in its history, with Wells Fargo as sole LP, to invest in the US, India and Israel; about $18B under management.",
           "url": "https://www.thecodew.com/2026/11/venture-capital-watch-november-13.html",
           "source": "The CODEW"
         },
         {
-          "title": "Europe : 6 Md€ levés en octobre, en baisse de 62 %",
-          "body": "Tech.eu compte 288 deals en octobre (contre 300 en septembre) pour environ 6 Md€, le Royaume-Uni en tête (2,6 Md€, 75 deals), dix tours au dessus de 100 M€ et 39 sorties.",
+          "title": "Europe: €6B raised in October, down 62%",
+          "body": "Tech.eu counts 288 deals in October (versus 300 in September) for about €6B, with the UK in the lead (€2.6B, 75 deals), ten rounds above €100M and 39 exits.",
           "url": "https://tech.eu/2026/11/12/european-tech-startups-raise-eur6b-in-october-as-healthtech-leads-investment/",
           "source": "Tech.eu"
         },
         {
-          "title": "EIC Scaling Club : 4 Md€ levés, mais 80 % via des tours avec co-investisseur public",
-          "body": "Les 120 deeptechs du club ont levé plus de 4 Md€ depuis leur entrée, avec un tour moyen de 60,6 M€ contre 39,7 M€ pour un groupe témoin ; le rapport pointe toujours le manque de capital de croissance.",
+          "title": "EIC Scaling Club: €4B raised, but 80% via rounds with a public co-investor",
+          "body": "The club's 120 deeptechs have raised more than €4B since joining, with an average round of €60.6M versus €39.7M for a control group; the report still points to the lack of growth capital.",
           "url": "https://tech.eu/2026/11/12/eic-scaling-club-companies-raise-eur4b-outpacing-european-deeptech-peers/",
           "source": "Tech.eu"
         }
@@ -204,29 +204,29 @@
     },
     {
       "key": "ai",
-      "title": "IA & software",
+      "title": "AI & software",
       "items": [
         {
-          "title": "Databricks lance un agent Genie qui tourne en continu",
-          "body": "Annoncé le 11 novembre, l'agent travaille en arrière plan sur des tâches longues, avec une fonction Ontology qui relie collaborateurs, projets et données. Pourquoi ça compte : les plateformes data absorbent la couche agent, ce qui réduit l'espace des startups d'analytics conversationnel et pousse vers des usages verticaux.",
+          "title": "Databricks launches a Genie agent that runs continuously",
+          "body": "Announced November 11, the agent works in the background on long tasks, with an Ontology feature that links colleagues, projects and data. Why it matters: data platforms are absorbing the agent layer, which shrinks the room for conversational analytics startups and pushes toward vertical use cases.",
           "url": "https://fortune.com/2026/11/11/databricks/",
           "source": "Fortune"
         },
         {
-          "title": "CoreWeave finance sa croissance par les prépaiements clients",
-          "body": "La société attend environ 9 Md$ de prépaiements et dépôts sur trois mois et raccourcit ses contrats, malgré un chiffre d'affaires trimestriel en hausse de 168 % à 3,66 Md$ et une perte nette de 709 M$. Pourquoi ça compte : le coût et les conditions du calcul se durcissent, avec un impact sur la marge brute des startups d'IA appliquée.",
+          "title": "CoreWeave funds its growth through customer prepayments",
+          "body": "The company expects about $9B in prepayments and deposits over three months and is shortening its contracts, despite quarterly revenue up 168% to $3.66B and a net loss of $709M. Why it matters: the cost and terms of compute are hardening, with an impact on the gross margin of applied AI startups.",
           "url": "https://techcrunch.com/2026/11/11/coreweave-turns-to-customer-prepayments-shorter-contracts-to-fund-ai-growth/",
           "source": "TechCrunch"
         },
         {
-          "title": "United refuse que des agents IA réservent ses vols",
-          "body": "La compagnie accepte que les assistants affichent ses offres mais exige que le client finalise l'achat (données personnelles, erreurs, règles aériennes). Pourquoi ça compte : les grands comptes vont exiger autorisation et traçabilité avant d'ouvrir leurs canaux aux agents, ce qui valorise la couche d'identité et de contrôle.",
+          "title": "United refuses to let AI agents book its flights",
+          "body": "The airline accepts that assistants display its offers but requires the customer to complete the purchase (personal data, errors, airline rules). Why it matters: large accounts will demand authorization and traceability before opening their channels to agents, which boosts the value of the identity and control layer.",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1031623/united-unauthorized-ai-agents",
           "source": "The Verge"
         },
         {
-          "title": "Google lance l'API Gemini Decisions",
-          "body": "Pensée pour des décisions rapides (oui ou non, choix multiples, scoring), jusqu'à 1 000 questions par requête, à partir de 0,10 $ le million de jetons en entrée. Pourquoi ça compte : la classification et le scoring à grande échelle deviennent une commodité, ce qui fragilise les SaaS dont la valeur repose sur ces seules tâches.",
+          "title": "Google launches the Gemini Decisions API",
+          "body": "Designed for fast decisions (yes or no, multiple choice, scoring), up to 1,000 questions per request, starting at $0.10 per million input tokens. Why it matters: large-scale classification and scoring are becoming a commodity, which weakens SaaS products whose value rests on those tasks alone.",
           "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
           "source": "Google"
         }
@@ -234,23 +234,23 @@
     },
     {
       "key": "read",
-      "title": "À lire / écouter",
+      "title": "Read / listen",
       "items": [
         {
-          "title": "Tech.eu : le rapport d'octobre sur le financement européen",
-          "body": "Les chiffres du mois (6 Md€, 288 deals, poids du Royaume-Uni) et le PDF téléchargeable, utiles pour situer le marché avant un comité.",
+          "title": "Tech.eu: the October report on European funding",
+          "body": "The month's figures (€6B, 288 deals, weight of the UK) and the downloadable PDF, useful for situating the market before an investment committee.",
           "url": "https://tech.eu/2026/11/12/european-tech-startups-raise-eur6b-in-october-as-healthtech-leads-investment/",
           "source": "Tech.eu"
         },
         {
-          "title": "Dealroom : Horus veut défier la Flandre",
-          "body": "Un cas d'école de growth minoritaire sur un éditeur comptable bootstrappé, porté par la facture électronique obligatoire.",
+          "title": "Dealroom: Horus wants to take on Flanders",
+          "body": "A textbook case of minority growth investment in a bootstrapped accounting vendor, driven by mandatory e-invoicing.",
           "url": "https://dealroom.co/news/172026-belgium-s-horus-raises-growth-round-at-300m-valuation-to-take-on-flander/",
           "source": "Dealroom"
         },
         {
-          "title": "Stratechery : entretien avec Jensen Huang sur le calcul accéléré",
-          "body": "À relire à la lumière de son départ : la vision stratégique qu'il portait chez Nvidia et ce qui dépend désormais de sa succession.",
+          "title": "Stratechery: interview with Jensen Huang on accelerated computing",
+          "body": "Worth rereading in light of his departure: the strategic vision he carried at Nvidia and what now depends on his succession.",
           "url": "https://stratechery.com/2026/an-interview-with-nvidia-ceo-jensen-huang-about-accelerated-computing/",
           "source": "Stratechery"
         }
@@ -263,11 +263,11 @@
       "url": "https://techcrunch.com/2026/11/12/nvidias-jensen-huang-resigns-chipmaker-names-cfo-colette-kress-as-interim-ceo/"
     },
     {
-      "title": "Maddyness : Jensen Huang démissionne",
+      "title": "Maddyness: Jensen Huang resigns",
       "url": "https://maddyness.com/2026/11/12/seisme-dans-la-tech-le-patron-de-nvidia-jensen-huang-demissionne"
     },
     {
-      "title": "Yahoo Finance : Anthropic IPO six fois sursouscrite",
+      "title": "Yahoo Finance: Anthropic IPO six times oversubscribed",
       "url": "https://finance.yahoo.com/markets/stocks/articles/ai-trade-barometer-anthropic-ipo-231418743.html"
     },
     {
@@ -283,7 +283,7 @@
       "url": "https://itdaily.com/news/business/horus-software-french-investor/"
     },
     {
-      "title": "The CODEW : Venture Capital Watch, 13 novembre",
+      "title": "The CODEW: Venture Capital Watch, November 13",
       "url": "https://www.thecodew.com/2026/11/venture-capital-watch-november-13.html"
     },
     {
@@ -299,7 +299,7 @@
       "url": "https://tech.eu/2026/11/12/ukrainian-defence-tech-uforce-raises-700m-series-a-at-6b-valuation/"
     },
     {
-      "title": "FrenchWeb : Well lève 3,6 M€",
+      "title": "FrenchWeb: Well raises €3.6M",
       "url": "https://www.frenchweb.fr/breaking-news/well-lance-son-assistant-ia-sur-whatsapp-et-annonce-une-levee-de-3-6-millions-d-euros/311dda84-d953-4de4-8526-9db6d5b373e3"
     },
     {
@@ -315,7 +315,7 @@
       "url": "https://infotechlead.com/tech/vc-funding-deals-firmly-mirendil-langchain-databento-99604"
     },
     {
-      "title": "Tech Startups : funding news 12 novembre",
+      "title": "Tech Startups: funding news, November 12",
       "url": "https://techstartups.com/2026/11/12/startup-funding-news-today-november-12-2026-fractile-uforce-agile-robots-imprint-more/"
     },
     {
@@ -327,7 +327,7 @@
       "url": "https://tech.eu/2026/11/12/eic-scaling-club-companies-raise-eur4b-outpacing-european-deeptech-peers/"
     },
     {
-      "title": "The Neuron : AI news 12 novembre",
+      "title": "The Neuron: AI news, November 12",
       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-thursday-november-12-2026/"
     },
     {

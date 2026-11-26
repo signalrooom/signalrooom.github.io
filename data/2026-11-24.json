@@ -1,42 +1,42 @@
 {
   "date": "2026-11-24",
-  "headline": "Sierra lève 1,75 Md$ à 30 Md$ et double sa valorisation en six mois (23 nov.), Marlowe réunit 277 M$ en seed pour l'inférence multi-puces, et en Europe Playbook (Berlin, 8 M€) finance la conformité automatisée des sciences de la vie pendant qu'Agon lève 70 M$ dans l'IA de défense.",
-  "summary": "Fenêtre du lundi 23 au mardi 24 novembre : trois levées software B2B européennes vérifiées, toutes du 23, sur la conformité, la fraude bancaire et l'entraînement d'IA de défense. Côté US, les méga-tours vont aux agents de relation client et à l'inférence hors Nvidia, le jour où Nvidia rappelle Jensen Huang.",
+  "headline": "Sierra raises $1.75B at a $30B valuation, doubling it in six months (Nov 23), Marlowe gathers $277M in seed for multi-chip inference, and in Europe Playbook (Berlin, €8M) funds automated compliance for life sciences while Agon raises $70M in defense AI.",
+  "summary": "Monday Nov 23 to Tuesday Nov 24 window: three verified European B2B software rounds, all on the 23rd, covering compliance, bank fraud and defense AI training. In the US, mega-rounds go to customer-relationship agents and non-Nvidia inference, the day Nvidia brings Jensen Huang back.",
   "sections": [
     {
       "key": "signals",
-      "title": "Ce qui se dessine",
+      "title": "What's taking shape",
       "items": [
         {
-          "title": "Inférence hors Nvidia : un seed à 277 M$ et des rachats en série",
-          "body": "Marlowe lève 277 M$ en seed à 1,15 Md$ (Accel, 23 nov.) pour une « usine d'IA » qui répartit l'inférence entre puces de plusieurs fabricants, le jour où Nvidia rappelle Jensen Huang, et Amazon a conclu le rachat de la technologie d'optimisation de Decart pour faire tourner les modèles sur Trainium (rapporté le 24 nov.). Cela prolonge Luminal (25 M$, 12 nov.) et Daisytuner (6 M€, Darmstadt, 16 nov.) sur la portabilité des modèles. À creuser : les briques européennes d'orchestration et de compilation multi-puces vendues aux industriels et aux clouds souverains, qui ont désormais des comparables de valorisation et de sortie."
+          "title": "Non-Nvidia inference: a $277M seed and serial acquisitions",
+          "body": "Marlowe raises a $277M seed at $1.15B (Accel, Nov 23) for an “AI factory” that spreads inference across chips from several manufacturers, the day Nvidia brings Jensen Huang back, and Amazon has closed the purchase of Decart's optimization technology to run models on Trainium (reported Nov 24). This extends Luminal ($25M, Nov 12) and Daisytuner (€6M, Darmstadt, Nov 16) on model portability. Worth digging into: European multi-chip orchestration and compilation building blocks sold to industrials and sovereign clouds, which now have valuation and exit comparables."
         },
         {
-          "title": "Défense : la couche d'entraînement des IA se finance vite",
-          "body": "Agon (Londres, Berlin) lève 70 M$ en Série A à 450 M$ le 23 nov., moins de six mois après un seed de 30 M$, avec Northzone en lead, Lakestar au tour et, pour la première fois ensemble, le Sovereign AI Fund britannique et le NSSIF. Lakestar enchaîne après SE3 Labs (12 nov.) et T-Unit (4 nov.), et le récap Multeam du 23 nov. recense Stryx AI (7,7 M€, détection de drones). À creuser : la simulation et les données synthétiques à double usage (tests de robots, inspection industrielle, sécurité de sites), où les tickets restent de taille Seed ou Série A."
+          "title": "Defense: the AI training layer is getting funded fast",
+          "body": "Agon (London, Berlin) raises a $70M Series A at $450M on Nov 23, less than six months after a $30M seed, with Northzone leading, Lakestar in the round and, for the first time together, the UK Sovereign AI Fund and NSSIF. Lakestar follows SE3 Labs (Nov 12) and T-Unit (Nov 4), and the Multeam recap of Nov 23 lists Stryx AI (€7.7M, drone detection). Worth digging into: dual-use simulation and synthetic data (robot testing, industrial inspection, site security), where tickets remain Seed or Series A size."
         },
         {
-          "title": "Conformité et fraude : l'IA s'installe dans les industries régulées",
-          "body": "Le 23 nov., Playbook (Berlin) lève 8 M€ pour automatiser procédures et instructions de travail sous contrainte réglementaire en sciences de la vie, et Acorda (Londres) 1,8 M£ pour que banques et prestataires de paiement partagent leurs signaux de fraude avant que l'argent ne parte. Cela suit NABU (KYC, 17 nov.), Disseqt AI (gouvernance de l'IA en finance, 18 nov.) et Perry AI (18 nov.). À creuser : la conformité opérationnelle (GMP, qualité, audit) pour la pharma et l'industrie en DACH et en France, et les réseaux de partage de données anti-fraude entre établissements européens."
+          "title": "Compliance and fraud: AI settles into regulated industries",
+          "body": "On Nov 23, Playbook (Berlin) raises €8M to automate procedures and work instructions under regulatory constraints in life sciences, and Acorda (London) raises £1.8M so banks and payment providers can share fraud signals before the money leaves. This follows NABU (KYC, Nov 17), Disseqt AI (AI governance in finance, Nov 18) and Perry AI (Nov 18). Worth digging into: operational compliance (GMP, quality, audit) for pharma and industry in DACH and France, and anti-fraud data-sharing networks between European institutions."
         },
         {
-          "title": "Agents de relation client : Sierra double sa valorisation en six mois",
-          "body": "Sierra lève 1,75 Md$ à 30 Md$ post-money le 23 nov. (Greenoaks et Lightspeed), contre environ 15,8 Md$ en mai, en vendant ses agents au résultat obtenu plutôt qu'à la licence. Cela confirme le signal « l'IA vendue au résultat » du 10 nov. (Coframe). À creuser : les agents de service client européens spécialisés (assurance, énergie, télécoms, services publics) et, en due diligence, la part du revenu indexée sur des résultats mesurés."
+          "title": "Customer-relationship agents: Sierra doubles its valuation in six months",
+          "body": "Sierra raises $1.75B at $30B post-money on Nov 23 (Greenoaks and Lightspeed), versus about $15.8B in May, selling its agents on outcomes achieved rather than licenses. This confirms the “AI sold on outcomes” signal of Nov 10 (Coframe). Worth digging into: specialized European customer-service agents (insurance, energy, telecom, public services) and, in due diligence, the share of revenue indexed to measured outcomes."
         }
       ]
     },
     {
       "key": "eu",
-      "title": "Levées Europe",
-      "intro": "Trois levées software B2B européennes vérifiées dans la fenêtre (23 et 24 nov.), toutes annoncées le 23. coprod (Suisse, 6 M$ en pré-seed, 23 nov.) est écartée car son produit est d'abord du matériel robotique. Le récap Multeam de la semaine 47 (Revio, Stryx AI, Qluster…) porte sur des tours antérieurs à la fenêtre.",
+      "title": "Europe Rounds",
+      "intro": "Three verified European B2B software rounds in the window (Nov 23 and 24), all announced on the 23rd. coprod (Switzerland, $6M pre-seed, Nov 23) is excluded because its product is primarily robotics hardware. The Multeam week 47 recap (Revio, Stryx AI, Qluster…) covers rounds prior to the window.",
       "items": [
         {
           "title": "Playbook",
-          "amount": "8 M€ (≈ 8,7 M$)",
+          "amount": "€8M (≈ $8.7M)",
           "stage": "Seed",
-          "country": "Allemagne (Berlin)",
+          "country": "Germany (Berlin)",
           "investors": "Heal Capital (lead), Bayern Kapital, Capnamic",
-          "body": "Logiciel qui automatise les procédures opératoires (SOP) et instructions de travail pour garantir la conformité réglementaire dans les sciences de la vie ; environ 27 salariés. Lien : même semaine qu'Acorda et dans la lignée de NABU et Disseqt AI sur la conformité outillée par l'IA. Fit : très bon, software B2B DACH, seed, compliance et digitalisation de l'industrie.",
+          "body": "Software that automates standard operating procedures (SOPs) and work instructions to ensure regulatory compliance in life sciences; about 27 employees. Link: same week as Acorda and in line with NABU and Disseqt AI on AI-enabled compliance. Fit: very good, DACH B2B software, seed, compliance and industry digitalization.",
           "fit": true,
           "url": "https://www.startbase.com/news/playbook-erhaelt-8-millionen-euro-fuer-ki-infrastruktur-in-regulierten-branchen",
           "source": "Startbase / Specter",
@@ -44,11 +44,11 @@
         },
         {
           "title": "Agon",
-          "amount": "70 M$ (valorisation 450 M$)",
-          "stage": "Série A",
-          "country": "Royaume-Uni / Allemagne (Londres, Berlin)",
+          "amount": "$70M (valuation $450M)",
+          "stage": "Series A",
+          "country": "UK / Germany (London, Berlin)",
           "investors": "Northzone (lead), Lakestar, XYZ, Lux Capital, Global Founders Capital, Speedinvest, UK Sovereign AI Fund, NSSIF, Roelof Botha",
-          "body": "Environnements de combat synthétiques et infrastructure d'entraînement d'IA souveraine pour tester drones, anti-drones et systèmes autonomes ; environ 100 M$ levés depuis la création en 2026. Lien : Lakestar poursuit sa série défense (SE3 Labs le 12 nov., T-Unit le 4 nov.). Fit : moyen, software B2B avec bureau à Berlin et Série A, mais tour de 70 M$ et valorisation élevée ; plutôt un repère de marché.",
+          "body": "Synthetic combat environments and sovereign AI training infrastructure to test drones, counter-drones and autonomous systems; about $100M raised since its founding in 2026. Link: Lakestar continues its defense series (SE3 Labs on Nov 12, T-Unit on Nov 4). Fit: medium, B2B software with a Berlin office and a Series A, but a $70M round and high valuation; more of a market reference point.",
           "fit": false,
           "url": "https://tech.eu/2026/11/23/defence-startup-agon-raises-70m-with-uk-sovai-and-nssif-investing/",
           "source": "Tech.eu",
@@ -56,11 +56,11 @@
         },
         {
           "title": "Acorda",
-          "amount": "1,8 M£ (≈ 2,1 M€)",
-          "stage": "Pré-seed",
-          "country": "Royaume-Uni (Londres)",
-          "investors": "Concept Ventures (lead), NFG Ventures, business angels (dont Eileen Burbidge selon Specter)",
-          "body": "Plateforme qui permet aux prestataires de paiement de partager leurs signaux de risque des deux côtés d'une transaction pour bloquer les arnaques avant le virement ; fondée par l'ancienne équipe anti-arnaque de Monzo, en test avec trois grands acteurs du paiement. Lien : même jour que Playbook, et prolonge la conformité financière vue avec NABU (17 nov.). Fit : faible pour l'instant, cyber et regtech pertinents mais pré-seed.",
+          "amount": "£1.8M (≈ €2.1M)",
+          "stage": "Pre-seed",
+          "country": "UK (London)",
+          "investors": "Concept Ventures (lead), NFG Ventures, business angels (including Eileen Burbidge according to Specter)",
+          "body": "Platform that lets payment providers share their risk signals on both sides of a transaction to block scams before the transfer; founded by Monzo's former anti-scam team, in testing with three major payment players. Link: same day as Playbook, and extends the financial compliance seen with NABU (Nov 17). Fit: low for now, cyber and regtech are relevant but it's pre-seed.",
           "fit": false,
           "url": "https://tech.eu/2026/11/23/former-monzo-scam-prevention-team-raises-ps18m-for-acorda-to-help-banks-fight-fraud-with-better-data/",
           "source": "Tech.eu",
@@ -70,38 +70,38 @@
     },
     {
       "key": "us",
-      "title": "Grosses levées US",
-      "intro": "Les plus gros tours de la fenêtre vont aux agents de relation client (Sierra double sa valorisation en six mois) et à l'infrastructure d'inférence et de robotique, avec des seeds à plus de 100 M$. Deux thèmes à surveiller en Europe : la tarification au résultat des agents, et l'inférence portable entre puces, qui devient stratégique après la crise de gouvernance de Nvidia.",
+      "title": "Big US Rounds",
+      "intro": "The biggest rounds in the window go to customer-relationship agents (Sierra doubles its valuation in six months) and to inference and robotics infrastructure, with seeds above $100M. Two themes to watch in Europe: outcome-based pricing for agents, and chip-portable inference, which becomes strategic after Nvidia's governance crisis.",
       "items": [
         {
           "title": "Sierra",
-          "amount": "1,75 Md$ (valorisation 30 Md$)",
-          "stage": "Série F",
-          "country": "États-Unis (San Francisco)",
+          "amount": "$1.75B (valuation $30B)",
+          "stage": "Series F",
+          "country": "US (San Francisco)",
           "investors": "Greenoaks (lead), Lightspeed (lead), Benchmark, Sequoia, GV, Tiger Global",
-          "body": "Agents IA de service client pour grandes entreprises, facturés au résultat ; valorisation environ doublée depuis mai (15,8 Md$). Lien : confirme la vente de l'IA au résultat (signal du 10 nov.).",
+          "body": "AI customer-service agents for large enterprises, billed on outcomes; valuation roughly doubled since May ($15.8B). Link: confirms AI sold on outcomes (Nov 10 signal).",
           "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
           "source": "TechCrunch / Specter",
           "announced": "2026-11-23"
         },
         {
           "title": "Marlowe",
-          "amount": "277 M$ (valorisation 1,15 Md$)",
+          "amount": "$277M (valuation $1.15B)",
           "stage": "Seed",
-          "country": "États-Unis",
+          "country": "US",
           "investors": "Accel (lead)",
-          "body": "Infrastructure d'inférence « multi-silicon » qui fait tourner les modèles sur des puces de plusieurs fabricants ; fondée par un cofondateur de Convoy et un ancien dirigeant de Microsoft. Lien : Daisytuner (16 nov.) et Luminal (12 nov.) sur la portabilité des modèles.",
+          "body": "“Multi-silicon” inference infrastructure that runs models on chips from several manufacturers; founded by a Convoy cofounder and a former Microsoft executive. Link: Daisytuner (Nov 16) and Luminal (Nov 12) on model portability.",
           "url": "https://www.geekwire.com/2026/beyond-nvidia-convoy-co-founder-and-former-microsoft-leader-raise-277m-to-rethink-ai-infrastructure/",
           "source": "GeekWire",
           "announced": "2026-11-23"
         },
         {
           "title": "Embo",
-          "amount": "110 M$",
+          "amount": "$110M",
           "stage": "Seed",
-          "country": "États-Unis",
+          "country": "US",
           "investors": "Andreessen Horowitz (lead)",
-          "body": "Modèles du monde pour la robotique, fondée par le chercheur Danijar Hafner. Lien : la donnée et la simulation pour l'IA physique se financent aussi en Europe (Mosaico, 16 nov.).",
+          "body": "World models for robotics, founded by researcher Danijar Hafner. Link: data and simulation for physical AI are also being funded in Europe (Mosaico, Nov 16).",
           "url": "https://a16z.com/announcement/investing-in-embo/",
           "source": "a16z",
           "announced": "2026-11-23"
@@ -110,29 +110,29 @@
     },
     {
       "key": "vc",
-      "title": "VC & écosystème",
+      "title": "VC & Ecosystem",
       "items": [
         {
-          "title": "La British Business Bank entre au capital d'Oxford Science Enterprises pour 43 M£",
-          "body": "Premier investissement de la banque publique britannique dans OSE (23 nov.), qui transforme la recherche d'Oxford en startups (Fractile, Oxford Quantum Circuits) et a déjà signé des sorties comme Oxford Ionics vendue 1,075 Md$ à IonQ. L'argent public britannique se positionne en amont, au niveau des véhicules de spin-off.",
+          "title": "British Business Bank takes a stake in Oxford Science Enterprises for £43M",
+          "body": "The UK public bank's first investment in OSE (Nov 23), which turns Oxford research into startups (Fractile, Oxford Quantum Circuits) and has already delivered exits such as Oxford Ionics, sold for $1.075B to IonQ. UK public money is positioning upstream, at the level of spin-off vehicles.",
           "url": "https://tech.eu/2026/11/23/bbb-invests-ps43m-in-oxford-university-spinout-backer/",
           "source": "Tech.eu"
         },
         {
-          "title": "Agon : premier co-investissement du Sovereign AI Fund et du NSSIF",
-          "body": "Les deux véhicules publics britanniques investissent ensemble pour la première fois dans la Série A d'Agon (23 nov.), aux côtés de Northzone et Lakestar : l'État devient co-investisseur régulier des VCs sur l'IA souveraine et la défense.",
+          "title": "Agon: first co-investment by the Sovereign AI Fund and NSSIF",
+          "body": "The two UK public vehicles invest together for the first time in Agon's Series A (Nov 23), alongside Northzone and Lakestar: the state is becoming a regular co-investor with VCs in sovereign AI and defense.",
           "url": "https://tech.eu/2026/11/23/defence-startup-agon-raises-70m-with-uk-sovai-and-nssif-investing/",
           "source": "Tech.eu"
         },
         {
-          "title": "French Tech, semaine 47 : 536,2 M€ en 20 opérations",
-          "body": "Le récap Multeam du 23 nov. confirme une semaine dominée par Genesis AI (454 M€) ; côté software B2B on y trouve Remanence (25 M€), Revio (2,5 M€, gestion de flotte par IA, ISAI et Kima) et Previsia (3 M€). Il rappelle aussi la nouvelle enveloppe de 250 M€ d'Orange Ventures orientée IA et cybersécurité, Séries A et B.",
+          "title": "French Tech, week 47: €536.2M across 20 deals",
+          "body": "The Multeam recap of Nov 23 confirms a week dominated by Genesis AI (€454M); on the B2B software side it includes Remanence (€25M), Revio (€2.5M, AI fleet management, ISAI and Kima) and Previsia (€3M). It also mentions Orange Ventures' new €250M envelope focused on AI and cybersecurity, Series A and B.",
           "url": "https://multeam.substack.com/p/les-levees-de-fonds-de-la-semaine-57b",
           "source": "Multeam"
         },
         {
-          "title": "Amazon conclut l'opération Decart",
-          "body": "Après les rumeurs du week-end, Amazon a acquis la technologie d'optimisation et l'équipe de Decart pour environ 7,5 Md$ afin de faire tourner les modèles sur ses puces Trainium (rapporté le 24 nov.). Quatrième grosse opération en deux semaines sur la couche modèle et inférence.",
+          "title": "Amazon closes the Decart deal",
+          "body": "After the weekend rumors, Amazon has acquired Decart's optimization technology and team for about $7.5B to run models on its Trainium chips (reported Nov 24). Fourth big deal in two weeks on the model and inference layer.",
           "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-24-2026/",
           "source": "The Neuron"
         }
@@ -140,29 +140,29 @@
     },
     {
       "key": "ai",
-      "title": "IA & software",
+      "title": "AI & Software",
       "items": [
         {
-          "title": "Nvidia rappelle Jensen Huang, onze jours après sa démission",
-          "body": "Le conseil réintègre Huang comme CEO et administrateur le 23 nov., sous pression de la Maison-Blanche selon la presse ; l'action bondit d'environ 31 % et un comité sécurité nationale et contrôle des exportations est créé. Pour un investisseur B2B : la gouvernance et la géopolitique du fournisseur dominant deviennent un risque à part entière, ce qui renforce la valeur des approches multi-puces.",
+          "title": "Nvidia brings back Jensen Huang, eleven days after his resignation",
+          "body": "The board reinstates Huang as CEO and director on Nov 23, under White House pressure according to the press; the stock jumps about 31% and a national security and export control committee is created. For a B2B investor: governance and geopolitics of the dominant supplier become a risk in their own right, which strengthens the value of multi-chip approaches.",
           "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
           "source": "Nvidia"
         },
         {
-          "title": "OpenAI propose de piloter la course aux modèles par une métrique de perplexité",
-          "body": "Le directeur scientifique Jakub Pachocki publie (22 nov.) des métriques de progrès fondées sur la perplexité et suggère de calibrer le rythme des modèles de frontière. Utile pour lire le discours des labs sur la régulation et anticiper un ralentissement possible des sorties de modèles, donc la stabilité des briques sur lesquelles les startups construisent.",
+          "title": "OpenAI proposes steering the model race with a perplexity metric",
+          "body": "Chief scientist Jakub Pachocki publishes (Nov 22) progress metrics based on perplexity and suggests calibrating the pace of frontier models. Useful for reading the labs' regulatory discourse and anticipating a possible slowdown in model releases, and therefore the stability of the building blocks startups build on.",
           "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
           "source": "TechCrunch"
         },
         {
-          "title": "Hypothèse de Riemann : une preuve assistée par Claude jugée solide par la communauté Lean",
-          "body": "Le blog de la communauté Lean (vers le 23 nov.) dit avoir « pleine confiance » dans une preuve formalisée portée par un mathématicien d'Anthropic avec Claude, sans validation académique formelle à ce stade. Pour le B2B : la vérification formelle assistée par IA devient crédible, avec des débouchés en logiciel critique, cybersécurité et conformité.",
+          "title": "Riemann hypothesis: a Claude-assisted proof judged solid by the Lean community",
+          "body": "The Lean community blog (around Nov 23) says it has “full confidence” in a formalized proof carried out by an Anthropic mathematician with Claude, with no formal academic validation at this stage. For B2B: AI-assisted formal verification is becoming credible, with applications in critical software, cybersecurity and compliance.",
           "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
           "source": "Lean community"
         },
         {
-          "title": "SpaceX loue du calcul à Anthropic et Google",
-          "body": "Selon le New York Times relayé par Quartz (23 nov.), Anthropic paierait environ 3,1 Md$ par mois à SpaceX pour de la capacité de calcul. Le coût du calcul reste le premier poste des labs, ce qui pèse sur les prix d'API et donc sur la marge brute des startups applicatives.",
+          "title": "SpaceX leases compute to Anthropic and Google",
+          "body": "According to the New York Times relayed by Quartz (Nov 23), Anthropic would pay about $3.1B a month to SpaceX for compute capacity. Compute cost remains the labs' top expense, which weighs on API prices and therefore on application startups' gross margin.",
           "url": "https://qz.com/spacex-leases-computing-power-anthropic-google-ai-112326",
           "source": "Quartz"
         }
@@ -170,23 +170,23 @@
     },
     {
       "key": "read",
-      "title": "À lire / écouter",
+      "title": "Read / Listen",
       "items": [
         {
-          "title": "Stratechery : Amazon Earnings, The Chip Question, About Agents (23 nov.)",
-          "body": "Ben Thompson sur la question des puces d'Amazon et la place des agents, à lire le jour où Amazon met la main sur Decart pour Trainium.",
+          "title": "Stratechery: Amazon Earnings, The Chip Question, About Agents (Nov 23)",
+          "body": "Ben Thompson on Amazon's chip question and the place of agents, worth reading the day Amazon gets hold of Decart for Trainium.",
           "url": "https://stratechery.com/",
           "source": "Stratechery"
         },
         {
-          "title": "Tech.eu : récap hebdomadaire européen (23 nov.)",
-          "body": "Plus de 65 tours pour plus de 6 Md€ : la vue d'ensemble la plus rapide de la semaine européenne, avec les M&A (Bending Spoons sur Mailchimp) et les fonds.",
+          "title": "Tech.eu: European weekly recap (Nov 23)",
+          "body": "More than 65 rounds for over €6B: the quickest overview of the European week, with M&A (Bending Spoons on Mailchimp) and funds.",
           "url": "https://tech.eu/2026/11/23/european-tech-weekly-recap-more-than-65-tech-funding-deals-worth-over-eur18b/",
           "source": "Tech.eu"
         },
         {
-          "title": "Hervé Cuviliez : Market News du 24 novembre",
-          "body": "Synthèse quotidienne marchés, IA et spatial (Sierra, Nvidia, souveraineté satellitaire européenne), pratique pour relier tech et macro.",
+          "title": "Hervé Cuviliez: Market News for November 24",
+          "body": "Daily summary of markets, AI and space (Sierra, Nvidia, European satellite sovereignty), handy for linking tech and macro.",
           "url": "https://hervecuviliez.substack.com/p/market-news-tuesday-24-november-2026",
           "source": "Substack"
         }
@@ -195,71 +195,71 @@
   ],
   "sources": [
     {
-      "title": "Tech.eu : Agon lève 70 M$",
+      "title": "Tech.eu: Agon raises $70M",
       "url": "https://tech.eu/2026/11/23/defence-startup-agon-raises-70m-with-uk-sovai-and-nssif-investing/"
     },
     {
-      "title": "Tech.eu : Acorda lève 1,8 M£",
+      "title": "Tech.eu: Acorda raises £1.8M",
       "url": "https://tech.eu/2026/11/23/former-monzo-scam-prevention-team-raises-ps18m-for-acorda-to-help-banks-fight-fraud-with-better-data/"
     },
     {
-      "title": "Tech.eu : coprod lève 6 M$",
+      "title": "Tech.eu: coprod raises $6M",
       "url": "https://tech.eu/2026/11/23/swiss-startup-coprod-raises-6m-to-make-building-robot-hardware-as-simple-as-developing-software"
     },
     {
-      "title": "Tech.eu : BBB investit 43 M£ dans OSE",
+      "title": "Tech.eu: BBB invests £43M in OSE",
       "url": "https://tech.eu/2026/11/23/bbb-invests-ps43m-in-oxford-university-spinout-backer/"
     },
     {
-      "title": "Tech.eu : récap hebdomadaire",
+      "title": "Tech.eu: weekly recap",
       "url": "https://tech.eu/2026/11/23/european-tech-weekly-recap-more-than-65-tech-funding-deals-worth-over-eur18b/"
     },
     {
-      "title": "Startbase : Playbook lève 8 M€",
+      "title": "Startbase: Playbook raises €8M",
       "url": "https://www.startbase.com/news/playbook-erhaelt-8-millionen-euro-fuer-ki-infrastruktur-in-regulierten-branchen"
     },
     {
-      "title": "Multeam : levées de la semaine S47",
+      "title": "Multeam: week 47 funding rounds",
       "url": "https://multeam.substack.com/p/les-levees-de-fonds-de-la-semaine-57b"
     },
     {
-      "title": "Proplace : M&A et levées du 23 novembre",
+      "title": "Proplace: M&A and funding rounds of November 23",
       "url": "https://proplace.co/actualites/fusions-acquisitions-et-levees-de-fonds-france-2026-11-23/"
     },
     {
-      "title": "TechCrunch : Sierra à 30 Md$",
+      "title": "TechCrunch: Sierra at $30B",
       "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/"
     },
     {
-      "title": "GeekWire : Marlowe lève 277 M$",
+      "title": "GeekWire: Marlowe raises $277M",
       "url": "https://www.geekwire.com/2026/beyond-nvidia-convoy-co-founder-and-former-microsoft-leader-raise-277m-to-rethink-ai-infrastructure/"
     },
     {
-      "title": "a16z : Embo",
+      "title": "a16z: Embo",
       "url": "https://a16z.com/announcement/investing-in-embo/"
     },
     {
-      "title": "Nvidia : retour de Jensen Huang",
+      "title": "Nvidia: Jensen Huang's return",
       "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
     },
     {
-      "title": "The Neuron : digest du 24 novembre",
+      "title": "The Neuron: November 24 digest",
       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-24-2026/"
     },
     {
-      "title": "TechCrunch : OpenAI et la perplexité",
+      "title": "TechCrunch: OpenAI and perplexity",
       "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/"
     },
     {
-      "title": "Lean community : hypothèse de Riemann",
+      "title": "Lean community: Riemann hypothesis",
       "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
     },
     {
-      "title": "Quartz : SpaceX loue du calcul",
+      "title": "Quartz: SpaceX leases compute",
       "url": "https://qz.com/spacex-leases-computing-power-anthropic-google-ai-112326"
     },
     {
-      "title": "Hervé Cuviliez : Market News 24 novembre",
+      "title": "Hervé Cuviliez: Market News November 24",
       "url": "https://hervecuviliez.substack.com/p/market-news-tuesday-24-november-2026"
     },
     {

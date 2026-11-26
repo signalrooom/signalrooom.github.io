@@ -1,5 +1,5 @@
 # Signal Room
 
-Veille quotidienne VC et software B2B : levées Europe et US, IA, écosystème, lectures.
+Daily VC and B2B software brief: European and US funding rounds, AI, ecosystem, reads.
 
-Une édition est ajoutée chaque matin de semaine dans `data/AAAA-MM-JJ.json` et listée dans `data/index.json`. Le site est servi par GitHub Pages depuis la branche `main`.
+A new edition is added every weekday morning in `data/YYYY-MM-DD.json` and listed in `data/index.json`. The site is served by GitHub Pages from the `main` branch.

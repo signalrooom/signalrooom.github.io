@@ -1,45 +1,45 @@
 {
   "date": "2026-11-06",
-  "headline": "Le Nasdaq perd 5,5 % le 5 novembre sur la crainte d'un coup de frein aux data centers, pendant que Palo Alto négocie Clutch à environ 50 fois l'ARR et que Kabilio (Barcelone) lève 10 M€ sur la compta IA.",
-  "summary": "Journée dominée par le krach des valeurs IA et par la consolidation de la sécurité des agents. Côté Europe, peu de tours mais cohérents : compta IA (Kabilio), copilotes pour l'industrie (Syn2Core, Munich) et SAV (Claimlane), agents administratifs en santé (Granit, Paris).",
+  "headline": "The Nasdaq drops 5.5% on Nov 5 on fears of a brake on data centers, while Palo Alto negotiates Clutch at about 50x ARR and Kabilio (Barcelona) raises €10M for AI accounting.",
+  "summary": "A day dominated by the AI stock crash and by consolidation in agent security. In Europe, few rounds but coherent ones: AI accounting (Kabilio), copilots for industry (Syn2Core, Munich) and after-sales service (Claimlane), administrative agents in healthcare (Granit, Paris).",
   "sections": [
     {
       "key": "signals",
-      "title": "Ce qui se dessine",
+      "title": "What's taking shape",
       "items": [
         {
-          "title": "Expertise comptable IA : cinquième levée européenne en trois semaines",
-          "body": "Kabilio (Barcelone) lève 10 M€ le 5 novembre auprès de Picus Capital et Visionaries, avec près de 500 cabinets clients contre 100 il y a un an. Elle suit Dougs (50 M€, 15 oct.), Mika (6 M€, 19 oct.), Ravical (17 M$, 29 oct.) et Tallia (3 nov.) ; comme Ravical, elle outille les cabinets en place, mais lance aussi une offre directe aux PME (Kabilio Empresas), donc elle joue les deux modèles à la fois. À creuser : en France et en DACH, qui contrôle la distribution vers les cabinets (éditeurs historiques, réseaux, consolidateurs PE) et lesquels pourraient racheter ou s'allier à ces nouveaux entrants.",
+          "title": "AI accounting: fifth European round in three weeks",
+          "body": "Kabilio (Barcelona) raises €10M on November 5 from Picus Capital and Visionaries, with nearly 500 accounting firm customers versus 100 a year ago. It follows Dougs (€50M, Oct 15), Mika (€6M, Oct 19), Ravical ($17M, Oct 29), and Tallia (Nov 3); like Ravical, it equips existing firms, but also launches a direct SME offer (Kabilio Empresas), so it plays both models at once. Worth digging into: in France and DACH, who controls distribution to accounting firms (incumbent vendors, networks, PE consolidators) and which of them might acquire or ally with these new entrants.",
           "url": "https://tech.eu/2026/11/05/kabilio-raises-eur10m-to-expand-ai-accounting-platform-and-introduce-ai-agents/"
         },
         {
-          "title": "Sécurité des agents : place aux sorties, à des multiples élevés",
-          "body": "Le 5 novembre, TechCrunch rapporte que Palo Alto Networks négocie le rachat de Clutch Security pour 500 M$ en cash, soit environ 50 fois un ARR proche de 10 M$ ; Palo Alto discuterait aussi avec Beacon, et Sierra rachète Anon (agents navigateurs) le même jour. Cela suit Infisical (40 M$, 27 oct.), Upwind (400 M$, 28 oct.) et Sentra (150 M$, 4-5 nov.), ainsi que Cyera/Oasis (1 Md$) et Cisco/Astrix (environ 400 M$). À creuser : les pure players européens de l'identité et de l'accès des agents, désormais cibles crédibles pour les grands acteurs US, et le prix d'entrée en seed et Série A face à ces multiples.",
+          "title": "Agent security: exits arrive, at high multiples",
+          "body": "On November 5, TechCrunch reports that Palo Alto Networks is negotiating the purchase of Clutch Security for $500M in cash, about 50x an ARR near $10M; Palo Alto is also reportedly talking with Beacon, and Sierra buys Anon (browser agents) the same day. This follows Infisical ($40M, Oct 27), Upwind ($400M, Oct 28), and Sentra ($150M, Nov 4-5), as well as Cyera/Oasis ($1B) and Cisco/Astrix (about $400M). Worth digging into: European pure plays in agent identity and access, now credible targets for large US players, and the entry price at seed and Series A against these multiples.",
           "url": "https://techcrunch.com/2026/11/05/palo-alto-networks-in-talks-to-buy-ai-agent-security-startup-clutch-for-500m"
         },
         {
-          "title": "Le risque politique des data centers passe des valeurs de niche au Nasdaq",
-          "body": "Le 4 novembre, Hut 8 perdait 23 % après la victoire démocrate au Congrès ; le 5, le Nasdaq recule de 5,5 % et l'indice des semi-conducteurs de plus de 12 %, Nvidia −9 %, sur la crainte de restrictions ou de moratoires sur les data centers. Le même jour, Business Insider rapporte que Thinking Machines boucle environ 5 Md$, et Box annonce un système qui réduit de 90 % les tokens consommés par ses agents. À creuser : les logiciels qui font baisser la facture de calcul (orchestration, inférence efficace, routage de modèles) et les acheteurs européens qui vont arbitrer sur le coût par tâche.",
+          "title": "Political risk around data centers moves from niche stocks to the Nasdaq",
+          "body": "On November 4, Hut 8 fell 23% after the Democratic win in Congress; on the 5th, the Nasdaq drops 5.5% and the semiconductor index more than 12%, Nvidia -9%, on fears of restrictions or moratoriums on data centers. The same day, Business Insider reports that Thinking Machines is closing about $5B, and Box announces a system that cuts the tokens its agents consume by 90%. Worth digging into: software that lowers the compute bill (orchestration, efficient inference, model routing) and the European buyers who will arbitrate on cost per task.",
           "url": "https://www.foxbusiness.com/markets/stocks-nov-5-2026"
         },
         {
-          "title": "L'IA descend sur le terrain industriel et après-vente",
-          "body": "Le 5 novembre, Syn2Core (Munich) lève 4,5 M$ pour un copilote IA des opérateurs de l'automobile, Atmospheric AI (Londres) 10 M$ pour des jumeaux numériques des chaînes de matières premières, et Claimlane 5,6 M€ pour automatiser garanties et réparations. Ces tours prolongent Conlio (fret, 3 nov.) et Tendos (agents commerciaux pour l'industrie, 28 oct.). À creuser : la qualité et la maintenance en usine, les achats de matières et le SAV industriel, où les données métier restent peu exploitées."
+          "title": "AI moves down to the factory floor and after-sales",
+          "body": "On November 5, Syn2Core (Munich) raises $4.5M for an AI copilot for automotive operators, Atmospheric AI (London) $10M for digital twins of raw material supply chains, and Claimlane €5.6M to automate warranties and repairs. These rounds extend Conlio (freight, Nov 3) and Tendos (sales agents for industry, Oct 28). Worth digging into: factory quality and maintenance, materials purchasing, and industrial after-sales service, where business data remains underused."
         }
       ]
     },
     {
       "key": "eu",
-      "title": "Levées Europe",
-      "intro": "Fenêtre courte (5-6 novembre) : les tours déjà traités hier (Pliant, T-Unit, AMRAX…) ne sont pas repris. Rien de daté du 6 novembre repéré à l'heure de l'édition.",
+      "title": "Europe rounds",
+      "intro": "Short window (Nov 5-6): rounds already covered yesterday (Pliant, T-Unit, AMRAX…) are not repeated. Nothing dated November 6 spotted at edition time.",
       "items": [
         {
           "title": "Kabilio",
-          "amount": "10 M€",
-          "stage": "Seed (selon Specter)",
-          "country": "Espagne (Barcelone)",
-          "investors": "Picus Capital et Visionaries (co-leads), CDTI",
-          "body": "Plateforme IA pour cabinets comptables et leurs PME clientes : lecture des factures, écritures proposées, rapprochements bancaires ; 60 % de temps gagné revendiqué, près de 500 cabinets (100 il y a un an), 80 salariés, 14 M€ levés au total. Lance un agent comptable et une offre directe PME. Lien : Dougs, Mika, Ravical, Tallia, voir signal. Fit : très bon, software B2B, IA appliquée à un métier de services, ticket dans la cible, lead DACH (Picus) ; moins aligné car siège hors zone cœur.",
+          "amount": "€10M",
+          "stage": "Seed (per Specter)",
+          "country": "Spain (Barcelona)",
+          "investors": "Picus Capital and Visionaries (co-leads), CDTI",
+          "body": "AI platform for accounting firms and their SME clients: invoice reading, proposed entries, bank reconciliations; 60% time savings claimed, nearly 500 firms (100 a year ago), 80 employees, €14M raised in total. Launches an accounting agent and a direct SME offer. Link: Dougs, Mika, Ravical, Tallia, see signal. Fit: very good, B2B software, AI applied to a services profession, ticket in the target range, DACH lead (Picus); less aligned as headquarters are outside the core zone.",
           "fit": true,
           "url": "https://tech.eu/2026/11/05/kabilio-raises-eur10m-to-expand-ai-accounting-platform-and-introduce-ai-agents/",
           "source": "Tech.eu",
@@ -47,22 +47,22 @@
         },
         {
           "title": "Syn2Core",
-          "amount": "4,5 M$ (≈ 3,9 M€)",
+          "amount": "$4.5M (≈ €3.9M)",
           "stage": "Seed",
-          "country": "Allemagne (Munich)",
+          "country": "Germany (Munich)",
           "investors": "Bayern Kapital, Flex Capital, BackBone Ventures, Vanagon Ventures",
-          "body": "Copilote IA pour les opérateurs de production automobile, qui vise à réduire les erreurs humaines sur la ligne ; SaaS B2B, fondée en 2024, 5 salariés. Pas d'article de presse repéré. Lien : signal industrie, après Conlio et Tendos. Fit : DACH, digitalisation de l'industrie, seed avec un fonds régional bavarois ; ticket en bas de fourchette et équipe très jeune.",
+          "body": "AI copilot for automotive production operators, aiming to reduce human error on the line; B2B SaaS, founded in 2024, 5 employees. No press article spotted. Link: industry signal, after Conlio and Tendos. Fit: DACH, industrial digitization, seed with a regional Bavarian fund; ticket at the low end of the range and a very young team.",
           "fit": true,
           "source": "Specter",
           "announced": "2026-11-05"
         },
         {
           "title": "Claimlane",
-          "amount": "5,6 M€",
-          "stage": "Série A",
-          "country": "Danemark",
+          "amount": "€5.6M",
+          "stage": "Series A",
+          "country": "Denmark",
           "investors": "Verb Ventures (lead), Skagerak Capital, Vendep Capital",
-          "body": "Plateforme de SAV pour marques et distributeurs : garanties, réparations, remplacements, remboursements et coordination fournisseurs, avec des agents IA par client en préparation ; clients Skechers, Black Diamond, tonies, Hummel, Amérique du Nord premier marché de nouveaux clients. Fit : software B2B de digitalisation des services, Série A et ticket compatibles ; hors zone cœur (Nordiques).",
+          "body": "After-sales service platform for brands and retailers: warranties, repairs, replacements, refunds, and supplier coordination, with per-customer AI agents in preparation; customers Skechers, Black Diamond, tonies, Hummel, North America the top market for new customers. Fit: B2B software for service digitization, compatible Series A and ticket; outside the core zone (Nordics).",
           "fit": true,
           "url": "https://tech.eu/2026/11/05/claimlane-bags-eur56m-to-turn-product-claims-into-business-value/",
           "source": "Tech.eu",
@@ -70,43 +70,43 @@
         },
         {
           "title": "Granit",
-          "amount": "6 M$ (≈ 5,2 M€)",
+          "amount": "$6M (≈ €5.2M)",
           "stage": "Seed",
           "country": "France (Paris)",
           "investors": "Seedcamp (lead), Bpifrance, Kima Ventures, Cleo Ventures, Drysdale Ventures, OPRTRS Club, Rerail",
-          "body": "Agents IA sur mesure pour automatiser les tâches administratives et le cycle de facturation des établissements de santé ; plus de 50 connecteurs natifs revendiqués. Pas d'article de presse repéré. Lien : les « métiers de dossiers » (signal du 4 nov.). Fit : France, seed, IA appliquée aux services ; santé hors secteurs prioritaires et société très jeune (fondée en 2025).",
+          "body": "Custom AI agents to automate administrative tasks and the billing cycle of healthcare institutions; over 50 native connectors claimed. No press article spotted. Link: the “case-file professions” (Nov 4 signal). Fit: France, seed, AI applied to services; healthcare is outside priority sectors and the company is very young (founded in 2025).",
           "fit": true,
           "source": "Specter",
           "announced": "2026-11-05"
         },
         {
           "title": "Atmospheric AI",
-          "amount": "10 M$ (≈ 8,7 M€)",
+          "amount": "$10M (≈ €8.7M)",
           "stage": "Seed",
-          "country": "Royaume-Uni (Londres)",
+          "country": "UK (London)",
           "investors": "DBL Partners (lead)",
-          "body": "Jumeaux numériques des chaînes d'approvisionnement en matières premières reliant coût, carbone et risque, pour les achats industriels ; 14 salariés. Pas d'article de presse repéré. Lien : signal industrie. Fit : data et industrie, ticket compatible ; Royaume-Uni et angle climat moins alignés.",
+          "body": "Digital twins of raw material supply chains linking cost, carbon, and risk, for industrial procurement; 14 employees. No press article spotted. Link: industry signal. Fit: data and industry, compatible ticket; UK and climate angle less aligned.",
           "source": "Specter",
           "announced": "2026-11-05"
         },
         {
           "title": "Green Voltis",
-          "amount": "13,5 M€",
-          "stage": "Non précisé",
-          "country": "Suède (Stockholm)",
-          "investors": "Non communiqués",
-          "body": "Optimiseur IA qui exploite et négocie le stockage par batteries sur les marchés européens de l'électricité. Fit : logiciel IA mais modèle proche de l'opérateur énergie, hors zone cœur.",
+          "amount": "€13.5M",
+          "stage": "Not specified",
+          "country": "Sweden (Stockholm)",
+          "investors": "Undisclosed",
+          "body": "AI optimizer that operates and trades battery storage on European electricity markets. Fit: AI software but a model close to an energy operator, outside the core zone.",
           "url": "https://www.eu-startups.com/2026/11/stockholms-green-voltis-raises-e13-5-million-to-operate-and-trade-battery-storage-across-european-power-markets-using-ai/",
           "source": "EU-Startups",
           "announced": "2026-11-05"
         },
         {
           "title": "Potential Sciences",
-          "amount": "Dizaines de millions de $ (non précisé)",
+          "amount": "Tens of millions of dollars (not specified)",
           "stage": "Seed",
-          "country": "Royaume-Uni (Londres)",
-          "investors": "Fonds Sovereign AI du gouvernement britannique, Twin Path Ventures, Odyssey, Nauta Capital, rule30, Patrick Collison (business angel)…",
-          "body": "Infrastructure IA fondée sur la physique et la chimie quantique pour la découverte de médicaments, fondée en novembre 2025 par un ancien de Graphcore. Fit : faible, IA pour la pharma et ticket au delà de la cible.",
+          "country": "UK (London)",
+          "investors": "UK government's Sovereign AI fund, Twin Path Ventures, Odyssey, Nauta Capital, rule30, Patrick Collison (business angel)…",
+          "body": "AI infrastructure based on physics and quantum chemistry for drug discovery, founded in November 2025 by a Graphcore alumnus. Fit: low, AI for pharma and a ticket above the target.",
           "url": "https://tech.eu/2026/11/05/uk-sovereign-ai-fund-and-stripe-ceo-back-potential-sciences-in-multi-million-dollar-raise/",
           "source": "Tech.eu",
           "announced": "2026-11-05"
@@ -115,38 +115,38 @@
     },
     {
       "key": "us",
-      "title": "Grosses levées US",
-      "intro": "Peu de tours US datés de la fenêtre, éclipsés par le krach du 5 novembre. Le capital continue d'aller aux labs de modèles (Thinking Machines) et à l'infrastructure data, pendant que la sécurité des agents passe en phase de rachats. Le thème du coût du calcul, devenu politique aux US, peut favoriser les offres européennes d'efficacité et de souveraineté.",
+      "title": "Big US rounds",
+      "intro": "Few US rounds dated in the window, overshadowed by the November 5 crash. Capital keeps flowing to model labs (Thinking Machines) and data infrastructure, while agent security enters its acquisition phase. The compute cost theme, now political in the US, may favor European efficiency and sovereignty offerings.",
       "items": [
         {
           "title": "Thinking Machines Lab",
-          "amount": "Environ 5 Md$ (en cours, selon Business Insider)",
-          "stage": "Tour de croissance",
-          "country": "États-Unis (San Francisco)",
-          "investors": "Accel (lead) ; Nvidia en discussion pour environ 2,5 Md$",
-          "body": "Le lab de Mira Murati boucle un tour à 40 Md$ pré-money selon Business Insider, le jour où il sort Inkling 2 Small (MoE 594 Md de paramètres, 17 Md actifs) avec poids ouverts promis. Lien : signal data centers, l'argent continue d'affluer vers les labs malgré le krach.",
+          "amount": "About $5B (in progress, per Business Insider)",
+          "stage": "Growth round",
+          "country": "US (San Francisco)",
+          "investors": "Accel (lead); Nvidia in talks for about $2.5B",
+          "body": "Mira Murati's lab closes a round at $40B pre-money per Business Insider, the day it releases Inkling 2 Small (594B-parameter MoE, 17B active) with open weights promised. Link: data center signal, money keeps flowing to the labs despite the crash.",
           "url": "https://www.businessinsider.com/thinking-machines-lab-is-closing-5-billion-new-round-2026-11",
           "source": "Business Insider, via AI Weekly",
           "announced": "2026-11-05"
         },
         {
           "title": "Ocient",
-          "amount": "100 M$",
-          "stage": "Non précisé",
-          "country": "États-Unis (Chicago)",
-          "investors": "Non communiqués",
-          "body": "Base de données et analytique à très grande échelle pour charges data et IA, positionnée sur l'efficacité énergétique. Lien : le coût du calcul devient un argument de vente.",
+          "amount": "$100M",
+          "stage": "Not specified",
+          "country": "US (Chicago)",
+          "investors": "Undisclosed",
+          "body": "Very-large-scale database and analytics for data and AI workloads, positioned on energy efficiency. Link: compute cost becomes a selling point.",
           "url": "https://www.chicagobusiness.com/technology/ccb-data-analytics-startup-ocient-lands-100m-20261105/",
           "source": "Crain's Chicago Business",
           "announced": "2026-11-05"
         },
         {
           "title": "Arena Analytics",
-          "amount": "4,5 M$",
-          "stage": "Non précisé",
-          "country": "États-Unis (Baltimore)",
-          "investors": "4 investisseurs (non détaillés)",
-          "body": "Analytique prédictive pour le recrutement et la rétention des salariés, 22,8 M$ levés au total. Petit tour, cité pour le thème RH data.",
+          "amount": "$4.5M",
+          "stage": "Not specified",
+          "country": "US (Baltimore)",
+          "investors": "4 investors (not detailed)",
+          "body": "Predictive analytics for hiring and employee retention, $22.8M raised in total. Small round, cited for the HR data theme.",
           "source": "Specter",
           "announced": "2026-11-05"
         }
@@ -154,29 +154,29 @@
     },
     {
       "key": "vc",
-      "title": "VC & écosystème",
+      "title": "VC & ecosystem",
       "items": [
         {
-          "title": "Palo Alto Networks négocie Clutch Security pour 500 M$",
-          "body": "Environ 50 fois l'ARR, contre une valorisation de 85 M$ en Série A (Lightspeed, SignalFire) en janvier 2025 ; ce serait le septième rachat de Palo Alto cette année. Palo Alto discuterait aussi avec Beacon (contexte de données pour la détection des menaces).",
+          "title": "Palo Alto Networks negotiates Clutch Security for $500M",
+          "body": "About 50x ARR, versus an $85M valuation at Series A (Lightspeed, SignalFire) in January 2025; it would be Palo Alto's seventh acquisition this year. Palo Alto is also reportedly talking with Beacon (data context for threat detection).",
           "url": "https://techcrunch.com/2026/11/05/palo-alto-networks-in-talks-to-buy-ai-agent-security-startup-clutch-for-500m",
           "source": "TechCrunch"
         },
         {
-          "title": "Flashpoint clôture Venture Growth Fund IV à 116 M$",
-          "body": "Final close le 5 novembre pour un fonds qui cible les applications IA verticales B2B bâties par des équipes européennes et israéliennes qui s'étendent aux US ; 10 sociétés en portefeuille, 15 à 20 visées.",
+          "title": "Flashpoint closes Venture Growth Fund IV at $116M",
+          "body": "Final close on November 5 for a fund targeting vertical B2B AI applications built by European and Israeli teams expanding into the US; 10 portfolio companies, 15 to 20 targeted.",
           "url": "https://dealroom.co/news/169999-flashpoint-closes-116m-fourth-venture-growth-fund-for-european-israeli-a/",
           "source": "Dealroom"
         },
         {
-          "title": "EIC : programme de travail 2027 à 1,8 Md€",
-          "body": "Le Conseil européen de l'innovation publie le 5 novembre son programme 2027, doté d'environ 1,8 Md€ pour les startups et la recherche de rupture.",
+          "title": "EIC: 2027 work programme at €1.8B",
+          "body": "The European Innovation Council publishes its 2027 programme on November 5, with about €1.8B for startups and breakthrough research.",
           "url": "https://www.eu-startups.com/",
           "source": "EU-Startups"
         },
         {
-          "title": "Sierra rachète Anon",
-          "body": "Annoncé le 5 novembre : Sierra intègre les agents navigateurs d'Anon pour que ses agents se connectent aux sites sans API (banque, santé, SaaS). Les leaders de l'agent client achètent les briques d'exécution.",
+          "title": "Sierra buys Anon",
+          "body": "Announced November 5: Sierra integrates Anon's browser agents so its agents can log in to sites without APIs (banking, healthcare, SaaS). Customer agent leaders are buying execution building blocks.",
           "url": "https://sierra.ai/blog/sierra-acquires-anon",
           "source": "Sierra"
         }
@@ -184,29 +184,29 @@
     },
     {
       "key": "ai",
-      "title": "IA & software",
+      "title": "AI & software",
       "items": [
         {
-          "title": "Krach des valeurs IA après les midterms",
-          "body": "Le 5 novembre, le Nasdaq perd 5,52 % (pire séance depuis avril 2025, en correction), le S&P 500 4,36 % et l'indice des semi-conducteurs plus de 12 % ; Nvidia −9,3 %, IREN, Applied Digital et Nebius plus de −14 %. En cause, la crainte que la victoire démocrate ralentisse et renchérisse les data centers. Pourquoi ça compte : les multiples privés de l'IA vont être questionnés, et les tours de croissance pourraient ralentir.",
+          "title": "AI stocks crash after the midterms",
+          "body": "On November 5, the Nasdaq loses 5.52% (worst session since April 2025, in correction), the S&P 500 4.36%, and the semiconductor index more than 12%; Nvidia -9.3%, IREN, Applied Digital, and Nebius more than -14%. The cause: fear that the Democratic win will slow and raise the cost of data centers. Why it matters: private AI multiples will be questioned, and growth rounds could slow.",
           "url": "https://www.foxbusiness.com/markets/stocks-nov-5-2026",
           "source": "Fox Business"
         },
         {
-          "title": "OpenAI déploie Codex et ses modèles cyber chez JPMorgan",
-          "body": "Annoncé le 5 novembre par Greg Brockman ; la banque compterait environ 150 000 utilisateurs hebdomadaires de son LLM interne. Pourquoi ça compte : les labs vendent directement aux grands comptes sur le code et la sécurité, deux catégories où des startups B2B se positionnent.",
+          "title": "OpenAI deploys Codex and its cyber models at JPMorgan",
+          "body": "Announced November 5 by Greg Brockman; the bank reportedly has about 150,000 weekly users of its internal LLM. Why it matters: labs are selling directly to large accounts on code and security, two categories where B2B startups are positioning.",
           "url": "https://cryptobriefing.com/openai-jpmorgan-ai-cybersecurity-partnership/",
           "source": "Crypto Briefing, via AI Weekly"
         },
         {
-          "title": "Box et Nvidia : des agents qui interrogent les métadonnées",
-          "body": "À BoxWorks le 5 novembre, Box lance Content Retrieval sur les modèles Nemotron de Nvidia : réponses 4 fois plus rapides et 90 % de tokens en moins revendiqués. Pourquoi ça compte : la couche contexte devient l'endroit où se gagnent coût et précision des agents, et les éditeurs installés s'y positionnent.",
+          "title": "Box and Nvidia: agents that query metadata",
+          "body": "At BoxWorks on November 5, Box launches Content Retrieval on Nvidia's Nemotron models: answers 4x faster and 90% fewer tokens claimed. Why it matters: the context layer is becoming where agent cost and accuracy are won, and incumbent vendors are positioning there.",
           "url": "https://techcrunch.com/2026/11/05/box-taps-nvidias-nemotron-for-new-agent-first-content-retrieval-system/",
           "source": "TechCrunch"
         },
         {
-          "title": "Perplexity lance des « Teammates » persistants",
-          "body": "Agents à rôle permanent (tri de bugs, ops marketing), réservés à l'offre Max à 200 $ par mois. Pourquoi ça compte : le prix d'un « collègue IA » se fixe autour d'un abonnement premium, repère utile pour les modèles de pricing au résultat.",
+          "title": "Perplexity launches persistent “Teammates”",
+          "body": "Permanent-role agents (bug triage, marketing ops), reserved for the $200-a-month Max plan. Why it matters: the price of an “AI colleague” is settling around a premium subscription, a useful benchmark for outcome-based pricing models.",
           "url": "https://www.digitaltrends.com/cool-tech/perplexitys-new-ai-coworkers-can-take-over-your-workload-but-they-dont-come-cheap/",
           "source": "Digital Trends"
         }
@@ -214,23 +214,23 @@
     },
     {
       "key": "read",
-      "title": "À lire / écouter",
+      "title": "Read / listen",
       "items": [
         {
-          "title": "TechCrunch : Palo Alto Networks en discussion pour racheter Clutch pour 500 M$",
-          "body": "Pour les multiples de sortie (environ 50 fois l'ARR) et la liste des rachats récents en sécurité des agents.",
+          "title": "TechCrunch: Palo Alto Networks in talks to buy Clutch for $500M",
+          "body": "For the exit multiples (about 50x ARR) and the list of recent agent security acquisitions.",
           "url": "https://techcrunch.com/2026/11/05/palo-alto-networks-in-talks-to-buy-ai-agent-security-startup-clutch-for-500m",
           "source": "TechCrunch"
         },
         {
-          "title": "METR : évaluation de l'accélération de la R&D IA chez Anthropic",
-          "body": "Publié le 5 novembre : METR estime que les scores internes de R&D IA progressent environ 1,9 fois plus vite depuis octobre 2025, dont environ 80 % attribués à l'outillage IA.",
+          "title": "METR: assessment of AI R&D acceleration at Anthropic",
+          "body": "Published November 5: METR estimates that internal AI R&D scores have progressed about 1.9x faster since October 2025, about 80% of it attributed to AI tooling.",
           "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
           "source": "METR"
         },
         {
-          "title": "20VC avec Erik Bernhardsson (Modal)",
-          "body": "Épisode du 2 novembre sur le marché de l'inférence, le coût du calcul et les limites du post-training : bon complément au signal sur le coût des data centers.",
+          "title": "20VC with Erik Bernhardsson (Modal)",
+          "body": "November 2 episode on the inference market, compute cost, and the limits of post-training: a good complement to the data center cost signal.",
           "url": "https://www.thetwentyminutevc.com/",
           "source": "20VC"
         }
@@ -259,7 +259,7 @@
       "url": "https://techcrunch.com/2026/11/05/palo-alto-networks-in-talks-to-buy-ai-agent-security-startup-clutch-for-500m"
     },
     {
-      "title": "Fox Business : marchés du 5 novembre 2026",
+      "title": "Fox Business: markets on November 5, 2026",
       "url": "https://www.foxbusiness.com/markets/stocks-nov-5-2026"
     },
     {

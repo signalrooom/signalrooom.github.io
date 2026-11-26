@@ -1,42 +1,42 @@
 {
   "date": "2026-11-09",
-  "headline": "Week-end calme côté levées : Physicl (Paris) lève 10 M$ pour fabriquer les données d'entraînement de l'IA physique, pendant que les méga-valorisations IA se tassent (OpenAI à 1,25 T$, Anthropic en roadshow sous les 2 T$ espérés).",
-  "summary": "Peu de tours annoncés entre vendredi et lundi matin : l'essentiel des deals de la semaine dernière (Kabilio, Pliant, T-Unit…) était déjà dans les éditions précédentes. Le fait marquant est ailleurs : les labs lèvent et s'introduisent en bourse à des valorisations revues à la baisse, et l'outillage des agents (sécurité, packaging, frameworks) se standardise.",
+  "headline": "Quiet weekend for funding: Physicl (Paris) raises $10M to manufacture training data for physical AI, while mega AI valuations cool (OpenAI at $1.25T, Anthropic on a roadshow below the hoped-for $2T).",
+  "summary": "Few rounds were announced between Friday and Monday morning: most of last week's deals (Kabilio, Pliant, T-Unit…) were already in earlier editions. The real story lies elsewhere: the labs are raising and going public at marked-down valuations, and agent tooling (security, packaging, frameworks) is standardizing.",
   "sections": [
     {
       "key": "signals",
-      "title": "Ce qui se dessine",
+      "title": "What's taking shape",
       "items": [
         {
-          "title": "IA physique : après les robots, la couche données",
-          "body": "Physicl (Paris) lève 10 M$ en seed le 6 novembre pour générer des cas limites en 3D destinés à entraîner robots et véhicules autonomes, avec Meta, Nvidia et AWS comme clients. Cela suit Tutor Intelligence (75 M$, 2 nov.), Marble Cognition (agents qui apprennent en observant, 2 nov.) et Syn2Core (copilote des opérateurs auto, 5 nov.) ; en Chine, les sociétés de « cerveaux » de robots ont capté 50,8 % du financement de l'IA incarnée au S1 2026 contre 12,8 % pour les fabricants de robots complets (Zhongtai, cité le 9 nov.). À creuser : les briques logicielles européennes autour du robot (données synthétiques, évaluation, validation sécurité) vendues aux industriels DACH plutôt qu'aux labs US."
+          "title": "Physical AI: after the robots, the data layer",
+          "body": "Physicl (Paris) raises a $10M seed on November 6 to generate 3D edge cases for training robots and autonomous vehicles, with Meta, Nvidia and AWS as customers. This follows Tutor Intelligence ($75M, Nov 2), Marble Cognition (agents that learn by observing, Nov 2) and Syn2Core (copilot for auto operators, Nov 5); in China, robot \"brain\" companies captured 50.8% of embodied AI funding in H1 2026 versus 12.8% for full-robot manufacturers (Zhongtai, cited Nov 9). Worth digging into: European software building blocks around the robot (synthetic data, evaluation, safety validation) sold to DACH industrials rather than US labs."
         },
         {
-          "title": "Les labs lèvent moins cher que prévu, et ça va redescendre la chaîne",
-          "body": "Le 6 novembre, Bloomberg rapporte qu'OpenAI a réuni 11 Md$ à 1,25 T$ de valorisation, contre 30 Md$ à 1,4 T$ visés fin septembre ; le 8, Anthropic part en roadshow pour 80 à 100 Md$ sur une fourchette de 1,25 à 1,75 T$, loin des 2 T$ espérés un mois plus tôt. Entre-temps le Nasdaq a perdu 5,5 % le 5 novembre et Crusoe a cédé son chantier du Wyoming à Google (6 nov.). À creuser : comment les Séries A/B IA européennes en cours de levée sont repricées, et quelles boîtes ont une marge brute qui tient si le prix des API remonte."
+          "title": "Labs are raising at lower prices than planned, and it will trickle down the chain",
+          "body": "On November 6, Bloomberg reported that OpenAI raised $11B at a $1.25T valuation, versus the $30B at $1.4T targeted in late September; on the 8th, Anthropic went on a roadshow for $80B to $100B at a $1.25T to $1.75T range, well short of the $2T hoped for a month earlier. Meanwhile the Nasdaq fell 5.5% on November 5 and Crusoe handed its Wyoming site to Google (Nov 6). Worth digging into: how European AI Series A/B rounds currently being raised are being repriced, and which companies have gross margins that hold if API prices rise."
         },
         {
-          "title": "Sécurité et outillage des agents : la couche se standardise",
-          "body": "OpenAI s'associe à Hacktron pour chasser ses propres vulnérabilités (7 nov.), quatre jours après le rachat de Fiddler et Dreadnode par CrowdStrike (environ 495 M$, 3 nov.) et les discussions Palo Alto / Clutch (5 nov.). Le même jour, Microsoft publie en open source APM, un gestionnaire de paquets pour agents avec politique de gouvernance, et Google passe son framework ADK en version stable. À creuser : ce qui reste à vendre quand les briques de base deviennent gratuites (gouvernance multi-outils, audit, conformité AI Act), et les éditeurs européens qui s'y positionnent."
+          "title": "Agent security and tooling: the layer is standardizing",
+          "body": "OpenAI is partnering with Hacktron to hunt its own vulnerabilities (Nov 7), four days after CrowdStrike's acquisition of Fiddler and Dreadnode (about $495M, Nov 3) and the Palo Alto / Clutch talks (Nov 5). The same day, Microsoft open-sourced APM, a package manager for agents with a governance policy, and Google moved its ADK framework to a stable release. Worth digging into: what is left to sell when the basic building blocks become free (multi-tool governance, audit, AI Act compliance), and the European vendors positioning there."
         },
         {
-          "title": "Le risque plateforme, assumé par OpenAI en Europe",
-          "body": "Au Developer Day de Londres (article Tech.eu du 6 nov.), la responsable startups EMEA d'OpenAI se dit « catalyseur » des startups tout en reconnaissant une « tension » avec des clients comme Legora, face auquel OpenAI a lancé Astra for Law. Cela prolonge le S-1 d'Anthropic qui évoquait la concurrence avec les applicatifs (signal du 27 oct.). À creuser : en due diligence, demander quelle part de la valeur repose sur des données ou des workflows que le modèle ne voit pas."
+          "title": "Platform risk, owned up to by OpenAI in Europe",
+          "body": "At the London Developer Day (Tech.eu article of Nov 6), OpenAI's EMEA startups lead calls herself a \"catalyst\" for startups while acknowledging a \"tension\" with customers like Legora, against which OpenAI launched Astra for Law. This extends Anthropic's S-1, which mentioned competition with application-layer companies (signal of Oct 27). Worth digging into: in due diligence, ask how much of the value rests on data or workflows the model cannot see."
         }
       ]
     },
     {
       "key": "eu",
-      "title": "Levées Europe",
-      "intro": "Fenêtre très creuse (vendredi 6 au lundi 9 au matin) : seuls deux tours software ou assimilés ont une annonce datée dans la fenêtre. Les autres deals relayés par les récaps du week-end (Kabilio, Pliant, Granit, Conlio, VÆRIDION…) avaient été annoncés plus tôt et figuraient déjà dans les éditions précédentes.",
+      "title": "Europe rounds",
+      "intro": "A very thin window (Friday 6 to Monday 9 morning): only two software or adjacent rounds have an announcement dated within it. The other deals relayed by weekend recaps (Kabilio, Pliant, Granit, Conlio, VÆRIDION…) were announced earlier and already appeared in previous editions.",
       "items": [
         {
           "title": "Physicl",
-          "amount": "10 M$ (≈ 8,7 M€)",
+          "amount": "$10M (≈ €8.7M)",
           "stage": "Seed",
           "country": "France",
           "investors": "Inovia Capital (lead), U.S. Venture Partners",
-          "body": "Génère des données d'entraînement 3D ciblées sur les cas limites où échouent robots, véhicules autonomes et vision 3D (produit Studio : 10 000 environnements, 100 000 objets). Clients : Meta, World Labs, Epic Games, AWS, Nvidia, TU Munich. Fondée par Alex de Vigan (ex-Nfinite). Lien : s'inscrit dans la vague IA physique (Tutor Intelligence, Marble Cognition, Syn2Core). Fit : software B2B européen, data et IA appliquée, siège Paris, seed ; seul bémol, une clientèle surtout composée de labs US plutôt que d'industriels européens.",
+          "body": "Generates 3D training data targeted at the edge cases where robots, autonomous vehicles and 3D vision fail (Studio product: 10,000 environments, 100,000 objects). Customers: Meta, World Labs, Epic Games, AWS, Nvidia, TU Munich. Founded by Alex de Vigan (formerly Nfinite). Link: part of the physical AI wave (Tutor Intelligence, Marble Cognition, Syn2Core). Fit: European B2B software, data and applied AI, Paris HQ, seed; the only drawback is a customer base made up mostly of US labs rather than European industrials.",
           "fit": true,
           "url": "https://thenextweb.com/news/physicl-10m-seed-physical-ai-training-data",
           "source": "The Next Web",
@@ -44,11 +44,11 @@
         },
         {
           "title": "Resilience Care",
-          "amount": "Non communiqué",
-          "stage": "2e tour",
+          "amount": "Undisclosed",
+          "stage": "2nd round",
           "country": "France",
-          "investors": "Un fonds américain (non nommé dans l'extrait)",
-          "body": "Télésurveillance des patients en oncologie (dispositif médical numérique) ; le tour sert l'internationalisation. Détails du tour réservés aux abonnés CFNews. Fit : moins aligné, healthtech réglementée plutôt que software B2B horizontal ou industriel.",
+          "investors": "A US fund (not named in the excerpt)",
+          "body": "Remote monitoring of oncology patients (digital medical device); the round funds international expansion. Round details are reserved for CFNews subscribers. Fit: less aligned, regulated healthtech rather than horizontal or industrial B2B software.",
           "fit": false,
           "url": "https://www.cfnews.net/L-actualite/Capital-innovation/Operations/2nd-tour/Resilience-Care-s-internationalise-avec-un-fonds-americain-759228",
           "source": "CFNews",
@@ -58,16 +58,16 @@
     },
     {
       "key": "us",
-      "title": "Grosses levées US",
-      "intro": "Aucun grand tour software US n'a été annoncé pour la première fois entre vendredi et lundi matin : les gros tickets de la semaine (Shield AI, Applied Compute, Traversal, Sentra, Nooks) étaient tombés entre le 2 et le 5 novembre. La seule actualité de financement du week-end concerne OpenAI, et elle va dans le sens d'un capital IA plus exigeant sur les prix, ce qui finira par peser sur les valorisations de l'applicatif européen.",
+      "title": "Big US rounds",
+      "intro": "No large US software round was announced for the first time between Friday and Monday morning: the week's big tickets (Shield AI, Applied Compute, Traversal, Sentra, Nooks) landed between November 2 and 5. The only weekend funding news concerns OpenAI, and it points to AI capital becoming more price-demanding, which will eventually weigh on European application-layer valuations.",
       "items": [
         {
           "title": "OpenAI",
-          "amount": "11 Md$ réunis (tour visé autour de 20 Md$)",
-          "stage": "Tour privé en cours",
-          "country": "États-Unis",
-          "investors": "Non précisés par TechCrunch (SoftBank et MGX cités par d'autres sources)",
-          "body": "Selon Bloomberg, première tranche à 1,25 T$ de valorisation, en dessous des 30 Md$ à 1,4 T$ recherchés fin septembre ; clôture attendue dans les prochaines semaines, IPO attendue l'an prochain. Lien : prolonge le signal « le capital IA se tend » du 2 nov.",
+          "amount": "$11B raised (round targeted around $20B)",
+          "stage": "Private round in progress",
+          "country": "US",
+          "investors": "Not specified by TechCrunch (SoftBank and MGX cited by other sources)",
+          "body": "Per Bloomberg, first tranche at a $1.25T valuation, below the $30B at $1.4T sought in late September; closing expected in the coming weeks, IPO expected next year. Link: extends the \"AI capital is tightening\" signal of Nov 2.",
           "url": "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/",
           "source": "TechCrunch",
           "announced": "2026-11-06"
@@ -76,29 +76,29 @@
     },
     {
       "key": "vc",
-      "title": "VC & écosystème",
+      "title": "VC & ecosystem",
       "items": [
         {
-          "title": "Anthropic lance son roadshow : 80 à 100 Md$ sur 1,25 à 1,75 T$",
-          "body": "Ticker ANT, introduction visée avant Thanksgiving ; la fourchette est inférieure aux 2 T$ espérés en octobre et certains investisseurs attendent un prix entre 1,3 et 1,5 T$. Ce sera la référence de valorisation publique pour tous les labs, et donc pour les multiples de sortie du secteur.",
+          "title": "Anthropic kicks off its roadshow: $80B to $100B at $1.25T to $1.75T",
+          "body": "Ticker ANT, IPO targeted before Thanksgiving; the range is below the $2T hoped for in October and some investors expect pricing between $1.3T and $1.5T. This will be the public valuation benchmark for all the labs, and therefore for the sector's exit multiples.",
           "url": "https://seekingalpha.com/article/4964841-wall-street-brunch-anthropic-ipo-goes-on-the-road",
           "source": "Seeking Alpha"
         },
         {
-          "title": "Crusoe cède son projet de data center du Wyoming à Google",
-          "body": "Google reprend le chantier (17 Md$ d'investissement prévus) après des inquiétudes sur les coûts et le calendrier sous la gestion de Crusoe, valorisé 30,9 Md$. Un signe que les hyperscalers reprennent la main sur l'infrastructure quand les néo-clouds peinent à exécuter.",
+          "title": "Crusoe sells its Wyoming data center project to Google",
+          "body": "Google takes over the site ($17B of planned investment) after concerns about costs and timeline under Crusoe's management, valued at $30.9B. A sign that hyperscalers are taking back control of infrastructure when neoclouds struggle to execute.",
           "url": "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/",
           "source": "TechCrunch"
         },
         {
-          "title": "Octobre aux US : General Catalyst premier lead investor",
-          "body": "Crunchbase classe General Catalyst en tête des investisseurs leads d'octobre, un mois chargé pour les tours US ; même fonds qui co-menait les 100 M€ de Hypersonica en Europe le 2 novembre.",
+          "title": "October in the US: General Catalyst top lead investor",
+          "body": "Crunchbase ranks General Catalyst first among October's lead investors, a busy month for US rounds; the same fund that co-led Hypersonica's €100M in Europe on November 2.",
           "url": "https://news.crunchbase.com/venture/october-2026-lead-startup-investors/",
           "source": "Crunchbase News"
         },
         {
-          "title": "French Tech : 22 M€ levés sur la semaine, 7 tours d'amorçage sur 8",
-          "body": "Le récap Maddyness du 6 novembre montre une semaine très légère côté France (ticket moyen 2,8 M€), dominée par la défense (Gallium Defense, AICE Power) et des agents IA (Granit, Shaarp).",
+          "title": "French Tech: €22M raised over the week, 7 seed rounds out of 8",
+          "body": "The Maddyness recap of November 6 shows a very light week in France (average ticket €2.8M), dominated by defense (Gallium Defense, AICE Power) and AI agents (Granit, Shaarp).",
           "url": "https://www.maddyness.com/2026/11/06/les-startups-francaises-ont-leve-22-millions-deuros-cette-semaine/",
           "source": "Maddyness"
         }
@@ -106,29 +106,29 @@
     },
     {
       "key": "ai",
-      "title": "IA & software",
+      "title": "AI & software",
       "items": [
         {
-          "title": "OpenAI fait auditer ses propres systèmes par Hacktron",
-          "body": "Partenariat du 7 novembre centré sur les interactions entre les services d'OpenAI et les plateformes tierces, avec accès étendu aux modèles frontière. Pour un investisseur B2B : la sécurité des intégrations agents devient un poste de dépense chez les labs eux-mêmes, donc un marché.",
+          "title": "OpenAI has Hacktron audit its own systems",
+          "body": "Partnership of November 7 centered on interactions between OpenAI's services and third-party platforms, with extended access to frontier models. For a B2B investor: agent integration security is becoming a line item at the labs themselves, and therefore a market.",
           "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-8-2026-openai-taps-hacktron-for-bug-hunts-muse-wonder-for-everyone-gin",
           "source": "DEV Community (digest)"
         },
         {
-          "title": "Microsoft publie APM, un gestionnaire de paquets pour agents",
-          "body": "Open source (MIT), il déclare compétences, prompts, plugins et serveurs MCP dans un manifeste unique et les déploie sur neuf environnements (Copilot, Claude Code, Cursor…), avec lockfile, sécurité par défaut et politique de gouvernance d'entreprise. Pour un investisseur : la distribution et la gouvernance des agents se standardisent, ce qui réduit l'espace des startups d'outillage pur.",
+          "title": "Microsoft releases APM, a package manager for agents",
+          "body": "Open source (MIT), it declares skills, prompts, plugins and MCP servers in a single manifest and deploys them across nine environments (Copilot, Claude Code, Cursor…), with a lockfile, secure-by-default settings and an enterprise governance policy. For an investor: agent distribution and governance are standardizing, which shrinks the room for pure tooling startups.",
           "url": "https://github.com/microsoft/apm",
           "source": "GitHub"
         },
         {
-          "title": "Google ADK 2.14 passe en version stable",
-          "body": "Le framework multi-agents de Google stabilise exécution, protocole A2A et évaluation, ajoute un connecteur Microsoft Teams et accélère de 23 % les workflows longs. Pour un investisseur : les grands éditeurs fournissent désormais gratuitement l'orchestration, la valeur se déplace vers les données et les workflows métier.",
+          "title": "Google ADK 2.14 goes stable",
+          "body": "Google's multi-agent framework stabilizes execution, the A2A protocol and evaluation, adds a Microsoft Teams connector and speeds up long workflows by 23%. For an investor: large vendors now provide orchestration for free, and value is shifting to data and business workflows.",
           "url": "https://github.com/google/adk-python",
           "source": "GitHub"
         },
         {
-          "title": "OpenAI en Europe : « catalyseur » des startups, mais concurrent assumé",
-          "body": "Au Developer Day de Londres, OpenAI reconnaît la tension avec des clients comme Legora et présente Dots, un assistant capable d'agir de façon proactive. Pour un investisseur : chaque applicatif européen construit sur OpenAI doit montrer ce que le modèle ne peut pas reproduire.",
+          "title": "OpenAI in Europe: \"catalyst\" for startups, but an open competitor",
+          "body": "At the London Developer Day, OpenAI acknowledged the tension with customers like Legora and introduced Dots, an assistant that can act proactively. For an investor: every European application built on OpenAI must show what the model cannot replicate.",
           "url": "https://tech.eu/2026/11/06/openai-catalyst-for-startups-says-european-executive-amid-startup-application-layer-concerns/",
           "source": "Tech.eu"
         }
@@ -136,23 +136,23 @@
     },
     {
       "key": "read",
-      "title": "À lire / écouter",
+      "title": "Read / listen",
       "items": [
         {
-          "title": "Stratechery : entretien avec Sasan Goodarzi (Intuit) sur la comptabilité et l'IA",
-          "body": "Le point de vue de l'éditeur établi au moment où cinq startups européennes de compta IA ont levé en trois semaines : utile pour comprendre la défense des acteurs historiques (5 nov.).",
+          "title": "Stratechery: interview with Sasan Goodarzi (Intuit) on accounting and AI",
+          "body": "The incumbent vendor's point of view just as five European AI accounting startups raised funding in three weeks: useful for understanding the incumbents' defense (Nov 5).",
           "url": "https://stratechery.com/2026/an-interview-with-intuit-ceo-sasan-goodarzi-about-accounting-and-ai/",
           "source": "Stratechery"
         },
         {
-          "title": "Sharp Tech (vidéo) : les États-Unis votent sur les data centers",
-          "body": "Premier épisode vidéo de Ben Thompson et Andrew Sharp : conséquences du vote anti data centers pour les Big Tech et réponse de Google à l'IA (6 nov.).",
+          "title": "Sharp Tech (video): the US votes on data centers",
+          "body": "First video episode from Ben Thompson and Andrew Sharp: consequences of the anti-data-center vote for Big Tech and Google's response to AI (Nov 6).",
           "url": "https://stratechery.com/2026/sharp-tech-on-video-the-u-s-votes-on-data-centers-implications-for-big-tech-googles-response-to-ai/",
           "source": "Stratechery"
         },
         {
-          "title": "The Next Web : Physicl et le marché des données pour l'IA physique",
-          "body": "Bon résumé du problème des cas limites en robotique et de la façon dont un fondateur français repositionne une expertise 3D e-commerce vers l'IA physique (6 nov.).",
+          "title": "The Next Web: Physicl and the market for physical AI data",
+          "body": "A good summary of the edge-case problem in robotics and how a French founder is repositioning e-commerce 3D expertise toward physical AI (Nov 6).",
           "url": "https://thenextweb.com/news/physicl-10m-seed-physical-ai-training-data",
           "source": "The Next Web"
         }
@@ -161,43 +161,43 @@
   ],
   "sources": [
     {
-      "title": "The Next Web : Physicl lève 10 M$",
+      "title": "The Next Web: Physicl raises $10M",
       "url": "https://thenextweb.com/news/physicl-10m-seed-physical-ai-training-data"
     },
     {
-      "title": "CFNews : Resilience Care s'internationalise avec un fonds américain",
+      "title": "CFNews: Resilience Care goes international with a US fund",
       "url": "https://www.cfnews.net/L-actualite/Capital-innovation/Operations/2nd-tour/Resilience-Care-s-internationalise-avec-un-fonds-americain-759228"
     },
     {
-      "title": "Maddyness : les startups françaises ont levé 22 M€ cette semaine",
+      "title": "Maddyness: French startups raised €22M this week",
       "url": "https://www.maddyness.com/2026/11/06/les-startups-francaises-ont-leve-22-millions-deuros-cette-semaine/"
     },
     {
-      "title": "TechCrunch : OpenAI lève 11 Md$ à 1,25 T$",
+      "title": "TechCrunch: OpenAI raises $11B at $1.25T",
       "url": "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/"
     },
     {
-      "title": "Seeking Alpha : Anthropic IPO Goes On The Road",
+      "title": "Seeking Alpha: Anthropic IPO Goes On The Road",
       "url": "https://seekingalpha.com/article/4964841-wall-street-brunch-anthropic-ipo-goes-on-the-road"
     },
     {
-      "title": "TechCrunch : Crusoe cède son projet du Wyoming à Google",
+      "title": "TechCrunch: Crusoe sells its Wyoming project to Google",
       "url": "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/"
     },
     {
-      "title": "Crunchbase News : 10 plus gros tours de la semaine",
+      "title": "Crunchbase News: 10 biggest rounds of the week",
       "url": "https://news.crunchbase.com/venture/biggest-startup-rounds-ai-defense-space-tech-shield-zipline/"
     },
     {
-      "title": "Crunchbase News : leads d'octobre",
+      "title": "Crunchbase News: October's lead investors",
       "url": "https://news.crunchbase.com/venture/october-2026-lead-startup-investors/"
     },
     {
-      "title": "Tech.eu : OpenAI « catalyst » for startups",
+      "title": "Tech.eu: OpenAI \"catalyst\" for startups",
       "url": "https://tech.eu/2026/11/06/openai-catalyst-for-startups-says-european-executive-amid-startup-application-layer-concerns/"
     },
     {
-      "title": "AI Daily Digest du 8 novembre (Hacktron, APM, ADK)",
+      "title": "AI Daily Digest of November 8 (Hacktron, APM, ADK)",
       "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-8-2026-openai-taps-hacktron-for-bug-hunts-muse-wonder-for-everyone-gin"
     },
     {
@@ -205,19 +205,19 @@
       "url": "https://github.com/microsoft/apm"
     },
     {
-      "title": "PYMNTS : CrowdStrike rachète Fiddler et Dreadnode",
+      "title": "PYMNTS: CrowdStrike acquires Fiddler and Dreadnode",
       "url": "https://www.pymnts.com/news/acquiring/2026/crowdstrike-to-acquire-2-firms-to-secure-enterprise-ai-agents/"
     },
     {
-      "title": "Market News du 9 novembre (H. Cuviliez)",
+      "title": "Market News of November 9 (H. Cuviliez)",
       "url": "https://hervecuviliez.substack.com/p/market-news-monday-9-november-2026"
     },
     {
-      "title": "Stratechery : entretien Intuit",
+      "title": "Stratechery: Intuit interview",
       "url": "https://stratechery.com/2026/an-interview-with-intuit-ceo-sasan-goodarzi-about-accounting-and-ai/"
     },
     {
-      "title": "Stratechery : Sharp Tech on Video",
+      "title": "Stratechery: Sharp Tech on Video",
       "url": "https://stratechery.com/2026/sharp-tech-on-video-the-u-s-votes-on-data-centers-implications-for-big-tech-googles-response-to-ai/"
     }
   ]

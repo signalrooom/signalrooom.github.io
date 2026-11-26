@@ -1,74 +1,74 @@
 {
   "date": "2026-11-19",
-  "headline": "Palo Alto Networks rachète Applied Compute 4,5 Md$ en actions (18 nov.) pour sécuriser le post-entraînement des modèles open-weight, au lendemain des 30 M$ de Remanence sur ce créneau, pendant qu'Anthropic fixe son IPO à 83 $ et que Payhawk lève 280 M$ à 2 Md$.",
-  "summary": "Fenêtre calme en Europe : peu de levées software B2B, Smeetz (Lausanne, Série A) est le meilleur fit. Le fait marquant est la première grosse sortie sur la couche « posséder son IA » et la confirmation que la finance d'entreprise se consolide en plateformes.",
+  "headline": "Palo Alto Networks buys Applied Compute for $4.5B in stock (Nov 18) to secure open-weight model post-training, the day after Remanence's $30M in the same niche, while Anthropic prices its IPO at $83 and Payhawk raises $280M at a $2B valuation.",
+  "summary": "A quiet window in Europe: few B2B software rounds, with Smeetz (Lausanne, Series A) the best fit. The standout is the first big exit in the “own your AI” layer and confirmation that corporate finance is consolidating into platforms.",
   "sections": [
     {
       "key": "signals",
-      "title": "Ce qui se dessine",
+      "title": "What's taking shape",
       "items": [
         {
-          "title": "Post-entraînement des modèles ouverts : première sortie à 4,5 Md$",
-          "body": "Remanence (Paris) lève 30 M$ le 17 nov. pour transformer les traces d'agents en environnements d'entraînement de modèles open-weight, Microsoft lance le même jour MAI Licensed Weights, et le 18 nov. Palo Alto Networks rachète Applied Compute (post-entraînement et inférence de modèles open-weight, valorisée 3,25 Md$ récemment) pour 4,5 Md$ en actions. Un acteur cyber coté paie une prime pour sécuriser les modèles que les entreprises adaptent elles-mêmes, y compris en cloud souverain. À creuser : sourcer en Europe les briques post-entraînement, évaluation et gouvernance de modèles ouverts (cloud souverain, secteurs régulés), avant que les acquéreurs US ne s'y intéressent."
+          "title": "Open-model post-training: first exit at $4.5B",
+          "body": "Remanence (Paris) raises $30M on Nov 17 to turn agent traces into training environments for open-weight models, Microsoft launches MAI Licensed Weights the same day, and on Nov 18 Palo Alto Networks buys Applied Compute (open-weight model post-training and inference, recently valued at $3.25B) for $4.5B in stock. A listed cyber player is paying a premium to secure the models companies adapt themselves, including in sovereign cloud. Worth digging into: sourcing European building blocks for open-model post-training, evaluation and governance (sovereign cloud, regulated sectors) before US acquirers take an interest."
         },
         {
-          "title": "Dépenses, compta, banque : la finance d'entreprise se consolide en plateformes",
-          "body": "Pliant lève 80 M$ en Série C le 5 nov., Qonto obtient sa licence bancaire le 17 nov., et Payhawk lève 280 M$ à 2 Md$ le 18 nov. pour devenir un « Finance OS » (agents IA, paiements, contrôles), avec cash-flow positif au T3. En parallèle, la compta IA a enchaîné les levées (Kabilio 10 M€ le 6 nov., Sumary 25 M$ le 11 nov.). À creuser : les briques que ces plateformes voudront racheter plutôt que construire (comptes fournisseurs, rapprochement, trésorerie pour ETI) ; question à poser aux fondateurs : qui capte l'ETI, l'outil de dépenses ou l'outil comptable ?"
+          "title": "Spend, accounting, banking: corporate finance is consolidating into platforms",
+          "body": "Pliant raises an $80M Series C on Nov 5, Qonto gets its banking license on Nov 17, and Payhawk raises $280M at a $2B valuation on Nov 18 to become a “Finance OS” (AI agents, payments, controls), cash-flow positive in Q3. Meanwhile, AI accounting has strung together rounds (Kabilio €10M on Nov 6, Sumary $25M on Nov 11). Worth digging into: the building blocks these platforms will want to buy rather than build (accounts payable, reconciliation, treasury for mid-market companies); the question to ask founders: who captures the mid-market company, the spend tool or the accounting tool?"
         },
         {
-          "title": "Juridique et conformité de la finance privée passent à l'IA",
-          "body": "Model ML lève 250 M$ le 17 nov. pour automatiser le travail d'analyste, NABU (Belgique) 1,1 M€ le 17 nov. sur la conformité KYC, puis Perry AI (Londres) 2,2 M$ le 18 nov. pour centraliser droits et obligations des fonds privés, et Disseqt AI 7,9 M$ le même jour pour tester et gouverner l'IA dans la finance et l'assurance. Le back-office réglementé de la finance devient un terrain d'agents spécialisés. À creuser : side letters, LPA, reporting AIFMD et SFDR des fonds européens, un marché où les cabinets d'avocats sont aussi clients."
+          "title": "Legal and compliance for private finance move to AI",
+          "body": "Model ML raises $250M on Nov 17 to automate analyst work, NABU (Belgium) €1.1M on Nov 17 on KYC compliance, then Perry AI (London) $2.2M on Nov 18 to centralize private fund rights and obligations, and Disseqt AI $7.9M the same day to test and govern AI in finance and insurance. Finance's regulated back office is becoming a field for specialized agents. Worth digging into: side letters, LPAs, AIFMD and SFDR reporting for European funds, a market where law firms are also customers."
         },
         {
-          "title": "Les marchés publics paient l'IA et la sécurité de l'IA",
-          "body": "Anthropic fixe son prix d'IPO à 83 $ le 18 nov., au-dessus de la fourchette de 70 à 78 $, soit environ 1,5 T$ de valorisation selon TechCrunch, avec une cotation au Nasdaq aujourd'hui. Le même soir, Palo Alto publie 39 % de croissance et gagne 8 % après la clôture malgré une acquisition payée en actions. À creuser : la fenêtre de sortie se rouvre pour la cyber IA ; lister les scale-ups européennes de sécurité des agents et des modèles qui pourraient être des cibles en 2027."
+          "title": "Public markets are paying for AI and AI security",
+          "body": "Anthropic sets its IPO price at $83 on Nov 18, above the $70 to $78 range, for a valuation of roughly $1.5T according to TechCrunch, with a Nasdaq listing today. The same evening, Palo Alto reports 39% growth and gains 8% after the close despite an acquisition paid in stock. Worth digging into: the exit window is reopening for AI cyber; list the European agent and model security scale-ups that could be targets in 2027."
         }
       ]
     },
     {
       "key": "eu",
-      "title": "Levées Europe",
-      "intro": "Fenêtre calme pour le software B2B européen : aucune levée française software B2B le 18 ou le 19 nov. (Stryx AI, 7,7 M€ le 19 nov., fait de l'anti-drones matériel, hors périmètre). CloudBackend (Suède, 6,6 M€) a déjà été traité hier.",
+      "title": "Europe Funding Rounds",
+      "intro": "A quiet window for European B2B software: no French B2B software round on Nov 18 or 19 (Stryx AI, €7.7M on Nov 19, makes anti-drone hardware, out of scope). CloudBackend (Sweden, €6.6M) was already covered yesterday.",
       "items": [
         {
           "title": "Smeetz",
-          "amount": "6,55 M$ (≈ 5,6 M€)",
-          "stage": "Série A",
-          "country": "Suisse (Lausanne)",
-          "investors": "QBIT Capital (lead), DAA Ventures, NewOak, Banque cantonale de Zurich",
-          "body": "SaaS de commerce unifié avec IA pour les sites de visite (billetterie, tarification dynamique, données clients), plus de 100 sites clients, 72 salariés, 11,6 M$ levés au total. Fit : software B2B DACH en Série A, montant de ticket Seed à Série B, digitalisation d'un secteur de services ; verticale plus niche que l'infra ou la data.",
+          "amount": "$6.55M (≈ €5.6M)",
+          "stage": "Series A",
+          "country": "Switzerland (Lausanne)",
+          "investors": "QBIT Capital (lead), DAA Ventures, NewOak, Zürcher Kantonalbank",
+          "body": "Unified commerce SaaS with AI for visitor attractions (ticketing, dynamic pricing, customer data), more than 100 customer sites, 72 employees, $11.6M raised in total. Fit: DACH B2B software at Series A, Seed to Series B ticket size, digitalization of a services sector; a more niche vertical than infra or data.",
           "fit": true,
           "source": "Specter",
           "announced": "2026-11-18"
         },
         {
           "title": "Disseqt AI",
-          "amount": "7,9 M$ (≈ 6,8 M€)",
-          "stage": "Seed (non précisé)",
-          "country": "Irlande / États-Unis (siège à San Francisco)",
+          "amount": "$7.9M (≈ €6.8M)",
+          "stage": "Seed (not specified)",
+          "country": "Ireland / US (HQ in San Francisco)",
           "investors": "Gresham House Ventures (lead), Delta Partners, Enterprise Ireland, Sure Valley Ventures, Rahul Dravid",
-          "body": "Couche d'assurance pour l'IA : tests continus et gouvernance en temps réel des modèles et agents dans la finance, l'assurance et la santé. Lien : même logique que le rachat d'Applied Compute par Palo Alto le même jour, sécuriser et gouverner les modèles en production. Fit : IA appliquée, compliance et cybersécurité, montant de Seed à Série B, mais siège aux États-Unis malgré des racines irlandaises.",
+          "body": "Assurance layer for AI: continuous testing and real-time governance of models and agents in finance, insurance and healthcare. Link: same logic as Palo Alto's acquisition of Applied Compute the same day, securing and governing models in production. Fit: applied AI, compliance and cybersecurity, Seed to Series B amount, but US headquarters despite Irish roots.",
           "source": "Specter",
           "announced": "2026-11-18"
         },
         {
           "title": "Perry AI",
-          "amount": "2,2 M$ (≈ 1,9 M€)",
+          "amount": "$2.2M (≈ €1.9M)",
           "stage": "Seed",
-          "country": "Royaume-Uni (Londres)",
+          "country": "UK (London)",
           "investors": "Haatch (lead), Antler, Syncorp Ventures, Araya Ventures, business angels",
-          "body": "Plateforme juridique IA pour les fonds de PE, VC et dette privée et leurs avocats : centralise droits, obligations et engagements, automatise revue de documents et suivi de conformité ; expansion prévue aux États-Unis et en Asie. Lien : Model ML (250 M$, 17 nov.) sur les métiers de dossier de la finance. Fit : compliance B2B européenne, encore très tôt ; à suivre pour la Série A.",
+          "body": "AI legal platform for PE, VC and private debt funds and their lawyers: centralizes rights, obligations and commitments, automates document review and compliance tracking; expansion planned in the US and Asia. Link: Model ML ($250M, Nov 17) on finance's file-based jobs. Fit: European B2B compliance, still very early; to follow for the Series A.",
           "url": "https://tech.eu/2026/11/18/perry-ai-secures-22m-to-automate-legal-work-across-private-capital/",
           "source": "Tech.eu",
           "announced": "2026-11-18"
         },
         {
           "title": "Payhawk",
-          "amount": "280 M$ (valorisation 2 Md$)",
-          "stage": "Série C",
-          "country": "Royaume-Uni / Bulgarie",
+          "amount": "$280M (valuation $2B)",
+          "stage": "Series C",
+          "country": "UK / Bulgaria",
           "investors": "Goldman Sachs Alternatives (lead), QED, Greenoaks, Lightspeed, Hedosophia, Bek Ventures, Inveready, Invus, Galdana Ventures, Cogito Capital",
-          "body": "Gestion des dépenses qui devient un « Finance OS » (agents IA, paiements, contrôles) : 33 pays, 77 % des clients utilisent ses agents chaque jour, cash-flow positif au T3, modèle par abonnement plutôt que par interchange ; plus de 515 M$ levés. Lien : Pliant (80 M$, 5 nov.) et Qonto (licence bancaire, 17 nov.). Fit : software B2B mais stade et montant hors cible ; utile comme référence de valorisation et acquéreur potentiel pour des briques finance IA.",
+          "body": "Spend management turning into a “Finance OS” (AI agents, payments, controls): 33 countries, 77% of customers use its agents every day, cash-flow positive in Q3, subscription model rather than interchange; more than $515M raised. Link: Pliant ($80M, Nov 5) and Qonto (banking license, Nov 17). Fit: B2B software but stage and amount off target; useful as a valuation benchmark and potential acquirer for AI finance building blocks.",
           "url": "https://tech.eu/2026/11/18/goldman-sachs-leads-280m-funding-round-in-payhawk/",
           "source": "Tech.eu",
           "announced": "2026-11-18"
@@ -77,37 +77,37 @@
     },
     {
       "key": "us",
-      "title": "Grosses levées US",
-      "intro": "Peu de méga-tours software dans la fenêtre : l'argent va à l'infrastructure autour des agents (canaux de communication, extraction de documents) et à l'IA physique appliquée aux infrastructures. Le fait marquant reste côté sortie, avec Applied Compute racheté 4,5 Md$, un signal que la couche « adapter et sécuriser ses propres modèles » se valorise vite et devrait arriver en Europe via la souveraineté.",
+      "title": "Big US Rounds",
+      "intro": "Few software mega-rounds in the window: money is going to infrastructure around agents (communication channels, document extraction) and to physical AI applied to infrastructure. The standout remains on the exit side, with Applied Compute bought for $4.5B, a signal that the “adapt and secure your own models” layer is valued quickly and should reach Europe through sovereignty.",
       "items": [
         {
           "title": "BrightAI",
-          "amount": "97 M$",
-          "stage": "Non précisé",
-          "country": "États-Unis (Palo Alto)",
-          "investors": "Non communiqués",
-          "body": "Plateforme d'IA physique pour la surveillance proactive d'infrastructures critiques (réseaux électriques, eau, services de terrain) : 250 000 actifs suivis, 163 M$ levés au total. Lien : Nomadic (Munich, 6 M$, 17 nov.) sur l'inspection des réseaux électriques.",
+          "amount": "$97M",
+          "stage": "Not specified",
+          "country": "US (Palo Alto)",
+          "investors": "Not disclosed",
+          "body": "Physical AI platform for proactive monitoring of critical infrastructure (power grids, water, field services): 250,000 assets tracked, $163M raised in total. Link: Nomadic (Munich, $6M, Nov 17) on power grid inspection.",
           "source": "Specter",
           "announced": "2026-11-18"
         },
         {
           "title": "Linq",
-          "amount": "90 M$",
-          "stage": "Série B",
-          "country": "États-Unis",
+          "amount": "$90M",
+          "stage": "Series B",
+          "country": "US",
           "investors": "a16z (lead), TQ Ventures, Mucker Capital, Abstract, Anthos, Left Lane Capital",
-          "body": "Infrastructure de messagerie et d'appels pour agents IA (iMessage, SMS, voix), plus d'un milliard de messages traités, clients dont DoorDash ; tour 4,5 fois plus gros que la Série A de 20 M$ bouclée 289 jours plus tôt.",
+          "body": "Messaging and calling infrastructure for AI agents (iMessage, SMS, voice), more than a billion messages processed, customers including DoorDash; a round 4.5 times larger than the $20M Series A closed 289 days earlier.",
           "url": "https://www.techbuzz.ai/articles/linq-raises-90m-from-a16z-to-put-ai-agents-in-your-texts",
           "source": "TechBuzz",
           "announced": "2026-11-18"
         },
         {
           "title": "Unsiloed AI",
-          "amount": "7,5 M$",
+          "amount": "$7.5M",
           "stage": "Seed",
-          "country": "États-Unis (San Francisco)",
+          "country": "US (San Francisco)",
           "investors": "Felicis (lead), Y Combinator, Orange Collective, Uncorrelated Ventures, business angels",
-          "body": "Transforme des documents non structurés en données prêtes pour les LLM, plus de 10 millions de pages traitées. Catégorie de l'extraction documentaire pour agents, encore peu financée en Europe.",
+          "body": "Turns unstructured documents into LLM-ready data, more than 10 million pages processed. Document extraction for agents is a category still little funded in Europe.",
           "source": "Specter",
           "announced": "2026-11-18"
         }
@@ -115,29 +115,29 @@
     },
     {
       "key": "vc",
-      "title": "VC & écosystème",
+      "title": "VC & Ecosystem",
       "items": [
         {
-          "title": "Anthropic fixe son IPO à 83 $, au-dessus de la fourchette",
-          "body": "Prix annoncé le 18 nov. (fourchette initiale 70 à 78 $), environ 1,5 T$ de valorisation entièrement diluée selon TechCrunch, plus grosse introduction jamais réalisée selon CNBC, et placement privé de 26 Md$ (dont 10 Md$ chacun pour Nvidia et Google). Cotation au Nasdaq (ANT) ce jeudi. Pour les VCs, c'est la nouvelle référence de valorisation de l'IA et une vague de liquidité pour les fonds présents au capital.",
+          "title": "Anthropic prices its IPO at $83, above the range",
+          "body": "Price announced on Nov 18 (initial range $70 to $78), about $1.5T fully diluted valuation according to TechCrunch, the biggest IPO ever according to CNBC, and a $26B private placement (including $10B each for Nvidia and Google). Nasdaq listing (ANT) this Thursday. For VCs, it is the new valuation benchmark for AI and a wave of liquidity for funds on the cap table.",
           "url": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
           "source": "TechCrunch"
         },
         {
-          "title": "M&A : Palo Alto Networks rachète Applied Compute pour 4,5 Md$",
-          "body": "Annoncé le 18 nov. avec des résultats du T1 solides : revenus de 3,44 Md$ (+39 %), ARR Next-Gen Security de 9,73 Md$ (+66 %), prévisions relevées. Paiement intégral en actions, un multiple d'environ 1,4 fois la dernière valorisation privée (3,25 Md$), et le CEO d'Applied Compute devient co-Chief AI Officer.",
+          "title": "M&A: Palo Alto Networks buys Applied Compute for $4.5B",
+          "body": "Announced on Nov 18 with strong Q1 results: revenue of $3.44B (+39%), Next-Gen Security ARR of $9.73B (+66%), guidance raised. Paid entirely in stock, a multiple of about 1.4 times the last private valuation ($3.25B), and Applied Compute's CEO becomes co-Chief AI Officer.",
           "url": "https://www.calcalistech.com/ctechnews/article/8eqgzc6t6",
           "source": "Calcalist"
         },
         {
-          "title": "Slush 2026 s'ouvre à Helsinki",
-          "body": "Le salon se tient les 18 et 19 nov. avec 10 % de participants en moins pour recentrer sur l'early stage ; le prix Slush 100 passe à 500 000 € sans prise de capital. Le président Stubb y a présenté le pari finlandais sur l'IA : data centers, quantique et énergie propre. Semaine propice aux annonces de fonds et de tours nordiques.",
+          "title": "Slush 2026 opens in Helsinki",
+          "body": "The event runs Nov 18 and 19 with 10% fewer attendees to refocus on early stage; the Slush 100 prize rises to €500,000 with no equity taken. President Stubb presented Finland's AI bet there: data centers, quantum and clean power. A week conducive to Nordic fund and round announcements.",
           "url": "https://complexdiscovery.com/stubb-tells-slush-that-finlands-ai-bet-runs-through-data-centers-quantum-and-clean-power/",
           "source": "ComplexDiscovery"
         },
         {
-          "title": "France : plus de 6 500 nouveaux entrepreneurs tech en 2026",
-          "body": "Chiffre tiré du rapport Atomico et relayé par Maddyness le 18 nov. : un vivier de fondateurs qui continue de grossir malgré un financement plus concentré.",
+          "title": "France: more than 6,500 new tech entrepreneurs in 2026",
+          "body": "Figure drawn from the Atomico report and relayed by Maddyness on Nov 18: a pool of founders that keeps growing despite more concentrated funding.",
           "url": "https://www.maddyness.com/2026/11/18/la-france-a-vu-naitre-plus-de-6-500-nouveaux-entrepreneurs-de-la-tech-en-2026/",
           "source": "Maddyness"
         }
@@ -145,29 +145,29 @@
     },
     {
       "key": "ai",
-      "title": "IA & software",
+      "title": "AI & Software",
       "items": [
         {
-          "title": "OpenAI baisse encore ses prix avec GPT-6.2",
-          "body": "Annoncé le 18 nov. : GPT-6.2 Astra coûte 20 % de moins que GPT-6 Astra (8 $ et 40 $ par million de tokens), et Sol approcherait Astra en code pour environ un cinquième du prix. Pourquoi ça compte : la baisse continue du coût d'inférence améliore les marges brutes des SaaS natifs IA, et rend les modèles « assez bons » et bon marché plus pertinents que le meilleur modèle.",
+          "title": "OpenAI cuts prices again with GPT-6.2",
+          "body": "Announced on Nov 18: GPT-6.2 Astra costs 20% less than GPT-6 Astra ($8 and $40 per million tokens), and Sol would approach Astra in coding at about a fifth of the price. Why it matters: the continued drop in inference cost improves gross margins for AI-native SaaS, and makes cheap, “good enough” models more relevant than the best model.",
           "url": "https://decrypt.co/383488/openai-gpt-6-2-astra-challenges-anthropic-price-but-not-every-benchmark",
           "source": "Decrypt"
         },
         {
-          "title": "Google lance Gemini 4 Neon à 3 $ / 15 $",
-          "body": "Troisième de l'index Artificial Analysis avec un contexte d'un million de tokens, et des tâches agentiques gratuites dans Gemini dans six pays. Pourquoi ça compte : la guerre des prix entre les trois grands labs abaisse le coût des produits à base d'agents et met la pression sur les assistants payants.",
+          "title": "Google launches Gemini 4 Neon at $3 / $15",
+          "body": "Third on the Artificial Analysis index with a one-million-token context, and free agentic tasks in Gemini in six countries. Why it matters: the price war among the three big labs lowers the cost of agent-based products and puts pressure on paid assistants.",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
           "source": "Google"
         },
         {
-          "title": "OpenAI met ses modèles au service de la conception de puces AMD",
-          "body": "OpenAI revendique jusqu'à 14 % de gains en performance, consommation et surface sur l'IP GPU phare d'AMD, et une partie des modifications est déjà dans un design envoyé en fabrication. Pourquoi ça compte : l'IA entre dans les outils d'ingénierie industrielle (EDA, simulation), un terrain pour des éditeurs B2B spécialisés dans la transformation de l'industrie.",
+          "title": "OpenAI puts its models to work on AMD chip design",
+          "body": "OpenAI claims up to 14% gains in performance, power consumption and area on AMD's flagship GPU IP, and some of the changes are already in a design sent to manufacturing. Why it matters: AI is entering industrial engineering tools (EDA, simulation), a field for B2B vendors specialized in industry transformation.",
           "url": "https://openai.com/index/advancing-chip-design-with-our-models/",
           "source": "OpenAI"
         },
         {
-          "title": "Nvidia recule malgré ses résultats, le financement circulaire inquiète",
-          "body": "L'action perd 2,5 % le 18 nov. malgré des prévisions relevées ; la directrice générale par intérim Colette Kress défend un programme de financement d'environ 500 Md$ avec Goldman, BlackRock et Apollo, et la SEC ouvre une enquête civile sur la communication aux investisseurs. Pourquoi ça compte : le risque de financement de l'infrastructure IA reste le principal point de fragilité des valorisations.",
+          "title": "Nvidia falls despite its results, circular financing worries",
+          "body": "The stock loses 2.5% on Nov 18 despite raised guidance; interim CEO Colette Kress defends a roughly $500B financing program with Goldman, BlackRock and Apollo, and the SEC opens a civil investigation into communication with investors. Why it matters: AI infrastructure financing risk remains the main weak point in valuations.",
           "url": "https://www.cnbc.com/2026/11/18/nvidia-interim-ceo-colette-kress-talks-earnings-china-transcript.html",
           "source": "CNBC"
         }
@@ -175,23 +175,23 @@
     },
     {
       "key": "read",
-      "title": "À lire / écouter",
+      "title": "Read / Listen",
       "items": [
         {
           "title": "Anthropic IPO: the AI ecosystem's biggest test arrives (Global Corporate Venturing)",
-          "body": "Article du 18 nov. sur les liens circulaires entre Anthropic et ses actionnaires fournisseurs (Amazon, Google, Nvidia) et sur ce que l'IPO dira du corporate venture dans l'IA.",
+          "body": "Article from Nov 18 on the circular ties between Anthropic and its supplier shareholders (Amazon, Google, Nvidia) and on what the IPO will say about corporate venture in AI.",
           "url": "https://globalventuring.com/corporate/information-technology/anthropic-ipo-ai-ecosystems-biggest-test/",
           "source": "Global Corporate Venturing"
         },
         {
           "title": "Anthropic IPO set to redraw VC power rankings (Financial Times)",
-          "body": "Analyse du 18 nov. : quels fonds, parfois peu connus comme Spark Capital, vont afficher les meilleurs rendements, et ce que ça change dans le classement des VCs.",
+          "body": "Analysis from Nov 18: which funds, sometimes little-known ones like Spark Capital, will post the best returns, and what that changes in the VC rankings.",
           "url": "https://www.ft.com/content/a3430f0d-0080-4970-8eec-2c14c8438b3d",
           "source": "Financial Times"
         },
         {
-          "title": "Machine Minds : Haomiao Huang (Matter Venture Partners)",
-          "body": "Épisode du 18 nov. : la robotique serait dans son moment « du mainframe au PC », et les robots actuels ne sont pas conçus pour l'IA. Utile pour juger les levées de données pour l'IA physique.",
+          "title": "Machine Minds: Haomiao Huang (Matter Venture Partners)",
+          "body": "Episode from Nov 18: robotics is said to be in its “mainframe to PC” moment, and today's robots are not designed for AI. Useful for judging data rounds for physical AI.",
           "url": "https://machineminds.buzzsprout.com/2212148/episodes/20136906-taking-the-hard-out-of-hardtech-with-haomiao-huang",
           "source": "Machine Minds"
         }
@@ -204,7 +204,7 @@
       "url": "https://tech.eu/2026/11/18/goldman-sachs-leads-280m-funding-round-in-payhawk/"
     },
     {
-      "title": "GlobeNewswire : communiqué Payhawk (18 nov.)",
+      "title": "GlobeNewswire: Payhawk press release (Nov 18)",
       "url": "https://www.globenewswire.com/news-release/2026/11/18/3405403/0/de/payhawk-sammelt-280-mio-us-dollar-bei-einer-bewertung-von-2-mrd-us-dollar-ein-und-entwickelt-sich-zum-globalen-finance-os-f%C3%BCr-das-ki-zeitalter.html"
     },
     {
@@ -232,23 +232,23 @@
       "url": "https://www.techbuzz.ai/articles/linq-raises-90m-from-a16z-to-put-ai-agents-in-your-texts"
     },
     {
-      "title": "Maddyness : Stryx AI lève 7,7 M€",
+      "title": "Maddyness: Stryx AI raises €7.7M",
       "url": "https://www.maddyness.com/2026/11/19/stryx-ai/"
     },
     {
-      "title": "Maddyness : 6 500 nouveaux entrepreneurs tech en France",
+      "title": "Maddyness: 6,500 new tech entrepreneurs in France",
       "url": "https://www.maddyness.com/2026/11/18/la-france-a-vu-naitre-plus-de-6-500-nouveaux-entrepreneurs-de-la-tech-en-2026/"
     },
     {
-      "title": "ComplexDiscovery : Stubb à Slush",
+      "title": "ComplexDiscovery: Stubb at Slush",
       "url": "https://complexdiscovery.com/stubb-tells-slush-that-finlands-ai-bet-runs-through-data-centers-quantum-and-clean-power/"
     },
     {
-      "title": "Market News, 19 novembre 2026 (Hervé Cuviliez)",
+      "title": "Market News, November 19, 2026 (Hervé Cuviliez)",
       "url": "https://hervecuviliez.substack.com/p/market-news-thursday-19-november"
     },
     {
-      "title": "ActuIA : veille du 18 novembre 2026",
+      "title": "ActuIA: watch of November 18, 2026",
       "url": "https://www.actuia.com/veille/2026-11-18/"
     },
     {
@@ -264,7 +264,7 @@
       "url": "https://openai.com/index/advancing-chip-design-with-our-models/"
     },
     {
-      "title": "CNBC : Colette Kress sur les résultats Nvidia",
+      "title": "CNBC: Colette Kress on Nvidia's results",
       "url": "https://www.cnbc.com/2026/11/18/nvidia-interim-ceo-colette-kress-talks-earnings-china-transcript.html"
     }
   ]
