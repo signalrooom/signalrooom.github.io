@@ -1,0 +1,328 @@
+{
+  "date": "2026-11-26",
+  "headline": "Le 25 novembre, Sequent (2,2 M$) et Fault Line (2,3 M£) lèvent à Londres pour prouver et tester la sûreté de l'IA, le jour où la FCA pose ses attentes sur l'IA agentique ; à Berlin, KugelAudio (3 M$) finance une voix IA hébergée en Europe et Eleven boucle 57 M€ pour l'amorçage.",
+  "summary": "Fenêtre courte (25 et 26 novembre) et semaine de Thanksgiving : peu de gros tours, mais un fil clair sur l'assurance et la sécurité des systèmes IA, et un retour de capital d'amorçage en Europe (Eleven, CommerzVentures, projet de fonds souverain de 50 Md€).",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "Ce qui se dessine",
+      "items": [
+        {
+          "title": "Assurance de l'IA : vérifier, tester, prouver devient une couche à part",
+          "body": "Le 25 novembre, Sequent (Londres, 2,2 M$) lève pour prouver mathématiquement que du code respecte des règles de sûreté et Fault Line (Londres, 2,3 M£) pour tester la sécurité de l'IA clinique ; le même jour, la FCA publie ses attentes sur l'IA agentique dans la finance. Deux jours plus tôt (23 nov.), Playbook (Berlin, 8 M€) finançait la conformité des agents IA en pharma. À creuser : l'audit et l'évaluation indépendante de l'IA pour la banque, l'assurance et l'industrie en France et en DACH, et les éditeurs de conformité qui ajoutent une brique « preuve » pour leurs clients régulés."
+        },
+        {
+          "title": "Voix IA : l'hébergement européen devient l'argument de vente",
+          "body": "KugelAudio (Berlin, YC) lève 3 M$ le 25 novembre pour une synthèse vocale basse latence conforme au RGPD, déployable sur site, destinée aux agents vocaux. Elle suit Deepslate (Berlin, 7,7 M€, 1er oct.) sur la voix IA européenne et, plus en aval, noah (Anvers, 19 nov.) et LATO (Varsovie, 19 nov.) qui confient des entretiens à des agents vocaux. À creuser : les agents vocaux dans les secteurs où la localisation des données est bloquante (santé, assurance, secteur public, banque) et la couche infra voix (TTS, STT, téléphonie) made in Europe."
+        },
+        {
+          "title": "Agents offensifs : la gouvernance des identités d'agents se finance",
+          "body": "Le 25 novembre, Unit 42 (Palo Alto) rapporte des agents IA autonomes utilisés dans plus de dix campagnes d'attaque et Amazon décrit un agent open source qui a exploité une faille zero-day presque seul ; la veille (24 nov.), Dante Security levait 10 M$ pour rattacher chaque action d'agent à un employé responsable. Cela prolonge la chaîne d'exploitation autonome documentée par Google le 16 novembre. À creuser : les équivalents européens de l'identité et de l'audit des agents (IAM machine, traçabilité), sujet que les RSSI européens vont devoir budgéter en 2027."
+        },
+        {
+          "title": "L'amorçage européen se refinance",
+          "body": "Eleven boucle un premier closing de 57 M€ (25 nov., EIF en ancre) pour des tickets pré-seed et seed, au lendemain du fonds IV de CommerzVentures (50 M€, 24 nov.), et Bruxelles propose le 25 novembre un Sovereign Tech Equity Fund visant jusqu'à 50 Md€ (IA, quantique, cloud, cyber). Le 23 novembre, ce brief notait au contraire un amorçage qui se raréfie. À creuser : quels nouveaux fonds seed peuvent devenir co-investisseurs en amont des Séries A, et quelles verticales le STEF fléchera (cyber et cloud souverain en tête)."
+        }
+      ]
+    },
+    {
+      "key": "eu",
+      "title": "Levées Europe",
+      "intro": "Fenêtre courte et calme : surtout du pré-seed et du seed, aucune Série A ou B software B2B en France, DACH ou Benelux.",
+      "items": [
+        {
+          "title": "Permut",
+          "amount": "3 M€",
+          "stage": "Seed",
+          "country": "Espagne (Barcelone)",
+          "investors": "Next Tier Ventures (lead), Masia, Decelera, Secways, Cleo Capital, Badebles ; angels dont Ben Lang et Kirill Tarnopolskyi",
+          "body": "Plateforme d'agents conversationnels déployés sur site web, WhatsApp, Instagram et email pour automatiser support, qualification de leads et marketing ; rentable avec 80 clients avant toute levée. Fit : SaaS B2B IA appliquée, rentable et capital-efficace, mais hors France, DACH et Benelux et montant encore modeste ; à suivre pour la Série A.",
+          "fit": true,
+          "url": "https://tech.eu/2026/11/25/permut-raises-eur3m-to-turn-conversational-ai-into-a-revenue-driver-for-brands/",
+          "source": "Tech.eu",
+          "announced": "2026-11-25"
+        },
+        {
+          "title": "KugelAudio",
+          "amount": "3 M$ (≈ 2,6 M€)",
+          "stage": "Pré-seed",
+          "country": "Allemagne (Berlin)",
+          "investors": "Repeat Ventures (lead), Rebel Fund, Y Combinator, David Nordhausen",
+          "body": "API de synthèse vocale basse latence, multilingue et conforme au RGPD, déployable sur site, pour les agents vocaux ; plus de 100 clients revendiqués. Lien : Deepslate (Berlin, 1er oct.) sur la voix IA européenne. Fit : DACH, infrastructure IA B2B, software B2B européen sur un sujet d'IA appliquée, mais très tôt ; à suivre pour le seed ou la Série A.",
+          "fit": true,
+          "source": "Specter",
+          "announced": "2026-11-25"
+        },
+        {
+          "title": "Sequent",
+          "amount": "2,2 M$ (≈ 1,9 M€)",
+          "stage": "Pré-seed",
+          "country": "Royaume-Uni (Londres)",
+          "investors": "Frachtis et Metaplanet (Jaan Tallinn) en co-lead",
+          "body": "Fondée par d'anciens chercheurs de DeepMind, Sequent sort de l'accès anticipé « Alan », un outil d'IA qui prouve formellement que du code respecte des règles de sûreté ; Curve est le premier client payant. Lien : signal assurance de l'IA (Fault Line, FCA, Playbook). Fit : cybersécurité et outillage dev, sujet porteur pour le software B2B européen, mais pré-seed et Royaume-Uni.",
+          "fit": true,
+          "url": "https://thenextweb.com/news/sequent-2-2m-formal-verification-ai",
+          "source": "The Next Web",
+          "announced": "2026-11-25"
+        },
+        {
+          "title": "Lute",
+          "amount": "20 M$ (≈ 17,3 M€)",
+          "stage": "Pré-seed et seed",
+          "country": "Royaume-Uni",
+          "investors": "OTB Ventures et FORWARD.one (co-leads), Credo Ventures, Seedcamp, Naval Ravikant",
+          "body": "Fondée par l'ancien responsable machine learning de PolyAI, Lute développe des modèles de fondation tactiles pour robots dans le retail et la logistique. Fit : IA appliquée à l'industrie et à la logistique avec un ticket compatible, mais modèle robotique plus deep tech que software B2B et hors France, DACH et Benelux.",
+          "url": "https://sifted.eu/articles/polyais-ex-machine-learning-chief-raises-20m-for-new-robotics-startup",
+          "source": "Sifted",
+          "announced": "2026-11-25"
+        },
+        {
+          "title": "Bound",
+          "amount": "50 M$ de dette",
+          "stage": "Dette (après une Série A de 24,5 M$ en février)",
+          "country": "Royaume-Uni (Londres)",
+          "investors": "Viola Credit (ligne de crédit sur trois ans) ; Série A menée par AlbionVC avec Notion Capital",
+          "body": "Plateforme IA de gestion du risque de change pour ETI et fonds (10 à 100 M$ de flux FX par an) : exécution automatisée et détection des expositions à couvrir ; demande de licence européenne en vue. Lien : Pliant (24 nov.) qui complète aussi son equity par de la dette. Fit : SaaS B2B finance au bon stade, mais tour en dette et siège britannique.",
+          "url": "https://tech.eu/2026/11/25/bound-secures-50m-to-advance-fx-risk-management-for-mid-market-companies/",
+          "source": "Tech.eu",
+          "announced": "2026-11-25"
+        },
+        {
+          "title": "ankerkern",
+          "amount": "Non communiqué",
+          "stage": "Pré-seed",
+          "country": "Allemagne (Berlin)",
+          "investors": "Non communiqués",
+          "body": "Boîte à outils IA et jumeau numérique pour PME allemandes, issue de 15 ans d'expérience dans l'énergie, plus de 20 PME intégrées. Fit : DACH, digitalisation des PME et de l'industrie, mais très tôt et montant inconnu.",
+          "source": "Specter",
+          "announced": "2026-11-25"
+        },
+        {
+          "title": "Fault Line",
+          "amount": "2,3 M£ (≈ 2,7 M€)",
+          "stage": "Pré-seed",
+          "country": "Royaume-Uni (Londres)",
+          "investors": "Concept Ventures et Frontline Ventures (co-leads)",
+          "body": "Trio issu de Limbic qui teste de façon indépendante la sécurité de l'IA clinique ; ses travaux montrent que les benchmarks de santé mentale ne classent pas fiablement les chatbots. Lien : Sequent le même jour. Fit : assurance IA B2B pertinente, mais santé, pré-seed et hors France, DACH et Benelux.",
+          "url": "https://techfundingnews.com/fault-line-raises-2-3m-clinical-ai-safety-benchmarks/",
+          "source": "Tech Funding News",
+          "announced": "2026-11-25"
+        },
+        {
+          "title": "Aqura Systems",
+          "amount": "2,1 M£ (≈ 2,4 M€)",
+          "stage": "Seed",
+          "country": "Royaume-Uni (Aberdeen)",
+          "investors": "Non précisés",
+          "body": "SaaS d'IA et de robotique pour surveiller en temps réel la santé des élevages piscicoles. Fit : digitalisation d'une industrie, mais niche aquacole et hors France, DACH et Benelux.",
+          "url": "https://tech.eu/2026/11/25/aqura-systems-raises-ps21m-to-advance-ai-powered-fish-farm-monitoring/",
+          "source": "Tech.eu",
+          "announced": "2026-11-25"
+        },
+        {
+          "title": "Outcome1AI",
+          "amount": "1,1 M$ (≈ 0,9 M€)",
+          "stage": "Pré-seed",
+          "country": "Roumanie (Bucarest)",
+          "investors": "Non communiqués",
+          "body": "« Employés numériques » gouvernés pour des fonctions définies (paie, RH, saisie documentaire). Lien : Valeria (paie IA, 16 nov.). Fit : productivité et IA appliquée, mais pré-seed et hors France, DACH et Benelux.",
+          "source": "Specter",
+          "announced": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "key": "us",
+      "title": "Grosses levées US",
+      "intro": "Semaine de Thanksgiving : quasiment pas de méga-tours software dans la fenêtre. Crunchbase note que les startups IA lèvent en 2026 à des valorisations pré-money médianes jusqu'à 2,5 fois celles des non-IA du seed à la Série C, un écart qui conditionne déjà les sorties. Les deux tours notables vont à la formation des équipes à l'IA et à l'IA physique appliquée à l'énergie, deux thèmes qui ont leurs équivalents européens.",
+      "items": [
+        {
+          "title": "Every",
+          "amount": "17,5 M$ (valorisation post-money 110 M$)",
+          "stage": "Série A",
+          "country": "États-Unis",
+          "investors": "IA Ventures (lead), Betaworks, Nicholas Thompson",
+          "body": "Média, logiciels et formation pour rendre les équipes « AI-native », avec un abonnement unique écriture, logiciels et formation ; environ 10 000 abonnés payants. Lecture : l'adoption de l'IA en entreprise devient un marché de services et de contenu à part entière.",
+          "url": "https://thenextweb.com/news/every-17-5m-series-a-ai-native-media",
+          "source": "The Next Web",
+          "announced": "2026-11-25"
+        },
+        {
+          "title": "Mechademy",
+          "amount": "9,5 M$",
+          "stage": "Série A",
+          "country": "États-Unis",
+          "investors": "Silverton Partners (lead)",
+          "body": "IA fondée sur la physique pour surveiller et prédire les pannes des machines de production d'électricité. Lecture : l'IA industrielle hybride (physique plus données) gagne les actifs énergétiques, un terrain naturel pour les industriels européens.",
+          "url": "https://www.globenewswire.com/news-release/2026/11/25/3410219/0/en/mechademy-raises-9-5-million-series-a-led-by-silverton-partners-to-bring-physics-based-ai-to-power-generation.html",
+          "source": "GlobeNewswire",
+          "announced": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & écosystème",
+      "items": [
+        {
+          "title": "Eleven : premier closing de 57 M€ pour son fonds IV",
+          "body": "Le VC d'Europe du Sud-Est (soutien de Payhawk) vise 100 M€, avec l'EIF en ancre pour la troisième fois et la HDBI grecque ; tickets initiaux de 300 k€ à 1,5 M€, environ 40 investissements sur cinq ans.",
+          "url": "https://tech.eu/2026/11/25/payhawk-backer-eleven-secures-eur57m-first-close-for-fund-iv/",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "Bruxelles propose un Sovereign Tech Equity Fund jusqu'à 50 Md€",
+          "body": "Présenté le 25 novembre avec le Quantum Act : un fonds public-privé (jusqu'à 6 € privés pour 1 € européen) pour l'IA, le quantique, les puces, le cloud et la cyber, plus une obligation de cryptographie post-quantique d'ici 2030 pour les systèmes à haut risque. Simple proposition à ce stade, opérationnel au plus tard en 2028.",
+          "url": "https://www.euronews.com/2026/11/25/eu-unveils-50-billion-quantum-industry-investment-plans",
+          "source": "Euronews"
+        },
+        {
+          "title": "Stripe : une offre secondaire au-delà de 200 Md$",
+          "body": "Tech Funding News rapporte le 25 novembre que la valorisation de Stripe dépasserait 200 Md$ lors d'une offre de rachat d'actions aux salariés : la liquidité des géants privés passe toujours par le secondaire.",
+          "url": "https://techfundingnews.com/",
+          "source": "Tech Funding News"
+        },
+        {
+          "title": "Pronto Ventures se lance à Turin",
+          "body": "Fondé par Martin Olczyk (ancien MD de Techstars), le véhicule veut accélérer des startups dans toute l'Europe ; taille non communiquée.",
+          "url": "https://tech.eu/2026/11/25/pronto-ventures-launches-in-turin-to-accelerate-startup-growth-across-europe/",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "M&A : SoftBank finalise le rachat du Robotics and AI Institute",
+          "body": "SoftBank boucle l'acquisition de l'institut (ex-Boston Dynamics AI Institute) auprès de Hyundai, nouvelle brique de sa stratégie IA physique.",
+          "url": "https://riorundown.substack.com/p/ai-news-nov-25-2026-agentic-ai-security",
+          "source": "RIO Rundown"
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "IA & software",
+      "items": [
+        {
+          "title": "La FCA publie ses attentes sur l'IA agentique",
+          "body": "Le régulateur financier britannique précise comment les firmes doivent encadrer des agents qui agissent seuls. Pourquoi ça compte : premier cadre concret d'un grand régulateur financier européen, qui crée un marché pour la traçabilité, le contrôle et la preuve de conformité des agents.",
+          "url": "https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai",
+          "source": "FCA"
+        },
+        {
+          "title": "Agents IA offensifs : Unit 42 et Amazon tirent la sonnette d'alarme",
+          "body": "Unit 42 recense des agents autonomes dans plus de dix campagnes d'attaque entre juillet et septembre ; Amazon décrit un agent open source ayant exploité une zero-day presque sans humain. Pourquoi ça compte : la défense doit passer à la même vitesse, ce qui pousse les budgets vers la détection automatisée et la gouvernance des agents.",
+          "url": "https://gizmodo.com/amazon-says-open-source-ai-agent-mostly-autonomously-exploited-a-zero-day-2000844891",
+          "source": "Gizmodo"
+        },
+        {
+          "title": "Anthropic ajoute Skills over MCP et Tasks",
+          "body": "Annoncés le 25 novembre, avec des artifacts Claude installables comme applications Mac et Windows. Pourquoi ça compte : MCP s'impose comme standard d'intégration des agents ; les éditeurs SaaS B2B qui exposent leurs fonctions via MCP deviennent des briques réutilisables, les autres risquent d'être contournés.",
+          "url": "https://x.com/ClaudeDevs/status/2125289794871963935",
+          "source": "Claude Devs"
+        },
+        {
+          "title": "OpenAI montre GPT-6 concevant des protéines validées en laboratoire",
+          "body": "Des liants conçus par le modèle ont accroché cinq cibles en test. Pourquoi ça compte : les modèles généralistes grignotent des tâches de R&D spécialisées, ce qui interroge la défendabilité des startups d'IA verticale construites sur un avantage de modèle plutôt que de données ou de workflow.",
+          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+          "source": "OpenAI"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "À lire / écouter",
+      "items": [
+        {
+          "title": "L'écart d'investissement tech se creuse entre l'Europe et les États-Unis (Le Grand Continent, 25 nov.)",
+          "body": "Mise en perspective chiffrée du retard européen, utile en contrepoint du projet de fonds souverain de 50 Md€.",
+          "url": "https://legrandcontinent.eu/fr/2026/11/25/lecart-dinvestissement-dans-les-start-ups-technologiques-se-creuse-entre-leurope-et-les-etats-unis",
+          "source": "Le Grand Continent"
+        },
+        {
+          "title": "« Your AI Startup's Exit Is Being Shaped By The Deals You Sign Today » (Crunchbase News, 25 nov.)",
+          "body": "Comment la prime de valorisation des startups IA (jusqu'à 2,5 fois les non-IA) et les clauses signées aujourd'hui conditionnent les sorties.",
+          "url": "https://news.crunchbase.com/sections/venture/",
+          "source": "Crunchbase News"
+        },
+        {
+          "title": "Stratechery : « Amazon Earnings, The Chip Question, About Agents » et l'interview d'Eric Seufert sur le commerce agentique",
+          "body": "Deux lectures de la semaine sur la place des agents dans l'économie des plateformes.",
+          "url": "https://stratechery.com/category/this-week-in-stratechery/",
+          "source": "Stratechery"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tech.eu : Permut lève 3 M€",
+      "url": "https://tech.eu/2026/11/25/permut-raises-eur3m-to-turn-conversational-ai-into-a-revenue-driver-for-brands/"
+    },
+    {
+      "title": "The Next Web : Sequent lève 2,2 M$",
+      "url": "https://thenextweb.com/news/sequent-2-2m-formal-verification-ai"
+    },
+    {
+      "title": "Tech Funding News : Fault Line lève 2,3 M£",
+      "url": "https://techfundingnews.com/fault-line-raises-2-3m-clinical-ai-safety-benchmarks/"
+    },
+    {
+      "title": "Sifted : l'ancien chef ML de PolyAI lève 20 M$ (Lute)",
+      "url": "https://sifted.eu/articles/polyais-ex-machine-learning-chief-raises-20m-for-new-robotics-startup"
+    },
+    {
+      "title": "Tech.eu : Bound sécurise 50 M$",
+      "url": "https://tech.eu/2026/11/25/bound-secures-50m-to-advance-fx-risk-management-for-mid-market-companies/"
+    },
+    {
+      "title": "Tech.eu : Aqura Systems lève 2,1 M£",
+      "url": "https://tech.eu/2026/11/25/aqura-systems-raises-ps21m-to-advance-ai-powered-fish-farm-monitoring/"
+    },
+    {
+      "title": "Tech.eu : Eleven, premier closing du fonds IV",
+      "url": "https://tech.eu/2026/11/25/payhawk-backer-eleven-secures-eur57m-first-close-for-fund-iv/"
+    },
+    {
+      "title": "Tech.eu : projet de fonds souverain de 50 Md€",
+      "url": "https://tech.eu/2026/11/25/eu-proposes-eur50-billion-equity-fund-to-support-quantum-and-essential-sovereign-tech/"
+    },
+    {
+      "title": "Euronews : l'UE dévoile son plan quantique et un fonds de 50 Md€",
+      "url": "https://www.euronews.com/2026/11/25/eu-unveils-50-billion-quantum-industry-investment-plans"
+    },
+    {
+      "title": "The Next Web : Every lève 17,5 M$",
+      "url": "https://thenextweb.com/news/every-17-5m-series-a-ai-native-media"
+    },
+    {
+      "title": "GlobeNewswire : Mechademy lève 9,5 M$",
+      "url": "https://www.globenewswire.com/news-release/2026/11/25/3410219/0/en/mechademy-raises-9-5-million-series-a-led-by-silverton-partners-to-bring-physics-based-ai-to-power-generation.html"
+    },
+    {
+      "title": "Tech Startups : récap du 25 novembre (Dante Security, Zipher)",
+      "url": "https://techstartups.com/2026/11/25/startup-funding-news-today-november-25-2026-zipher-peak-energy-atomqubic-dante-security-more/"
+    },
+    {
+      "title": "Tech.eu : Deepslate lève 7,7 M€",
+      "url": "https://tech.eu/2026/10/01/deepslate-secures-eur77m-for-its-european-voice-ai-platform/"
+    },
+    {
+      "title": "FCA : approche de l'IA agentique",
+      "url": "https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai"
+    },
+    {
+      "title": "The Neuron : tout ce qui s'est passé en IA le 25 novembre",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-25-2026/"
+    },
+    {
+      "title": "RIO Rundown : AI News du 25 novembre",
+      "url": "https://riorundown.substack.com/p/ai-news-nov-25-2026-agentic-ai-security"
+    },
+    {
+      "title": "Hervé Cuviliez : Market News du 26 novembre",
+      "url": "https://hervecuviliez.substack.com/p/market-news-thursday-26-november"
+    },
+    {
+      "title": "Le Grand Continent : l'écart d'investissement se creuse",
+      "url": "https://legrandcontinent.eu/fr/2026/11/25/lecart-dinvestissement-dans-les-start-ups-technologiques-se-creuse-entre-leurope-et-les-etats-unis"
+    }
+  ]
+}
