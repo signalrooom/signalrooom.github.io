@@ -1,0 +1,189 @@
+{
+  "date": "2026-11-27",
+  "headline": "On Nov 26, nextesy (Zurich) raises $10.4M led by Swisscom Ventures to automate SME admin and Audun (Norway, $3M) hands debt collection to AI, while a16z is reportedly seeking $20B in new funds and ElevenLabs a $33B valuation.",
+  "summary": "Short window (Nov 26 and overnight) in the middle of Thanksgiving: few big rounds and no verified US mega round. The thread of the day: AI is absorbing the entire SME finance back office (invoicing, collection, recovery), and Zurich confirms its status as an AI hub worth watching.",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's taking shape",
+      "items": [
+        {
+          "title": "SME finance back office: AI takes the whole cycle, from invoice to collection",
+          "body": "On November 26, nextesy (Zurich, $10.4M) funds an AI platform that automates invoicing and admin for SMEs, freelancers and fiduciaries, and Audun (Norway, $3M) automates debt collection. This extends Cleavr (invoice collection, €8M, Oct 6), Valeria (AI payroll, €5.5M, Nov 17) and Payhawk ($280M, Nov 19), plus OpenAI's move into accounting noted on Nov 20. Worth digging into: B2B collection and recovery in France and DACH, and vendors that use fiduciaries and tax advisers (Steuerberater) as a distribution channel; question to ask: who owns the SME's accounting data, the firm or the platform?"
+        },
+        {
+          "title": "Zurich builds up as a European AI hub",
+          "body": "Anthropic is expanding its Zurich office to hire researchers (Bloomberg, Nov 25), Swisscom Ventures leads nextesy's seed on Nov 26, and Redalpine closed a $250M fund on Nov 10. Worth digging into: Swiss B2B software vendors ahead of Series A, and Swiss corporate VCs (Swisscom Ventures, HIAG) as potential co-investors."
+        },
+        {
+          "title": "Capital concentrates at the top, Europe raises small",
+          "body": "On Nov 26, a16z is reportedly in talks to raise about $20B in new funds, a year after closing $15B, and ElevenLabs is said to be discussing a round at a $33B valuation on $700M of annualized revenue; three days earlier, Sierra raised $1.75B at $30B. In the same window, no European B2B software round tops $10.4M. Worth digging into: how these megafunds affect European AI Series A pricing, and the growth rounds European funds can no longer follow (the Sovereign Tech Equity Fund proposed on Nov 25 as a relay)."
+        },
+        {
+          "title": "Industrial data sold as a subscription",
+          "body": "WaterSense (€5.75M, Nov 26) sells water quality as Data-as-a-Service from printed sensors and an AI platform, and Anori Tech (Hamburg, Nov 26) makes battery management configurable through software. It echoes Mosaico (€7.5M, Nov 17) on robotics data. Worth digging into: pure software monitoring vendors for utilities and industry in France and Germany, where the sensor becomes a commodity and value moves to the data subscription."
+        }
+      ]
+    },
+    {
+      "key": "eu",
+      "title": "European rounds",
+      "intro": "Window of November 26 and overnight: four B2B software rounds kept. Out of scope (hardware, medtech, deeptech): Korben for People (service robots, Paris), SPCTR (medtech, Utrecht, €2.8M), Starforge (fusion, Munich, €6.6M), ARK Capture Solutions (carbon capture, Belgium, €5.4M) and VVS (quant trading, Vienna, General Catalyst).",
+      "items": [
+        {
+          "title": "nextesy",
+          "amount": "$10.4M (≈ €9M)",
+          "stage": "Seed",
+          "country": "Switzerland (Zurich)",
+          "investors": "Swisscom Ventures (lead), HIAG Beteiligung Holding, Fifth Quarter Ventures, Herbert VC, Look AI Ventures and business angels",
+          "body": "AI platform that automates invoicing, financial management and admin tasks for SMEs, freelancers and fiduciaries; the money goes to sales, marketing, AI agents and international expansion. Founded in 2023, about 40 staff, CHF 3.3M pre-seed in February 2025. Link: same day as Audun (collection), after Cleavr (invoice collection, Oct 6) and Valeria (payroll, Nov 17). Fit: strong, DACH B2B SaaS, AI applied to SME productivity, Seed to Series B ticket range; the real question is defensibility against accounting suites and OpenAI.",
+          "fit": true,
+          "url": "https://www.startupticker.ch/en/news/nextesy-raises-usd-10-4-to-accelefate-growth",
+          "source": "Startupticker.ch",
+          "announced": "2026-11-26"
+        },
+        {
+          "title": "Audun",
+          "amount": "$3M (≈ €2.6M)",
+          "stage": "Seed",
+          "country": "Norway",
+          "investors": "Alliance VC, Y Combinator, Robinhood Ventures, Skyfall, First Degree and business angels",
+          "body": "AI-driven debt collection: automates case handling and aims to prevent payment problems before they reach collections; a few dozen clients. Link: same vertical as Cleavr (Oct 6) on the collection side, same day as nextesy. Fit: medium, applied B2B AI but Nordic HQ, part service and part software, and a small round; one to watch for a Series A.",
+          "url": "https://tech.eu/2026/11/26/audun-raises-3m-to-modernise-debt-collection-with-ai/",
+          "source": "Tech.eu",
+          "announced": "2026-11-26"
+        },
+        {
+          "title": "WaterSense",
+          "amount": "€5.75M (pre-seed and grants)",
+          "stage": "Pre-seed",
+          "country": "Europe (deployments in four countries including Austria)",
+          "investors": "b2venture and Movens Capital (co-leads), vastpoint",
+          "body": "Autonomous water quality monitoring using printed sensors, an AI platform and satellite data, sold as Data-as-a-Service to industrial operators, utilities and public authorities. Link: same data subscription logic as Mosaico (Nov 17). Fit: weak, hardware component and public-sector clients, very early stage.",
+          "url": "https://tech.eu/2026/11/26/watersense-raises-eur575m-to-build-europes-water-intelligence-infrastructure/",
+          "source": "Tech.eu",
+          "announced": "2026-11-26"
+        },
+        {
+          "title": "Anori Tech",
+          "amount": "$941K (≈ €0.8M)",
+          "stage": "Pre-seed",
+          "country": "Germany (Hamburg)",
+          "investors": "Climate Founders, IFB Innovationsstarter, Partners in Clime and business angels",
+          "body": "Software-defined battery management system (BMS) platform, quickly configurable for battery makers and integrators; five pilots. Fit: weak for now, interesting German industrial software but far too early and close to hardware.",
+          "source": "Specter",
+          "announced": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "key": "us",
+      "title": "Big US rounds",
+      "intro": "Thanksgiving: no big US software or AI round verified in the window. The US signal of the day comes from funds: a16z is reportedly seeking $20B more, which keeps fueling the valuation race among applied AI leaders (Sierra at $30B on Nov 23) and pushes the best Europeans to raise across the Atlantic.",
+      "items": [
+        {
+          "title": "a16z in talks to raise about $20B",
+          "amount": "≈ $20B (in talks)",
+          "country": "US",
+          "body": "Andreessen Horowitz is reportedly seeking about $20B across new vehicles, less than a year after a $15B close. Not a round, but the best indicator of the day: US capital keeps concentrating on a few platforms able to write rounds of several hundred million.",
+          "url": "https://techfundingnews.com/a16z-talks-raise-20b-new-funds/",
+          "source": "Tech Funding News",
+          "announced": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "items": [
+        {
+          "title": "ElevenLabs reportedly discussing a round at a $33B valuation",
+          "body": "According to a report relayed on Nov 26, ElevenLabs (AI voice, London) is in early talks to raise at $33B, with $700M of annualized revenue, after a secondary sale targeted at $22B in July. The first European applied AI champion to pass that revenue level: a multiples benchmark for the whole AI voice space (KugelAudio, Nov 25).",
+          "url": "https://techfundingnews.com/report-elevenlabs-in-early-talks-to-raise-at-33b-valuation-as-annualised-revenue-hits-700m/",
+          "source": "Tech Funding News"
+        },
+        {
+          "title": "M&A: Newborn Town buys Softonic",
+          "body": "The Hong Kong-listed group buys the Barcelona software download platform (Nov 26); price not disclosed, estimated at €40M to €50M by Proplace. The same Nov 26 digest lists no French funding round and no B2B software deal in France.",
+          "url": "https://proplace.co/actualites/fusions-acquisitions-et-levees-de-fonds-france-2026-11-26/",
+          "source": "Proplace"
+        },
+        {
+          "title": "M&A catch-up: CrowdStrike buys Zscaler for $43.9B",
+          "body": "Announced on Nov 23 and missing from previous editions: CrowdStrike buys Zscaler in an all-stock deal worth $43.9B, combining endpoint security, zero trust and AI protection. Cybersecurity consolidation is accelerating at the top, opening exit windows for European specialists (agent identity, AI security).",
+          "url": "https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-aquisition-ai-cyberattacks.html",
+          "source": "CNBC"
+        },
+        {
+          "title": "M&A catch-up: Expedia buys Kiwi.com",
+          "body": "Announced on Nov 25: Expedia buys the Czech flight search engine (€227M of 2025 revenue), highlighting its B2B air segment; closing expected in H1 2027. One more strategic exit for a Central European scale-up.",
+          "url": "https://proplace.co/actualites/fusions-acquisitions-et-levees-de-fonds-france-2026-11-26/",
+          "source": "Proplace"
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "Anthropic has Claude agents rewrite its API",
+          "body": "On Nov 26, Anthropic explains that Claude agents migrated its Messages API from Python to Rust: about 70% less CPU per request and a 20% shorter median time to first token. For a B2B investor: agent-driven legacy code migration becomes credible in production, which threatens IT services firms and lifts application modernization tools.",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-26-2026/",
+          "source": "The Neuron"
+        },
+        {
+          "title": "OpenAI pilots “Private Inference” for enterprises",
+          "body": "Sam Altman announces a limited pilot letting companies run AI on sensitive data (relayed on Nov 26). OpenAI is going after the sovereignty and confidentiality argument many European startups rely on (Europe-hosted voice, on-premise AI): their differentiation has to go beyond hosting.",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-26-2026/",
+          "source": "The Neuron"
+        },
+        {
+          "title": "ChatGPT merges Chat and Work usage limits",
+          "body": "Since Nov 25, ChatGPT usage limits are shared between chat and work mode, with a wider rollout in December. Heavy users will hit limits sooner: the real cost of agentic usage is starting to reach customers, a point to watch in the margins of vendors that resell LLMs.",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-26-2026/",
+          "source": "The Neuron"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "To read / listen",
+      "items": [
+        {
+          "title": "Café Tech, La Quotidienne of November 26 (in French)",
+          "body": "Jérôme Marin breaks down Amazon's disguised acquisition of Decart (about $7.5B according to Bloomberg) to push its Trainium chips against Nvidia: useful to understand the inference war.",
+          "url": "https://cafetech.substack.com/p/la-quotidienne-26-novembre-2026",
+          "source": "Café Tech"
+        },
+        {
+          "title": "Records broken as eight European startups raised $1bn+ rounds in 2026",
+          "body": "Sifted lists the eight European rounds above $1B in 2026: a good base to place ElevenLabs and measure capital concentration in Europe.",
+          "url": "https://sifted.eu/articles/records-broken-as-eight-european-startups-raised-1bn-rounds-in-2026",
+          "source": "Sifted"
+        },
+        {
+          "title": "The 2026 SaaS Crash: It's Not What You Think",
+          "body": "Jason Lemkin (SaaStr) on what really weighs on SaaS vendors in 2026; worth reading alongside the “AI native” rounds attacking incumbent suites.",
+          "url": "https://www.saastr.com/the-2026-saas-crash-its-not-what-you-think/",
+          "source": "SaaStr"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {"title": "nextesy raises USD 10.4 to accelerate growth (Startupticker.ch)", "url": "https://www.startupticker.ch/en/news/nextesy-raises-usd-10-4-to-accelefate-growth"},
+    {"title": "Audun raises $3M to modernise debt collection with AI (Tech.eu)", "url": "https://tech.eu/2026/11/26/audun-raises-3m-to-modernise-debt-collection-with-ai/"},
+    {"title": "WaterSense raises €5.75M to build Europe's water intelligence infrastructure (Tech.eu)", "url": "https://tech.eu/2026/11/26/watersense-raises-eur575m-to-build-europes-water-intelligence-infrastructure/"},
+    {"title": "Cleavr bags €8M to scale AI-powered invoice collection across Europe (Tech.eu, Oct 6)", "url": "https://tech.eu/2026/10/06/cleavr-bags-eur8m-to-scale-ai-powered-invoice-collection-across-europe/"},
+    {"title": "redalpine closes oversubscribed $250M RAC VIII early-stage fund (The Next Web)", "url": "https://thenextweb.com/news/redalpine-rac-viii-250m-early-stage-fund"},
+    {"title": "a16z in talks to raise $20B for new funds (Tech Funding News)", "url": "https://techfundingnews.com/a16z-talks-raise-20b-new-funds/"},
+    {"title": "Report: ElevenLabs in early talks to raise at $33B valuation (Tech Funding News)", "url": "https://techfundingnews.com/report-elevenlabs-in-early-talks-to-raise-at-33b-valuation-as-annualised-revenue-hits-700m/"},
+    {"title": "M&A and funding rounds of November 26, 2026 (Proplace)", "url": "https://proplace.co/actualites/fusions-acquisitions-et-levees-de-fonds-france-2026-11-26/"},
+    {"title": "CrowdStrike to buy Zscaler in $44 billion deal (CNBC)", "url": "https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-aquisition-ai-cyberattacks.html"},
+    {"title": "Everything That Happened in AI Today, November 26, 2026 (The Neuron)", "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-26-2026/"},
+    {"title": "La Quotidienne of November 26, 2026 (Café Tech)", "url": "https://cafetech.substack.com/p/la-quotidienne-26-novembre-2026"},
+    {"title": "Dutch startup SPCTR raises €2.8M for AI-guided cancer surgery (IO+)", "url": "https://ioplus.nl/en/posts/dutch-startup-spctr-raises-28m-for-ai-guided-cancer-surgery"},
+    {"title": "General Catalyst backs 17-year-old Austrian's quant trading startup (Tech.eu)", "url": "https://tech.eu/2026/11/26/general-catalyst-backs-17-year-old-austrians-quant-trading-startup/"}
+  ]
+}
