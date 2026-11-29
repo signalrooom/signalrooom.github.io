@@ -1,0 +1,204 @@
+{
+ "source": "Les Pépites Tech weekly recaps of French startup funding, weeks 38 to 46 of 2026 (Sep 14 to Nov 15)",
+ "period": "Sep 14 to Nov 15, 2026",
+ "kpis": {
+  "total": 1251.5,
+  "deals": 96,
+  "median": 5.4,
+  "ai_share": 33
+ },
+ "weeks": [
+  {
+   "week": "Week of Sep 14",
+   "total": 80.2,
+   "deals": 6
+  },
+  {
+   "week": "Week of Sep 21",
+   "total": 193.6,
+   "deals": 13
+  },
+  {
+   "week": "Week of Sep 28",
+   "total": 55,
+   "deals": 12
+  },
+  {
+   "week": "Week of Oct 5",
+   "total": 267.1,
+   "deals": 14
+  },
+  {
+   "week": "Week of Oct 12",
+   "total": 108.8,
+   "deals": 14
+  },
+  {
+   "week": "Week of Oct 19",
+   "total": 367.9,
+   "deals": 12
+  },
+  {
+   "week": "Week of Oct 26",
+   "total": 25.4,
+   "deals": 7
+  },
+  {
+   "week": "Week of Nov 2",
+   "total": 24.45,
+   "deals": 8
+  },
+  {
+   "week": "Week of Nov 9",
+   "total": 129,
+   "deals": 10
+  }
+ ],
+ "stages": [
+  {
+   "label": "Pre-seed",
+   "value": 8
+  },
+  {
+   "label": "Seed",
+   "value": 45
+  },
+  {
+   "label": "Series A",
+   "value": 18
+  },
+  {
+   "label": "Series B",
+   "value": 8
+  },
+  {
+   "label": "Series C+",
+   "value": 3
+  },
+  {
+   "label": "Other",
+   "value": 14
+  }
+ ],
+ "sectors": [
+  {
+   "label": "AI & software",
+   "deals": 32,
+   "amount": 426.4
+  },
+  {
+   "label": "Health & bio",
+   "deals": 16,
+   "amount": 218.8
+  },
+  {
+   "label": "Hardware & robotics",
+   "deals": 15,
+   "amount": 264.9
+  },
+  {
+   "label": "Climate & energy",
+   "deals": 14,
+   "amount": 112.8
+  },
+  {
+   "label": "Data & fintech",
+   "deals": 8,
+   "amount": 163.4
+  },
+  {
+   "label": "Cybersecurity",
+   "deals": 6,
+   "amount": 33.7
+  },
+  {
+   "label": "Consumer",
+   "deals": 5,
+   "amount": 23.4
+  }
+ ],
+ "investors": [
+  {
+   "label": "Bpifrance",
+   "value": 20
+  },
+  {
+   "label": "Kima Ventures",
+   "value": 9
+  },
+  {
+   "label": "UI Investissement",
+   "value": 4
+  },
+  {
+   "label": "Founders Future",
+   "value": 3
+  },
+  {
+   "label": "Frst",
+   "value": 3
+  },
+  {
+   "label": "Paris Business Angels",
+   "value": 3
+  },
+  {
+   "label": "Aquiti Gestion",
+   "value": 3
+  },
+  {
+   "label": "Ovni Capital",
+   "value": 3
+  },
+  {
+   "label": "Plug and Play Ventures",
+   "value": 3
+  },
+  {
+   "label": "Speedinvest",
+   "value": 3
+  }
+ ],
+ "top": [
+  {
+   "label": "Pigment",
+   "value": 222.5,
+   "stage": "Series C+"
+  },
+  {
+   "label": "HighLife",
+   "value": 90,
+   "stage": "Other"
+  },
+  {
+   "label": "Flying Whales",
+   "value": 90,
+   "stage": "Series C+"
+  },
+  {
+   "label": "Spiko",
+   "value": 80,
+   "stage": "Series B"
+  },
+  {
+   "label": "Kaiko",
+   "value": 49.5,
+   "stage": "Series B"
+  },
+  {
+   "label": "Resilience Care",
+   "value": 48,
+   "stage": "Other"
+  },
+  {
+   "label": "Wiremind",
+   "value": 35,
+   "stage": "Other"
+  },
+  {
+   "label": "Biolevate",
+   "value": 30,
+   "stage": "Series A"
+  }
+ ]
+}

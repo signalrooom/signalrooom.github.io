@@ -1,0 +1,134 @@
+{
+ "source": "ESCP Founder Report, Q2 2026",
+ "source_url": "https://escp.eu/sites/default/files/PDF/2026_Q2_Founder_Report_ESCP.pdf",
+ "kpis": {
+  "q2_raised": "$212M",
+  "q2_rounds": 18,
+  "all_time": "$23B",
+  "unicorns": 13
+ },
+ "rounds": [
+  {
+   "name": "Deep Isolation",
+   "founder": "Elizabeth Müller",
+   "round": "Grant & APO",
+   "value": 55.0,
+   "sector": "Nuclear waste disposal",
+   "city": "Berkeley"
+  },
+  {
+   "name": "Convelio",
+   "founder": "Clément Ouizille",
+   "round": "Series C",
+   "value": 47.1,
+   "sector": "Digital freight forwarding",
+   "city": "Paris"
+  },
+  {
+   "name": "Deep Fission",
+   "founder": "Elizabeth Müller",
+   "round": "IPO",
+   "value": 40.0,
+   "sector": "Nuclear energy (SMR)",
+   "city": "Berkeley"
+  },
+  {
+   "name": "SquareMind",
+   "founder": "Ali Khachlouf",
+   "round": "Seed",
+   "value": 18.0,
+   "sector": "Medtech",
+   "city": "Paris"
+  },
+  {
+   "name": "Mister IA",
+   "founder": "Vincent Pavanello",
+   "round": "Venture",
+   "value": 11.4,
+   "sector": "Generative AI consulting",
+   "city": "Paris"
+  },
+  {
+   "name": "VisioLab",
+   "founder": "Tim Niekamp",
+   "round": "Series A",
+   "value": 11.0,
+   "sector": "Foodtech",
+   "city": "Osnabrück"
+  },
+  {
+   "name": "USIL Therapeutics",
+   "founder": "Frederic Marin",
+   "round": "Grant",
+   "value": 5.9,
+   "sector": "Biopharma",
+   "city": "Luxembourg"
+  },
+  {
+   "name": "Covalo",
+   "founder": "Yann Chilvers",
+   "round": "Seed",
+   "value": 5.4,
+   "sector": "B2B data marketplace",
+   "city": "Zurich"
+  },
+  {
+   "name": "Certo",
+   "founder": "Bastien Deliège-Coste",
+   "round": "Seed",
+   "value": 4.0,
+   "sector": "Compliance software",
+   "city": "San Francisco"
+  },
+  {
+   "name": "Ouinex",
+   "founder": "Ilies Larbi",
+   "round": "Venture",
+   "value": 3.5,
+   "sector": "Fintech",
+   "city": "Paris"
+  },
+  {
+   "name": "Qorelo",
+   "founder": "Louis Schmidlin",
+   "round": "Seed",
+   "value": 3.5,
+   "sector": "Not specified",
+   "city": "Berlin"
+  },
+  {
+   "name": "Ralio",
+   "founder": "Ghali Bennani Laafiret",
+   "round": "Pre-seed",
+   "value": 2.5,
+   "sector": "Fintech",
+   "city": "London"
+  },
+  {
+   "name": "NotiPark",
+   "founder": "Jeremy Skowronek",
+   "round": "Pre-seed",
+   "value": 1.9,
+   "sector": "Mobility",
+   "city": "Paris"
+  },
+  {
+   "name": "Cato",
+   "founder": "Matteo Bossolini",
+   "round": "Pre-seed",
+   "value": 1.8,
+   "sector": "Not specified",
+   "city": "Milan"
+  }
+ ],
+ "more": [
+  {
+   "name": "NANDO (ex ReLearn)",
+   "founder": "Fabrizio Custorella (ESCP MBA 2022)",
+   "round": "€3.3M, Feb 2026",
+   "sector": "AI waste monitoring",
+   "city": "Turin",
+   "url": "https://escp.eu/fr/node/89758"
+  }
+ ]
+}

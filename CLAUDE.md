@@ -10,3 +10,7 @@ When writing `data/YYYY-MM-DD.json`:
 - Keep the existing JSON schema and section keys (`signals`, `eu`, `us`, `vc`, `ai`, `read`, `hiring`) unchanged; only set `fit` on items that are real top picks.
 - `hiring` ("They raised, they'll hire") items may also carry `roles` (open roles relevant to business school graduates, checked on the careers page, in English) and `careers` (HTTPS link to the company's careers page).
 - Commit message: `Edition YYYY-MM-DD`.
+
+Other data files (English, same conventions):
+- `data/board.json` (startup job board): `{"updated":"YYYY-MM-DD","companies":[{name, website, what, amount, stage, date, sector, country, careers, verified, roles}]}`. Add newly funded European startups that are hiring; `verified: true` only when roles were checked on the real careers page (then `careers` is that page and `roles` lists business roles); otherwise `careers` is a Welcome to the Jungle search link. Drop companies whose round is older than about 6 months. Update `updated`.
+- `data/stats.json` (data room charts) and `data/escp.json` (ESCP alumni founders): refresh only when a new source period is available; never invent numbers.
