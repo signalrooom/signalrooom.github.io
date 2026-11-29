@@ -102,7 +102,7 @@ def render(w):
     p.append(f'<tr><td align="left" style="padding:36px 0 8px"><a href="{SITE}" style="display:inline-block;background:{INK};color:{BG};'
              f'font:500 15px/1 {SANS};text-decoration:none;border-radius:999px;padding:14px 22px">Read the daily brief &#8594;</a>'
              f'&nbsp;&nbsp;<a href="{SITE}/#data" style="display:inline-block;color:{INK};border:1px solid {LINE};font:500 15px/1 {SANS};'
-             f'text-decoration:none;border-radius:999px;padding:13px 20px">Data room</a></td></tr>'
+             f'text-decoration:none;border-radius:999px;padding:13px 20px">Data rooom</a></td></tr>'
              f'<tr><td style="padding-top:28px;border-top:1px solid {LINE};font:400 13px/1.6 {SANS};color:{FAINT}">'
              f'<span style="font:300 18px/1 {SANS};color:{INK}">Signal <span style="font:italic 400 20px/1 {SERIF};color:{BLUE}">rooom</span></span><br><br>'
              f'Written by <a href="{LINKEDIN}" style="color:{INK};text-decoration:none">Juliette Hombert</a>. '
