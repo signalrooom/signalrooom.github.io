@@ -396,6 +396,22 @@ footer{position:relative;overflow:hidden;border-top:0;background:linear-gradient
 .morelinks a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line)}
 .morelinks a:hover{color:var(--ink);border-bottom-color:var(--ink)}
 .xtra{border-top:1px solid var(--line);scroll-margin-top:0}
+body:not([data-view="jobs"]) #board,body:not([data-view="data"]) #data,body:not([data-view="data"]) #escp,body:not([data-view]) .subnav{display:none}
+body[data-view] .hero,body[data-view] #news{display:none}
+body[data-view] .xtra:first-of-type,body[data-view="data"] #data{border-top:0}
+.subnav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.subnav-in{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.subnav .logo{text-decoration:none;color:var(--ink);font-size:20px;font-weight:500;letter-spacing:-.03em}
+.subnav .tabs{display:flex;gap:2px;flex-wrap:nowrap}
+@media (max-width:480px){.subnav .logo{font-size:17px}.subnav .tabs a{padding:6px 9px;font-size:13px}.subnav .tabs a:first-child{display:none}}
+.subnav .tabs a{font-size:14px;color:var(--muted);text-decoration:none;padding:6px 12px;border-radius:999px}
+.subnav .tabs a:hover{color:var(--ink)}
+body[data-view="jobs"] .subnav a[data-v="jobs"],body[data-view="data"] .subnav a[data-v="data"]{background:var(--ink);color:var(--bg)}
+.morecard{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:8px}
+@media (max-width:640px){.morecard{grid-template-columns:minmax(0,1fr)}}
+.morecard a{display:flex;flex-direction:column;gap:6px;padding:20px;border:1px solid var(--line);border-radius:14px;background:var(--surface);text-decoration:none;color:var(--ink)}
+.morecard a:hover{border-color:var(--ink)}
+.morecard b{font-weight:500;font-size:18px}.morecard span{color:var(--muted);font-size:14.5px}
 .xtra.alt{background:color-mix(in srgb,var(--accent) 4%,var(--bg))}
 .xin{max-width:1120px;margin:0 auto;padding-block:80px;display:flex;flex-direction:column;gap:28px}
 .xhead{display:flex;flex-direction:column;gap:12px;max-width:720px}
@@ -409,7 +425,7 @@ footer{position:relative;overflow:hidden;border-top:0;background:linear-gradient
 .bfilters button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .bgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px}
 .bcard{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px;min-width:0}
-.bcard .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.bcard .bc-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
 .bcard h3{margin:0;font-size:18px;font-weight:500;letter-spacing:-.01em}
 .bcard h3 a{text-decoration:none}
 .bcard h3 a:hover{text-decoration:underline;text-underline-offset:3px}
@@ -468,7 +484,7 @@ footer{position:relative;overflow:hidden;border-top:0;background:linear-gradient
       <a class="pill go" href="#news"><span class="lbl">Read today's edition</span> <span class="arr">↓</span></a>
       <a class="pill" href="#archives">Past editions</a>
     </div>
-        <nav class="morelinks" aria-label="More"><a href="#board">Startup job board</a><a href="#data">Data room</a><a href="#escp">ESCP founders</a></nav>
+        <nav class="morelinks" aria-label="More"><a href="#jobs">Startup job board →</a><a href="#data">Data room →</a></nav>
       </div>
       <div class="right">
       <div class="ride" aria-hidden="true">
@@ -515,6 +531,10 @@ footer{position:relative;overflow:hidden;border-top:0;background:linear-gradient
   <div class="feed gutter" id="feed"><div class="empty">Loading…</div></div>
 </main>
 
+<nav class="subnav" aria-label="Pages"><div class="subnav-in gutter">
+  <a class="logo" href="#" aria-label="Signal rooom, back to the brief"><span class="s">Signal</span><span class="r">r<span>o</span><span class="o2">o</span><span class="o3">o</span>m</span></a>
+  <div class="tabs"><a href="#">Brief</a><a href="#jobs" data-v="jobs">Job board</a><a href="#data" data-v="data">Data room</a></div>
+</div></nav>
 <section class="xtra" id="board"><div class="xin gutter">
   <div class="xhead"><span class="label">Updated <span id="b-upd"></span></span><h2>The startup <em>job board</em></h2>
   <p>European startups that raised recently and are scaling their teams. Built for students and graduates looking for their next role: pick a company, open its roles, apply.</p></div>
@@ -588,7 +608,7 @@ function hl(text){const f=document.createDocumentFragment();const q=norm(state.q
   const n=norm(text);let i=0,j;while((j=n.indexOf(q,i))!==-1){f.append(text.slice(i,j));f.append(el("mark",null,text.slice(j,j+q.length)));i=j+q.length}f.append(text.slice(i));return f}
 function matches(it){if(state.pick&&!it.fit)return false;const q=norm(state.q).trim();if(!q)return true;
   return norm([it.title,it.body,it.investors,it.country,it.stage,it.source,it.amount,it.roles].join(" ")).includes(q)}
-const sections=()=>(state.data?.sections||[]).filter(s=>SEC[s.key]);
+const sections=()=>(state.data?.sections||[]).filter(s=>SEC[s.key]&&s.key!=="hiring");
 const count=k=>(sections().find(s=>s.key===k)?.items||[]).length;
 
 function renderHero(){
@@ -639,13 +659,19 @@ function renderFeed(){
   if(state.dates[i+1]){const a=el("a","prev");a.href="#"+state.dates[i+1];a.append(el("small",null,"← Previous"),el("span",null,cap(longDate(state.dates[i+1]))));nav.append(a)}
   if(i>0){const a=el("a","next");a.href="#"+state.dates[i-1];a.append(el("small",null,"Next →"),el("span",null,cap(longDate(state.dates[i-1]))));nav.append(a)}
   if(nav.childElementCount)f.append(nav);
+  if(!state.q&&!state.pick){const mc=el("div","morecard");[["#jobs","Startup job board →","Startups that just raised and are hiring."],["#data","Data room →","Charts on French funding, plus ESCP founders who raised."]].forEach(([h,t,d])=>{const a=el("a");a.href=h;a.append(el("b",null,t),el("span",null,d));mc.append(a)});f.append(mc)}
 }
 const renderAll=()=>{renderHero();renderBar();renderFeed()};
 async function load(id){if(!cache[id]){const r=await fetch("data/"+id+".json",{cache:"no-cache"});if(!r.ok)throw new Error(r.status);cache[id]=await r.json()}return cache[id]}
+const VIEWS=["jobs","data"];
 async function route(user){
-  const h=location.hash.slice(1);if(h&&!state.dates.includes(h))return;
+  const h=location.hash.slice(1);
+  if(VIEWS.includes(h)){document.body.dataset.view=h;scrollTo({top:0});return}
+  const was=document.body.dataset.view;delete document.body.dataset.view;
+  if(h&&!state.dates.includes(h)){const t=document.getElementById(h);if(was&&t)t.scrollIntoView();if(!state.data&&state.dates[0])try{state.data=await load(state.dates[0]);state.cur=state.dates[0];renderAll()}catch{}return}
+  if(was&&!h)scrollTo({top:0});
   const id=h||state.dates[0];if(!id){$("#feed").replaceChildren(el("div","empty","No editions yet."));return}
-  try{state.data=await load(id);state.cur=id;renderAll();if(user)$("#news").scrollIntoView()}catch{$("#feed").replaceChildren(el("div","empty","Couldn't load this edition. Please reload the page."))}
+  try{state.data=await load(id);state.cur=id;renderAll();if(user&&h)$("#news").scrollIntoView()}catch{$("#feed").replaceChildren(el("div","empty","Couldn't load this edition. Please reload the page."))}
 }
 $("#date").addEventListener("change",e=>{location.hash=e.target.value});
 let qt;$("#q").addEventListener("input",e=>{clearTimeout(qt);qt=setTimeout(()=>{state.q=e.target.value;renderBar();renderFeed()},120)});
@@ -698,7 +724,7 @@ get("data/board.json").then(b=>{
   const draw=()=>{f.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x.dataset.v===cur));
     const list=b.companies.filter(c=>cur==="All"||(cur==="Roles checked"?c.verified:c.sector===cur));
     $$("b-grid").replaceChildren(...list.map(c=>{const a=document.createElement("article");a.className="bcard";
-      const top=document.createElement("div");top.className="top";const h=document.createElement("h3");
+      const top=document.createElement("div");top.className="bc-top";const h=document.createElement("h3");
       if(c.website){const l=document.createElement("a");l.href=c.website;l.target="_blank";l.rel="noopener";l.textContent=c.name;h.append(l)}else h.textContent=c.name;
       const am=document.createElement("span");am.className="amt";am.textContent=c.amount;top.append(h,am);
       const p=document.createElement("p");p.textContent=c.what;
