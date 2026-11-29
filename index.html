@@ -764,7 +764,7 @@ get("data/board.json").then(b=>{
 
 get("data/stats.json").then(d=>{
   $$("d-period").textContent="French startups · "+d.period;
-  kpi($$("d-kpis"),[[(d.kpis.total>=1000?"€"+(d.kpis.total/1000).toFixed(2)+"B":"€"+Math.round(d.kpis.total)+"M"),"raised in 9 weeks"],[String(d.kpis.deals),"funding rounds"],["€"+d.kpis.median+"M","median round"],[d.kpis.ai_share+"%","of rounds in AI & software"]]);
+  kpi($$("d-kpis"),[[(d.kpis.total>=1000?"€"+(d.kpis.total/1000).toFixed(2)+"B":"€"+Math.round(d.kpis.total)+"M"),"raised in "+(d.kpis.weeks||9)+" weeks"],[String(d.kpis.deals),"funding rounds"],["€"+d.kpis.median+"M","median round"],[d.kpis.ai_share+"%","of rounds in AI & software"]]);
   vbar($$("c-weeks"),d.weeks.map(w=>({label:w.week,short:w.week.replace("Week of ",""),value:w.total,note:w.deals+" rounds"})),"eur");
   hbar($$("c-sectors"),d.sectors.map(x=>({label:x.label,value:x.deals,note:"€"+x.amount+"M raised"})),"","var(--c-hire)");
   hbar($$("c-stages"),d.stages.map(x=>({label:x.label,value:x.value})),"","var(--c-ai)");

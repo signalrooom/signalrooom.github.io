@@ -1,11 +1,12 @@
 {
- "source": "Les Pépites Tech weekly recaps of French startup funding, weeks 38 to 46 of 2026 (Sep 14 to Nov 15)",
+ "source": "Les Pépites Tech weekly recaps of French startup funding, 9 weeks (Sep 14 to Nov 15, 2026)",
  "period": "Sep 14 to Nov 15, 2026",
  "kpis": {
   "total": 1251.5,
   "deals": 96,
   "median": 5.4,
-  "ai_share": 33
+  "ai_share": 33,
+  "weeks": 9
  },
  "weeks": [
   {
