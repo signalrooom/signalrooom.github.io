@@ -41,7 +41,7 @@ def row(inner):
 def deal(d, key, link_field="url", cta=None):
     name = e(d["name"])
     url = d.get(link_field)
-    title = f'<a href="{e(url)}" style="color:{INK};text-decoration:none">{name}&nbsp;<span style="color:{FAINT}">&#8599;</span></a>' if url and not cta else name
+    title = f'<a href="{e(url)}" style="color:{INK};text-decoration:none">{name}&nbsp;<span style="color:{FAINT}">&#8599;&#xFE0E;</span></a>' if url and not cta else name
     meta = " &middot; ".join(e(x) for x in [d.get("stage"), d.get("country")] if x)
     out = (f'<table role="presentation" width="100%" cellspacing="0" cellpadding="0"><tr>'
            f'<td style="font:500 17px/1.35 {SANS};color:{INK}">{title}</td>'
@@ -51,7 +51,7 @@ def deal(d, key, link_field="url", cta=None):
         out += f'<div style="font:400 13px/1.5 {SANS};color:{FAINT};padding-top:4px">{meta}</div>'
     if cta and url:
         out += (f'<div style="padding-top:10px"><a href="{e(url)}" style="display:inline-block;font:500 13.5px/1 {SANS};color:{C[key]};'
-                f'text-decoration:none;border:1px solid {C[key]};border-radius:999px;padding:8px 14px">{cta} &#8599;</a></div>')
+                f'text-decoration:none;border:1px solid {C[key]};border-radius:999px;padding:8px 14px">{cta} &#8599;&#xFE0E;</a></div>')
     return row(out)
 
 
@@ -96,7 +96,7 @@ def render(w):
     if w.get("read"):
         p.append(head("read", "Read", "& listen"))
         for r in w["read"]:
-            p.append(row(f'<a href="{e(r["url"])}" style="font:500 16px/1.4 {SANS};color:{INK};text-decoration:none">{e(r["title"])}&nbsp;<span style="color:{FAINT}">&#8599;</span></a>'
+            p.append(row(f'<a href="{e(r["url"])}" style="font:500 16px/1.4 {SANS};color:{INK};text-decoration:none">{e(r["title"])}&nbsp;<span style="color:{FAINT}">&#8599;&#xFE0E;</span></a>'
                          + (f'<div style="font:400 14.5px/1.55 {SANS};color:{MUTED};padding-top:4px">{e(r["note"])}</div>' if r.get("note") else "")))
     # CTA + footer
     p.append(f'<tr><td align="left" style="padding:36px 0 8px"><a href="{SITE}" style="display:inline-block;background:{INK};color:{BG};'
