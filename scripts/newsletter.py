@@ -78,7 +78,7 @@ def render(w):
              f'style="background:{CARD};border:1px solid {LINE};border-radius:14px"><tr><td style="padding:20px 22px;font:300 20px/1.4 {SANS};color:{INK};letter-spacing:-.2px">'
              f'{w["intro"]}</td></tr></table></td></tr>')
     if w.get("signals"):
-        p.append(head("signals", "What's", "taking shape"))
+        p.append(head("signals", "What's", "emerging"))
         for s in w["signals"]:
             p.append(row(f'<div style="font:500 17px/1.35 {SANS};color:{INK}">{e(s["title"])}</div>'
                          f'<div style="font:400 15px/1.6 {SANS};color:{MUTED};padding-top:6px">{s["body"]}</div>'))
