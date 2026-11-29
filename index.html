@@ -407,6 +407,18 @@ body[data-view] .xtra:first-of-type,body[data-view="data"] #data{border-top:0}
 .subnav .tabs a{font-size:14px;color:var(--muted);text-decoration:none;padding:6px 12px;border-radius:999px}
 .subnav .tabs a:hover{color:var(--ink)}
 body[data-view="jobs"] .subnav a[data-v="jobs"],body[data-view="data"] .subnav a[data-v="data"]{background:var(--ink);color:var(--bg)}
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:560px}
+@media (max-width:420px){.feat{grid-template-columns:minmax(0,1fr)}}
+.feat a{position:relative;display:flex;flex-direction:column;gap:4px;padding:14px 16px 15px;border-radius:14px;text-decoration:none;color:var(--ink);background:color-mix(in srgb,var(--surface) 70%,transparent);border:1px solid color-mix(in srgb,var(--fc) 35%,var(--line));box-shadow:inset 3px 0 0 var(--fc);transition:transform .15s,border-color .15s}
+.feat a:hover{transform:translateY(-2px);border-color:var(--fc)}
+.feat small{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--fc)}
+.feat b{font-weight:500;font-size:17px;letter-spacing:-.01em}
+.feat b span{color:var(--fc);display:inline-block;transition:transform .15s}.feat a:hover b span{transform:translateX(3px)}
+.feat em{font-style:normal;font-size:13.5px;color:var(--muted);line-height:1.4}
+.bar .xlinks{display:flex;gap:6px;margin-left:auto}
+.bar .xlinks a{font-size:13px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:5px 11px;white-space:nowrap}
+.bar .xlinks a:hover{border-color:var(--ink)}
+@media (max-width:700px){.bar .xlinks{display:none}}
 .morecard{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:8px}
 @media (max-width:640px){.morecard{grid-template-columns:minmax(0,1fr)}}
 .morecard a{display:flex;flex-direction:column;gap:6px;padding:20px;border:1px solid var(--line);border-radius:14px;background:var(--surface);text-decoration:none;color:var(--ink)}
@@ -484,7 +496,10 @@ body[data-view="jobs"] .subnav a[data-v="jobs"],body[data-view="data"] .subnav a
       <a class="pill go" href="#news"><span class="lbl">Read today's edition</span> <span class="arr">↓</span></a>
       <a class="pill" href="#archives">Past editions</a>
     </div>
-        <nav class="morelinks" aria-label="More"><a href="#jobs">Startup job board →</a><a href="#data">Data room →</a></nav>
+        <nav class="feat" aria-label="More on Signal rooom">
+          <a href="#jobs" style="--fc:var(--c-hire)"><small>New</small><b>Startup job board <span>→</span></b><em id="feat-jobs">Startups that just raised and are hiring</em></a>
+          <a href="#data" style="--fc:var(--accent)"><small>New</small><b>Data room <span>→</span></b><em>Funding charts and ESCP founders who raised</em></a>
+        </nav>
       </div>
       <div class="right">
       <div class="ride" aria-hidden="true">
@@ -525,7 +540,7 @@ body[data-view="jobs"] .subnav a[data-v="jobs"],body[data-view="data"] .subnav a
         <div class="search"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="5.2" stroke="currentColor" stroke-width="1.6"/><path d="m11 11 3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><input id="q" type="search" placeholder="Startup, fund, country…" aria-label="Search this edition" autocomplete="off"></div>
         <button class="pill toggle" id="pick" type="button" aria-pressed="false">Top picks</button>
       </div>
-      <nav class="jumps" id="jumps" aria-label="Sections"></nav>
+      <div style="display:flex;align-items:center;gap:12px;min-width:0"><nav class="jumps" id="jumps" aria-label="Sections"></nav><nav class="xlinks" aria-label="Pages"><a href="#jobs">Job board</a><a href="#data">Data room</a></nav></div>
     </div>
   </div>
   <div class="feed gutter" id="feed"><div class="empty">Loading…</div></div>
@@ -659,7 +674,6 @@ function renderFeed(){
   if(state.dates[i+1]){const a=el("a","prev");a.href="#"+state.dates[i+1];a.append(el("small",null,"← Previous"),el("span",null,cap(longDate(state.dates[i+1]))));nav.append(a)}
   if(i>0){const a=el("a","next");a.href="#"+state.dates[i-1];a.append(el("small",null,"Next →"),el("span",null,cap(longDate(state.dates[i-1]))));nav.append(a)}
   if(nav.childElementCount)f.append(nav);
-  if(!state.q&&!state.pick){const mc=el("div","morecard");[["#jobs","Startup job board →","Startups that just raised and are hiring."],["#data","Data room →","Charts on French funding, plus ESCP founders who raised."]].forEach(([h,t,d])=>{const a=el("a");a.href=h;a.append(el("b",null,t),el("span",null,d));mc.append(a)});f.append(mc)}
 }
 const renderAll=()=>{renderHero();renderBar();renderFeed()};
 async function load(id){if(!cache[id]){const r=await fetch("data/"+id+".json",{cache:"no-cache"});if(!r.ok)throw new Error(r.status);cache[id]=await r.json()}return cache[id]}
@@ -718,6 +732,7 @@ const $$=id=>document.getElementById(id);
 const get=u=>fetch(u,{cache:"no-cache"}).then(r=>r.json());
 
 get("data/board.json").then(b=>{
+  const fj=$$("feat-jobs");if(fj)fj.textContent=b.companies.length+" startups that just raised and are hiring";
   $$("b-upd").textContent=new Date(b.updated+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"});
   const sectors=["All","Roles checked",...[...new Set(b.companies.map(c=>c.sector))].sort()];let cur="All";
   const f=$$("b-filters");
