@@ -384,6 +384,12 @@ footer{position:relative;overflow:hidden;border-top:0;background:linear-gradient
 .credits .by b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.2em;color:var(--accent)}
 :root{--c-sig:#e3b100}
 @media (prefers-color-scheme:dark){:root{--c-sig:#ffd84a}}
+:root{--c-hire:#0b8a8f}
+@media (prefers-color-scheme:dark){:root{--c-hire:#4fd6d6}}
+.item .roles{grid-column:1/-1;margin:2px 0 0;font-size:14px;color:var(--ink)}
+.item .roles b{font-weight:500;color:var(--c)}
+.item .careers{grid-column:1/-1;justify-self:start;margin-top:6px;font-size:13.5px;font-weight:500;color:var(--c);text-decoration:none;border:1px solid color-mix(in srgb,var(--c) 40%,transparent);border-radius:999px;padding:5px 12px}
+.item .careers:hover{background:color-mix(in srgb,var(--c) 10%,transparent)}
 </style>
 </head>
 <body>
@@ -477,7 +483,7 @@ footer{position:relative;overflow:hidden;border-top:0;background:linear-gradient
 <button class="top" id="toTop" type="button" aria-label="Back to top" hidden><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M8 14V3M3 7.5 8 2.5l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 
 <script>
-const SEC={signals:{label:"Signals",c:"var(--c-sig)",title:["What's","emerging"]},eu:{label:"Europe",c:"var(--c-eu)",title:["Europe","rounds"]},us:{label:"US",c:"var(--c-us)",title:["Big US","rounds"]},vc:{label:"VC",c:"var(--c-vc)",title:["VC &","ecosystem"]},ai:{label:"AI",c:"var(--c-ai)",title:["AI &","software"]},read:{label:"Reads",c:"var(--c-read)",title:["Read","& listen"]}};
+const SEC={signals:{label:"Signals",c:"var(--c-sig)",title:["What's","emerging"]},eu:{label:"Europe",c:"var(--c-eu)",title:["Europe","rounds"]},us:{label:"US",c:"var(--c-us)",title:["Big US","rounds"]},vc:{label:"VC",c:"var(--c-vc)",title:["VC &","ecosystem"]},ai:{label:"AI",c:"var(--c-ai)",title:["AI &","software"]},read:{label:"Reads",c:"var(--c-read)",title:["Read","& listen"]},hiring:{label:"Hiring",c:"var(--c-hire)",title:["They raised,","they'll hire"]}};
 const $=s=>document.querySelector(s);
 const cache={};const state={dates:[],cur:null,data:null,q:"",pick:false};
 function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
@@ -490,7 +496,7 @@ const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
 function hl(text){const f=document.createDocumentFragment();const q=norm(state.q).trim();text=text||"";if(!q){f.append(text);return f}
   const n=norm(text);let i=0,j;while((j=n.indexOf(q,i))!==-1){f.append(text.slice(i,j));f.append(el("mark",null,text.slice(j,j+q.length)));i=j+q.length}f.append(text.slice(i));return f}
 function matches(it){if(state.pick&&!it.fit)return false;const q=norm(state.q).trim();if(!q)return true;
-  return norm([it.title,it.body,it.investors,it.country,it.stage,it.source,it.amount].join(" ")).includes(q)}
+  return norm([it.title,it.body,it.investors,it.country,it.stage,it.source,it.amount,it.roles].join(" ")).includes(q)}
 const sections=()=>(state.data?.sections||[]).filter(s=>SEC[s.key]);
 const count=k=>(sections().find(s=>s.key===k)?.items||[]).length;
 
@@ -521,6 +527,8 @@ function item(it){
   if(it.stage)m.append(el("span",null,it.stage));if(it.source)m.append(el("span",null,it.source));
   if(m.childElementCount)r.append(m);
   if(it.investors){const p=el("p","inv");p.append("With ");p.append(hl(it.investors));r.append(p)}
+  if(it.roles){const p=el("p","roles");p.append(el("b",null,"Open roles: "));p.append(hl(it.roles));r.append(p)}
+  const cu=safeUrl(it.careers);if(cu){const a=el("a","careers","See open roles ↗");a.href=cu;a.target="_blank";a.rel="noopener";r.append(a)}
   return r;
 }
 function renderFeed(){
