@@ -409,7 +409,7 @@ body[data-view] .xtra:first-of-type,body[data-view="data"] #data{border-top:0}
 body[data-view="jobs"] .subnav a[data-v="jobs"],body[data-view="data"] .subnav a[data-v="data"]{background:var(--ink);color:var(--bg)}
 .feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:560px}
 @media (max-width:420px){.feat{grid-template-columns:minmax(0,1fr)}}
-.feat a{position:relative;display:flex;flex-direction:column;gap:4px;padding:14px 16px 15px;border-radius:14px;text-decoration:none;color:var(--ink);background:color-mix(in srgb,var(--surface) 70%,transparent);border:1px solid color-mix(in srgb,var(--fc) 35%,var(--line));box-shadow:inset 3px 0 0 var(--fc);transition:transform .15s,border-color .15s}
+.feat a{position:relative;display:flex;flex-direction:column;gap:4px;padding:14px 16px 15px;border-radius:14px;text-decoration:none;color:var(--ink);background:color-mix(in srgb,var(--surface) 70%,transparent);border:1px solid var(--line);transition:transform .15s,border-color .15s}
 .feat a:hover{transform:translateY(-2px);border-color:var(--fc)}
 .feat small{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--fc)}
 .feat b{font-weight:500;font-size:17px;letter-spacing:-.01em}
