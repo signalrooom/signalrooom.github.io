@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Signal Rooom</title>
-<meta name="description" content="The morning VC brief: funding rounds, AI and B2B software, every day.">
+<meta name="description" content="The morning VC &amp; tech brief: funding rounds, AI and B2B software, every day.">
 <meta property="og:title" content="Signal Rooom">
-<meta property="og:description" content="The morning VC brief: funding rounds, AI and B2B software, every day.">
+<meta property="og:description" content="The morning VC &amp; tech brief: funding rounds, AI and B2B software, every day.">
 <meta name="theme-color" content="#f6f4f0">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -486,7 +486,7 @@ body[data-view="jobs"] .subnav a[data-v="jobs"],body[data-view="data"] .subnav a
   
 
   <div class="hero-main gutter"><div class="wrap" style="display:flex;flex-direction:column;gap:28px">
-    <span class="label" id="kicker">The morning VC brief</span>
+    <span class="label" id="kicker">The morning VC &amp; tech brief</span>
     <h1 class="big"><span class="s">Signal</span> <span class="r">r<span>o</span><span class="o2">o</span><span class="o3">o</span>m<span class="trail" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span></h1>
     <div class="hero-grid">
       <div class="copy">
@@ -628,7 +628,7 @@ const count=k=>(sections().find(s=>s.key===k)?.items||[]).length;
 
 function renderHero(){
   const b=state.data;if(!b)return;const latest=state.cur===state.dates[0];
-  $("#kicker").textContent=latest?"The morning VC brief":"Archive: "+longDate(b.date);
+  $("#kicker").textContent=latest?"The morning VC & tech brief":"Archive: "+longDate(b.date);
   const t=$("#today");t.replaceChildren();
   
   [["eu","Europe rounds"],["us","US rounds"],["ai","AI news"]].forEach(([k,lab])=>{const n=count(k);const a=el("a");a.href="#sec-"+k;a.style.setProperty("--c",SEC[k].c);a.append(el("span","num",String(n)),el("span","label",lab));const w=el("div");w.append(a);t.append(w)});
