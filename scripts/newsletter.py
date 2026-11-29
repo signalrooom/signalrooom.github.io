@@ -10,11 +10,14 @@ weekly.json:
   "eu":      [{"name": "...", "url": "...", "amount": "...", "stage": "...", "country": "...", "what": "..."}],
   "us":      [{"name": "...", "url": "...", "amount": "...", "stage": "...", "country": "...", "what": "..."}],
   "hiring":  [{"name": "...", "careers": "...", "amount": "...", "stage": "...", "what": "..."}],
-  "read":    [{"title": "...", "url": "...", "note": "..."}]
+  "read":    [{"title": "...", "url": "...", "note": "..."}],
+  "number":  "auto"
 }
+"number": "auto" adds a "Number of the week" block computed from data/deals.json (latest Les Pepites Tech
+week: total raised, rounds, share in AI & software, previous week for comparison). Omit it to skip the block.
 Text fields are escaped, except "body" and "intro", which may contain simple <a href> and <b> tags.
 """
-import json, sys, html
+import json, sys, html, pathlib, datetime
 
 SITE = "https://signalrooom.github.io"
 LINKEDIN = "https://www.linkedin.com/in/juliette-hombert-b2036a231/"
@@ -55,6 +58,31 @@ def deal(d, key, link_field="url", cta=None):
     return row(out)
 
 
+def number_block():
+    src = json.loads((pathlib.Path(__file__).resolve().parent.parent / "data/deals.json").read_text())
+    weeks = sorted(src["weeks"], key=lambda x: x["start"])
+    if not weeks:
+        return ""
+    last, prev = weeks[-1], (weeks[-2] if len(weeks) > 1 else None)
+    deals = [d for d in src["deals"] if d["week"] == last["start"]]
+    ai = sum(1 for d in deals if d["sector"] == "AI & software")
+    fmt = lambda v: f"€{v / 1000:.2f}B" if v >= 1000 else (f"€{v:.0f}M" if v >= 100 else f"€{v:.1f}M".replace(".0M", "M"))
+    day = datetime.date.fromisoformat(last["start"]).strftime("%b %-d")
+    text = f"raised by French startups in the week of {day}, across {len(deals)} rounds"
+    if deals:
+        text += f", {round(100 * ai / len(deals))}% of them in AI &amp; software"
+    text += "."
+    if prev:
+        text += f" The week before: {fmt(prev['total'])}."
+    return (f'<tr><td style="padding-top:28px"><table role="presentation" width="100%" cellspacing="0" cellpadding="0"><tr>'
+            f'<td style="border-top:1px solid {BLUE};border-bottom:1px solid {LINE};padding:18px 0">'
+            f'<div style="font:500 11px/1.4 {SANS};letter-spacing:1.6px;text-transform:uppercase;color:{BLUE}">Number of the week</div>'
+            f'<div style="font:300 52px/1.05 {SANS};color:{INK};letter-spacing:-2px;padding-top:8px">{fmt(last["total"])}</div>'
+            f'<div style="font:400 15px/1.55 {SANS};color:{MUTED};padding-top:6px">{text}</div>'
+            f'<div style="padding-top:10px;font:500 14px/1.5 {SANS}"><a href="{SITE}/#data" style="color:{BLUE};text-decoration:none">'
+            f'See the trend in the Data rooom &#8594;</a></div></td></tr></table></td></tr>')
+
+
 def render(w):
     p = []
     p.append(f'<!-- buttondown-editor-mode: fancy --><!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
@@ -77,6 +105,8 @@ def render(w):
     p.append(f'<tr><td style="padding-top:28px"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" '
              f'style="background:{CARD};border:1px solid {LINE};border-radius:14px"><tr><td style="padding:20px 22px;font:300 20px/1.4 {SANS};color:{INK};letter-spacing:-.2px">'
              f'{w["intro"]}</td></tr></table></td></tr>')
+    if w.get("number") == "auto":
+        p.append(number_block())
     if w.get("signals"):
         p.append(head("signals", "What's", "emerging"))
         for s in w["signals"]:
