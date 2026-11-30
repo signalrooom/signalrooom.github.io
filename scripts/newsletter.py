@@ -129,7 +129,7 @@ def render(w):
             p.append(row(f'<a href="{e(r["url"])}" style="font:500 16px/1.4 {SANS};color:{INK};text-decoration:none">{e(r["title"])}&nbsp;<span style="color:{FAINT}">&#8599;&#xFE0E;</span></a>'
                          + (f'<div style="font:400 14.5px/1.55 {SANS};color:{MUTED};padding-top:4px">{e(r["note"])}</div>' if r.get("note") else "")))
     # CTA + footer
-    p.append(f'<tr><td align="left" style="padding:36px 0 8px"><a href="{SITE}" style="display:inline-block;background:{INK};color:{BG};'
+    p.append(f'<tr><td align="left" style="padding:36px 0 8px"><a href="{SITE}" style="display:inline-block;background:{BLUE};color:#ffffff;'
              f'font:500 15px/1 {SANS};text-decoration:none;border-radius:999px;padding:14px 22px">Read the daily brief &#8594;</a>'
              f'&nbsp;&nbsp;<a href="{SITE}/#data" style="display:inline-block;color:{INK};border:1px solid {LINE};font:500 15px/1 {SANS};'
              f'text-decoration:none;border-radius:999px;padding:13px 20px">Data rooom</a></td></tr>'
