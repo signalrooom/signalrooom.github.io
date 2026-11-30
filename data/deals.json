@@ -36,6 +36,10 @@
   {
    "start": "2026-11-09",
    "total": 129
+  },
+  {
+   "start": "2026-11-16",
+   "total": 543
   }
  ],
  "deals": [
@@ -1112,6 +1116,183 @@
    "sector": "Hardware & robotics",
    "investors": [
     "Breizh Up"
+   ]
+  },
+  {
+   "week": "2026-11-16",
+   "name": "Genesis AI",
+   "amount": 455,
+   "stage": "Series A",
+   "sector": "Hardware & robotics",
+   "investors": [
+    "Premji Invest",
+    "Khosla Ventures",
+    "Eclipse Ventures",
+    "Bpifrance",
+    "NVIDIA",
+    "AMD Ventures",
+    "HSG",
+    "Durable Capital Partners"
+   ]
+  },
+  {
+   "week": "2026-11-16",
+   "name": "Remanence",
+   "amount": 27.3,
+   "stage": "Seed",
+   "sector": "AI & software",
+   "investors": [
+    "EQT Ventures",
+    "FirstMark Capital",
+    "Zero Prime",
+    "Emblem",
+    "Drysdale Ventures",
+    "Global Founders Capital",
+    "Yellow"
+   ]
+  },
+  {
+   "week": "2026-11-16",
+   "name": "HoloSolis",
+   "amount": 15,
+   "stage": "Series A",
+   "sector": "Climate & energy",
+   "investors": [
+    "Crédit Agricole",
+    "Algebris",
+    "Trina Solar",
+    "StarCharge"
+   ]
+  },
+  {
+   "week": "2026-11-16",
+   "name": "Stryx AI",
+   "amount": 7.7,
+   "stage": "Seed",
+   "sector": "Hardware & robotics",
+   "investors": [
+    "Impala"
+   ]
+  },
+  {
+   "week": "2026-11-16",
+   "name": "MountAIn",
+   "amount": 7.3,
+   "stage": "Seed",
+   "sector": "AI & software",
+   "investors": [
+    "360 Capital",
+    "Supernova Invest",
+    "Crédit Agricole Alpes Développement"
+   ]
+  },
+  {
+   "week": "2026-11-16",
+   "name": "Stimuli Technology",
+   "amount": 7,
+   "stage": "Series A",
+   "sector": "Health & bio",
+   "investors": [
+    "Seventure Partners",
+    "Technofounders"
+   ]
+  },
+  {
+   "week": "2026-11-16",
+   "name": "Anyos",
+   "amount": 5.5,
+   "stage": "Series A",
+   "sector": "Climate & energy",
+   "investors": [
+    "NMP Développement",
+    "Région Sud Investissement",
+    "Sowefund"
+   ]
+  },
+  {
+   "week": "2026-11-16",
+   "name": "Qluster",
+   "amount": 4.7,
+   "stage": "Pre-seed",
+   "sector": "Hardware & robotics",
+   "investors": [
+    "Quantonation",
+    "Quantum Launchpad",
+    "Bpifrance"
+   ]
+  },
+  {
+   "week": "2026-11-16",
+   "name": "Previsia",
+   "amount": 3.8,
+   "stage": "Seed",
+   "sector": "Data & fintech",
+   "investors": [
+    "IRDI Capital Investissement",
+    "ARIS"
+   ]
+  },
+  {
+   "week": "2026-11-16",
+   "name": "Koncrete",
+   "amount": 3.2,
+   "stage": "Series A",
+   "sector": "AI & software",
+   "investors": [
+    "SkreenHouse Ventures",
+    "CircleRock Capital",
+    "Archipel Ventures",
+    "Super Capital",
+    "Campus Fund",
+    "Neo Founders"
+   ]
+  },
+  {
+   "week": "2026-11-16",
+   "name": "Revio",
+   "amount": 2.5,
+   "stage": "Seed",
+   "sector": "AI & software",
+   "investors": [
+    "Isai",
+    "Kima Ventures"
+   ]
+  },
+  {
+   "week": "2026-11-16",
+   "name": "Speeral",
+   "amount": 2.5,
+   "stage": "Seed",
+   "sector": "AI & software",
+   "investors": [
+    "Aquiti Gestion",
+    "Kima Ventures",
+    "Atlantique Vendée Investissement",
+    "Pays de la Loire Participations",
+    "Sonorcap"
+   ]
+  },
+  {
+   "week": "2026-11-16",
+   "name": "Namkin",
+   "amount": 1.5,
+   "stage": "Seed",
+   "sector": "AI & software",
+   "investors": [
+    "Hand Partners"
+   ]
+  },
+  {
+   "week": "2026-11-16",
+   "name": "Pelagon",
+   "amount": null,
+   "stage": "Seed",
+   "sector": "Hardware & robotics",
+   "investors": [
+    "Bpifrance",
+    "Elaia",
+    "Seedcamp",
+    "Hexa"
    ]
   }
  ]

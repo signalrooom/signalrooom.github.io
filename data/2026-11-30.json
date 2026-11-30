@@ -1,0 +1,118 @@
+{
+  "date": "2026-11-30",
+  "headline": "A quiet Monday: no new European B2B software round confirmed since Friday's edition, and French startups raised just €26.65M in week 48 (Maddyness, Nov 27), down from €543M the week before.",
+  "summary": "Week in review: SMB finance back office, AI assurance and AI tooling for consultancies each drew several rounds in seven days, while capital kept concentrating in a few megadeals. The Data rooom now includes Les Pépites Tech week 47 (€543M, 14 rounds).",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "intro": "Monday week in review: the patterns of the last seven days and what to watch this week.",
+      "items": [
+        {
+          "title": "SMB finance back office: AI now covers the whole cycle",
+          "body": "Payhawk raised $280M at a $2B valuation for finance agents (Nov 18), Pliant added more than €200M of debt for B2B payments (Nov 24), nextesy raised $10.4M led by Swisscom Ventures to automate SME admin (Nov 26) and Audun raised $3M for AI debt collection (Nov 26). Invoice, spend, payment and collection are being rebuilt by agents in the same fortnight. Worth digging: payroll, tax filing and cash forecasting for SMBs in France and DACH, the adjacent steps nobody has funded this month."
+        },
+        {
+          "title": "AI assurance becomes its own layer",
+          "body": "Disseqt AI raised $8M led by Gresham House to test and police enterprise agents (Nov 18), then Sequent ($2.2M) and Fault Line (£2.3M) raised in London on Nov 25, the day the FCA set out its expectations on agentic AI. Regulation is creating the buyer. Worth digging: French and German players in AI testing and audit for banks and insurers, ahead of AI Act obligations."
+        },
+        {
+          "title": "Consulting firms' knowledge turns into product",
+          "body": "VirtualBrain (Marseille, €4M led by Odyssée Venture) and Verra ($5M) both raised on Nov 24 to give consultancies an AI memory, a week after Model ML raised $250M (Nov 18) to automate junior banker work. Worth digging: vertical copilots for audit, M&A advisory and legal due diligence, where firm knowledge is the moat."
+        },
+        {
+          "title": "Capital concentrates at the top, seed thins out",
+          "body": "Les Pépites Tech counted €543M across 14 French rounds in week 47, of which €455M went to Genesis AI; Maddyness counted only €26.65M across seven rounds in week 48 (Nov 27), and Tech.eu tracked 60+ European deals worth over €559M the same week. Worth digging: fewer seed rounds now means thinner Series A pipelines in 12 to 18 months, so proactive sourcing of strong seed companies before they run a process matters more."
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "items": [
+        {
+          "title": "French Tech, week 48: €26.65M in seven rounds",
+          "body": "Maddyness' weekly count (published Nov 27) is one of the lowest of the year: Korben (€10.2M, robot control software, Bpifrance and Tiresias Angels), Stimuli Technology (€7M), VirtualBrain (€4M), Koncrete (€2.2M), Pepina, Kosme and Blumana. Multeam counts €7.5M across 12 smaller deals for the same week.",
+          "url": "https://www.maddyness.com/2026/11/27/les-startups-francaises-ont-leve-2665-millions-deuros-cette-semaine/",
+          "source": "Maddyness"
+        },
+        {
+          "title": "Les Pépites Tech, week 47: €543M in 14 rounds",
+          "body": "Genesis AI (€455M Series A) dominates, followed by Remanence (€27.3M seed, EQT Ventures and FirstMark), HoloSolis (€15M) and Stryx AI (€7.7M). Excluding Genesis, the week is about €88M. Now in the Data rooom.",
+          "url": "https://lespepitestech.com/blog/2026/11/23/543-millions-deuros-leves-par-les-startups-francaises-semaine-47-2026",
+          "source": "Les Pépites Tech"
+        },
+        {
+          "title": "Europe: 60+ deals and over €559M in the week to Nov 27",
+          "body": "Tech.eu's weekly recap, also covering Brussels' proposed equity fund of up to €50B and Pliant's €200M+ debt facility. A normal week in deal count, light in volume once megarounds are set aside.",
+          "url": "https://tech.eu/2026/11/27/europe-s-tech-ecosystem-demands-decisive-action-on-ukraine-eu-proposes-50bn-equity-fund-and-pliant-secures-over-200m/",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "Global AI rounds, week of Nov 23 to 29",
+          "body": "The AI Insider's weekly pulse (Nov 30): Sierra ($1.75B Series F), Payhawk ($280M), Model ML ($250M), Linq ($90M, a16z) and Agon ($70M, Northzone) lead; most other rounds sit between $2M and $20M. Late-stage agent platforms take the bulk of dollars.",
+          "url": "https://theaiinsider.tech/2026/11/30/the-ai-insider-funding-pulse-4/",
+          "source": "The AI Insider"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "State of AI: November 2026 (Nathan Benaich)",
+          "body": "Air Street's monthly roundup of research, policy and funding: a fast way to catch up on the month before December planning.",
+          "url": "https://nathanbenaich.substack.com/p/state-of-ai-november-2026",
+          "source": "Substack"
+        },
+        {
+          "title": "Startups raise $515M to build AI agents their own internet",
+          "body": "PYMNTS on Exa, Parallel Web Systems, Linq and Firecrawl: the infrastructure that lets agents search, browse and call. Useful context for the agent infrastructure theme reaching Europe.",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/startups-raise-515-million-to-build-ai-agents-their-own-internet/",
+          "source": "PYMNTS"
+        },
+        {
+          "title": "Les levées de fonds de la semaine (S48 2026)",
+          "body": "Multeam's weekly list of small French rounds (12 deals, €7.5M), good for spotting seed companies before they show up elsewhere.",
+          "url": "https://multeam.substack.com/p/les-levees-de-fonds-de-la-semaine-162",
+          "source": "Multeam"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Maddyness: French startups raised €26.65M this week",
+      "url": "https://www.maddyness.com/2026/11/27/les-startups-francaises-ont-leve-2665-millions-deuros-cette-semaine/"
+    },
+    {
+      "title": "Les Pépites Tech: €543M raised by French startups, week 47, 2026",
+      "url": "https://lespepitestech.com/blog/2026/11/23/543-millions-deuros-leves-par-les-startups-francaises-semaine-47-2026"
+    },
+    {
+      "title": "Tech.eu weekly recap, Nov 27",
+      "url": "https://tech.eu/2026/11/27/europe-s-tech-ecosystem-demands-decisive-action-on-ukraine-eu-proposes-50bn-equity-fund-and-pliant-secures-over-200m/"
+    },
+    {
+      "title": "The AI Insider Funding Pulse, Nov 30",
+      "url": "https://theaiinsider.tech/2026/11/30/the-ai-insider-funding-pulse-4/"
+    },
+    {
+      "title": "EU-Startups: nextesy raises €9.48M",
+      "url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/"
+    },
+    {
+      "title": "Multeam: weekly French rounds (S48 2026)",
+      "url": "https://multeam.substack.com/p/les-levees-de-fonds-de-la-semaine-162"
+    },
+    {
+      "title": "State of AI: November 2026",
+      "url": "https://nathanbenaich.substack.com/p/state-of-ai-november-2026"
+    },
+    {
+      "title": "PYMNTS: Startups raise $515M to build AI agents their own internet",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/startups-raise-515-million-to-build-ai-agents-their-own-internet/"
+    }
+  ]
+}
