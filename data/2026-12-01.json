@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-01",
+  "headline": "Reonic raises €40M+ in a Series B led by Lazard Elaia Capital to give solar and heat pump installers an AI operating system, while quantum pulls in $140M (Riverlane) and €130M (Quandela) in two days.",
+  "summary": "A post-Thanksgiving Tuesday with few rounds but clear patterns: vertical AI for SMB trades, a software layer for physical AI (Newtwen, Qualia), and a second $5.5M seed in a week for coding-agent orchestration (Alike, after Hoplite).",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "items": [
+        {
+          "title": "Coding agents need a control plane: second $5.5M seed in a week",
+          "body": "Hoplite raised $5.5M (Nov 23, Dublin and San Francisco) to orchestrate coding agents; on Nov 30 Alike (San Francisco and London) raised the same $5.5M from a16z speedrun and Heartcore to coordinate multiple coding agents across engineering teams. Meanwhile Cursor is being folded into Grok Build (reported Nov 30), consolidating the agent layer itself. Worth digging: European teams building governance, evaluation and cost control for fleets of coding agents in large engineering orgs, a buyer-side layer that is model-agnostic."
+        },
+        {
+          "title": "AI operating systems for SMB trades scale up",
+          "body": "Reonic raised €40M+ (Dec 1, Berlin) for AI agents that quote, survey and manage projects for 4,500+ solar and heat pump installers; nextesy raised $10.4M (Nov 26, Zurich) to automate SMB admin; Now Vision raised €2M (Nov 30, Italy) to automate construction progress reporting. Worth digging: the same playbook in adjacent trades (HVAC, electricians, facility management, building renovation), especially in France where energy-renovation subsidies drive paperwork."
+        },
+        {
+          "title": "Physical AI gets its software layer",
+          "body": "Newtwen raised €7.5M (Dec 1, Italy) to deploy simulation models on microcontrollers for OEMs like Infineon and IVECO; Qualia raised $5.8M (Nov 30, Denmark) for robot foundation-model tooling; Korben raised €10M (Nov 26, France) for robot interoperability software. Worth digging: industrial software startups that sit between models and machines, sold to OEMs on a SaaS or licensing model rather than as hardware."
+        },
+        {
+          "title": "Quantum mega-rounds back to back",
+          "body": "Riverlane raised a $140M Series D at a $1.2B+ valuation (Nov 30, UK) for error correction, and Quandela raised €130M (Dec 1, France) with a new cleanroom planned in Munich. Worth digging: early-stage quantum software and middleware (compilers, error-correction tooling, hybrid HPC orchestration) that partners with both camps."
+        }
+      ]
+    },
+    {
+      "key": "eu",
+      "title": "Europe rounds",
+      "intro": "Thin window (Nov 30 9am to Dec 1 morning): one clear Series B, a handful of seed and pre-seed rounds in industrial and physical AI.",
+      "items": [
+        {
+          "title": "Reonic",
+          "amount": "€40M+",
+          "stage": "Series B",
+          "country": "Germany (Berlin)",
+          "investors": "Lazard Elaia Capital (lead), Acton Capital and Rabo Investments",
+          "body": "AI operating system for solar, battery, heat pump and EV charger installers: AI agents handle quoting, surveying, compliance and project management; used by 4,500+ installers, expanding in Germany and the UK. Total raised €57M+ (Northzone, Point Nine earlier). Link: SMB trades automation after nextesy (Nov 26). Fit: European B2B software, DACH vertical SaaS with applied AI at Series B, led by a French fund.",
+          "fit": true,
+          "url": "https://tech.eu/2026/12/01/ai-operating-system-for-installers-reonic-raises-40m/",
+          "source": "Tech.eu",
+          "announced": "2026-12-01"
+        },
+        {
+          "title": "Newtwen",
+          "amount": "€7.5M",
+          "stage": "Seed",
+          "country": "Italy (Padua)",
+          "investors": "Future Energy Ventures (lead), Orano Venture Fund, Join Capital and CDP Venture Capital",
+          "body": "Twin Fabrica software lets engineers run simulation models directly on microcontrollers (embedded physical AI); works with Infineon, IVECO and other OEMs. Oversubscribed, after a €7M seed in 2023. Link: Qualia and Korben in the same week. Fit: European industrial software at Seed, with DACH OEM customers.",
+          "fit": true,
+          "url": "https://tech.eu/2026/12/01/newtwen-secures-eur75m-to-expand-its-twin-fabrica-platform-for-embedded-physical-ai/",
+          "source": "Tech.eu",
+          "announced": "2026-12-01"
+        },
+        {
+          "title": "Qualia",
+          "amount": "$5.8M (≈ €5M)",
+          "stage": "Seed",
+          "country": "Denmark (Copenhagen)",
+          "investors": "Six investors (not detailed)",
+          "body": "Tooling to deploy and fine-tune foundation models on robots (embodied AI), SaaS and usage-based; 17 people, founded 2025. Fit: Seed in range and B2B infrastructure, but Nordics and very early.",
+          "source": "Specter",
+          "announced": "2026-11-30"
+        },
+        {
+          "title": "Miyon",
+          "amount": "Not disclosed",
+          "stage": "Seed",
+          "country": "Liechtenstein (Schaan)",
+          "investors": "Not disclosed",
+          "body": "White-label platform for telcos, MSPs and software brands to offer voice, chat and WhatsApp AI agents under their own brand; 100,000+ monthly interactions, headcount growing fast. Fit: applied AI for B2B, but very early.",
+          "source": "Specter",
+          "announced": "2026-11-30"
+        },
+        {
+          "title": "Now Vision",
+          "amount": "€2M",
+          "stage": "Pre-seed",
+          "country": "Italy (Pescara), offices in Rome and London",
+          "investors": "Techshop Capital (lead), CDP Venture Capital and construction business angels",
+          "body": "AI platform comparing 360° and smartphone images with designs and schedules to automate construction progress reporting (up to 80% less reporting time). Link: trades automation with Reonic. Fit: digitization of construction, at pre-seed.",
+          "url": "https://tech.eu/2026/11/30/now-vision-secures-eur2m-in-pre-seed-funding-for-ai-powered-construction-site-monitoring/",
+          "source": "Tech.eu",
+          "announced": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "key": "us",
+      "title": "Big US rounds",
+      "intro": "A quiet post-Thanksgiving window. The big check went to compute again (a CPU startup at $2B+ before any product), while seed money keeps flowing to the coding-agent stack.",
+      "items": [
+        {
+          "title": "Nuvacore",
+          "amount": "$200M+ (valuation above $2.2B)",
+          "stage": "Series A",
+          "country": "US (San Francisco)",
+          "investors": "Coatue (lead), Arm and Sequoia",
+          "body": "Data-center CPUs designed for the AI era by the former Nuvia, Apple and Qualcomm team; founded in 2026, no product shipped yet. Signals how much capital is chasing non-GPU compute.",
+          "url": "https://techfundingnews.com/sequoia-backed-nuvacore-seeks-2-5b-valuation-with-no-product-yet-can-ex-apple-pedigree-win-ais-cpu-race/",
+          "source": "Tech Funding News / Reuters",
+          "announced": "2026-11-30"
+        },
+        {
+          "title": "Alike",
+          "amount": "$5.5M (≈ €4.7M)",
+          "stage": "Seed",
+          "country": "US (San Francisco) and UK (London)",
+          "investors": "a16z speedrun and Heartcore Capital",
+          "body": "Coordinates multiple AI coding agents across engineering teams. Link: same size and focus as Hoplite (Nov 23); a European fund (Heartcore) on the cap table.",
+          "url": "https://techstartups.com/2026/11/30/startup-funding-news-today-november-30-2026-astrobase-allink-biotherapeutics-ripik-ai-ziina-more/",
+          "source": "Tech Startups",
+          "announced": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "items": [
+        {
+          "title": "Riverlane: $140M Series D at $1.2B+ for quantum error correction",
+          "body": "Led by Planet First Partners with AMD Ventures, NVIDIA, Rigetti, Fidelity International and Ten Eleven Ventures (Nov 30). Its hardware and software stack works across qubit types with IQM, Alice & Bob, Pasqal and Quantinuum.",
+          "url": "https://tech.eu/2026/11/30/riverlane-secures-140m-series-d-to-scale-its-quantum-error-correction-technology/",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "Quandela raises €130M and plans a Munich cleanroom",
+          "body": "New investors include Habert Dassault Finance, 574 Invest (SNCF), Equans and ALC Capital, alongside Bpifrance, EIC Fund and Omnes (Dec 1). Error-corrected prototypes targeted for 2028.",
+          "url": "https://www.maddyness.com/2026/12/01/quantique-quandela-leve-130-millions-deuros-pour-changer-de-dimension/",
+          "source": "Maddyness"
+        },
+        {
+          "title": "UK MoD and Bridgepoint to mobilize £500M for defense scaleups",
+          "body": "Tickets of £10M to £250M for defense, security and dual-use scaleups; Bridgepoint's European Security and Defence fund starts raising in early 2027 (Nov 30).",
+          "url": "https://tech.eu/2026/11/30/uk-ministry-of-defence-and-bridgepoint-unlock-ps500m-in-private-capital-to-close-defence-scaleup-funding-gap/",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "Invest in Women Taskforce adds £140M",
+          "body": "From the British Business Bank and Northern Gritstone, taking the pool to £775M; women-founded companies got 9.2% of UK equity deals but just 1.1% of the value in the first nine months of 2026 (Nov 30).",
+          "url": "https://tech.eu/2026/11/30/invest-in-women-taskforce-raises-ps140m-in-new-funding-amid-investment-drought-in-uk-women-founded-startups/",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "Denmark's EIFO commits €34.2M to deeptech; Nesprit launches a second CEE climate fund",
+          "body": "More public and specialist money for lab-to-market and climate tech in the Nordics and CEE (Nov 30).",
+          "url": "https://tech.eu/2026/11/30/denmarks-eifo-commits-eur342m-to-help-deeptech-startups-bridge-the-lab-to-market-gap/",
+          "source": "Tech.eu"
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "Anthropic and OpenAI call for pacing frontier AI",
+          "body": "Dario Amodei says Anthropic will delay pre-training its next model by at least six weeks, and OpenAI proposed evolving limits on superintelligence (Nov 30 to Dec 1). Why it matters: a slower frontier cadence shifts value toward the application and workflow layer where European B2B startups compete.",
+          "url": "https://www.insurancejournal.com/news/national/2026/12/01/893999.htm",
+          "source": "Insurance Journal / Bloomberg"
+        },
+        {
+          "title": "Cursor becomes Grok Build",
+          "body": "SpaceX merges Cursor and Grok's coding products under one brand (reported Nov 30). Why it matters: the AI coding market is consolidating around model owners, raising the bar for independent coding tools and favoring model-agnostic orchestration layers.",
+          "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4",
+          "source": "AI Daily Digest"
+        },
+        {
+          "title": "EU AI Act: Article 50(2) marking deadline lands Dec 2",
+          "body": "Generative AI systems already on the market must mark their outputs in a machine-readable way. Why it matters: concrete compliance work for every European gen AI vendor, and demand for watermarking and provenance tooling.",
+          "url": "https://artificialintelligenceact.eu/article/50/",
+          "source": "EU AI Act"
+        },
+        {
+          "title": "Nvidia to require GPU location checks for non-US neoclouds",
+          "body": "Non-US cloud providers will have to verify GPU identity and location via Nvidia's Fleet Intelligence tool. Why it matters: export-control compliance becomes a software layer and adds friction for European sovereign AI clouds.",
+          "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4",
+          "source": "AI Daily Digest"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "Software: Europe's 10 most-funded companies in H1 2026",
+          "body": "Tech.eu's ranking of where software capital concentrated this year; a useful map of the European scale-up tier.",
+          "url": "https://tech.eu/2026/11/19/software-europes-10-most-funded-companies-in-h1-2026",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "The Week's 10 Biggest Funding Rounds: Physical AI and predictions lead",
+          "body": "Crunchbase's weekly roundup, handy context for the physical AI signal above.",
+          "url": "https://news.crunchbase.com/venture/biggest-rounds-startups-physical-ai-predictions-robotics-rebuild/",
+          "source": "Crunchbase News"
+        }
+      ]
+    },
+    {
+      "key": "hiring",
+      "title": "They raised, they'll hire",
+      "intro": "Recently funded European startups with open business roles. Roles checked on Dec 1.",
+      "items": [
+        {
+          "title": "Reonic",
+          "amount": "€40M+",
+          "stage": "Series B",
+          "country": "Germany (Berlin), also São Paulo",
+          "body": "AI operating system for solar and heat pump installers; raised €40M+ led by Lazard Elaia Capital on Dec 1.",
+          "roles": "GTM Academy (Berlin), Sales Development Representative Germany (Berlin), Go-to-Market AI & Data Intern, Product Specialist France (Berlin), Product Specialist DACH, Growth & Account Manager DACH (Berlin), Founders Associate Marketing (Berlin), Performance Marketing Specialist (Berlin), Account Executive UK (Berlin), Account Executive Netherlands, Venture Development Intern (Berlin), Customer Success Manager Spanish-speaking markets (São Paulo)",
+          "careers": "https://builtin.com/company/reonic/jobs",
+          "url": "https://tech.eu/2026/12/01/ai-operating-system-for-installers-reonic-raises-40m/",
+          "source": "Tech.eu",
+          "announced": "2026-12-01"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Reonic raises €40M for its AI operating system for installers",
+      "url": "https://tech.eu/2026/12/01/ai-operating-system-for-installers-reonic-raises-40m/"
+    },
+    {
+      "title": "Newtwen secures €7.5M for its Twin Fabrica platform",
+      "url": "https://tech.eu/2026/12/01/newtwen-secures-eur75m-to-expand-its-twin-fabrica-platform-for-embedded-physical-ai/"
+    },
+    {
+      "title": "Now Vision secures €2M pre-seed",
+      "url": "https://tech.eu/2026/11/30/now-vision-secures-eur2m-in-pre-seed-funding-for-ai-powered-construction-site-monitoring/"
+    },
+    {
+      "title": "Riverlane secures $140M Series D",
+      "url": "https://tech.eu/2026/11/30/riverlane-secures-140m-series-d-to-scale-its-quantum-error-correction-technology/"
+    },
+    {
+      "title": "Quantum: Quandela raises €130M to change scale (Maddyness)",
+      "url": "https://www.maddyness.com/2026/12/01/quantique-quandela-leve-130-millions-deuros-pour-changer-de-dimension/"
+    },
+    {
+      "title": "Startup funding news, Nov 30, 2026",
+      "url": "https://techstartups.com/2026/11/30/startup-funding-news-today-november-30-2026-astrobase-allink-biotherapeutics-ripik-ai-ziina-more/"
+    },
+    {
+      "title": "Reonic jobs (Built In)",
+      "url": "https://builtin.com/company/reonic/jobs"
+    }
+  ]
+}

@@ -1,6 +1,43 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "companies": [
+  {
+   "name": "Reonic",
+   "website": "https://reonic.com/",
+   "what": "AI operating system for solar, heat pump and EV charger installers",
+   "amount": "€40M+",
+   "stage": "Series B",
+   "date": "Dec 2026",
+   "sector": "B2B software",
+   "country": "Germany (Berlin)",
+   "careers": "https://builtin.com/company/reonic/jobs",
+   "verified": true,
+   "roles": "Sales Development Representative Germany, Account Executive UK, Account Executive Netherlands, Growth & Account Manager DACH, Product Specialist France, Founders Associate Marketing, Performance Marketing Specialist, Go-to-Market AI & Data Intern, Venture Development Intern"
+  },
+  {
+   "name": "Miyon",
+   "website": "https://www.miyon.ai/",
+   "what": "White-label voice, chat and WhatsApp AI agents for telcos, MSPs and software brands",
+   "amount": "Not disclosed",
+   "stage": "Seed",
+   "date": "Nov 2026",
+   "sector": "B2B software",
+   "country": "Liechtenstein (Schaan)",
+   "careers": "https://www.linkedin.com/company/miyon-ai/jobs/",
+   "verified": false
+  },
+  {
+   "name": "Qualia",
+   "website": "https://www.qualiastudios.dev/",
+   "what": "Tooling to deploy foundation models on robots (embodied AI)",
+   "amount": "$5.8M (≈ €5M)",
+   "stage": "Seed",
+   "date": "Nov 2026",
+   "sector": "B2B software",
+   "country": "Denmark (Copenhagen)",
+   "careers": "https://www.linkedin.com/company/qualia-studios/jobs/",
+   "verified": false
+  },
   {
    "name": "VirtualBrain",
    "website": "https://www.getvirtualbrain.com/",
