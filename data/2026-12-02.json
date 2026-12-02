@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-02",
+  "headline": "Thermosphr (Paris and Berlin) raises a €9M Series A led by Noria for an AI autopilot that cuts building energy use, while in the US Eon raises $250M at $7B to turn backups into AI-ready data and Vuon raises $10M to police what agents can query.",
+  "summary": "A thin European window: one clean Series A in building energy software (Thermosphr) and a handful of seed rounds in fraud forensics, AI training and app building. The US story is the data and control layer for agents (Eon, Vuon, Kernel), and Planet A and Porsche Ventures add fresh early-stage capital in Europe.",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "items": [
+        {
+          "title": "Agents need a data and control layer, and it is getting priced",
+          "body": "Eon raised $250M at a $7B valuation (Dec 1, up from $4B a year ago) to turn backup data into AI-ready context; Vuon raised a $10M seed (Dec 1) to check agent data requests against approved business definitions; Kernel raised $60M at $600M (reported Nov 30) for browsers that agents use to act on websites. This follows Alike and Hoplite ($5.5M each, Nov 23 and Nov 30) on coding-agent orchestration. Worth digging: European semantic-layer, data-governance and agent-permissioning startups selling to regulated enterprises, where sovereignty is an extra argument."
+        },
+        {
+          "title": "Building energy software joins the SMB-trades wave",
+          "body": "Thermosphr raised €9M (Dec 2) for an AI autopilot running HVAC in 100+ commercial buildings with a guaranteed ~30% saving; the day before, Reonic raised €40M+ (Dec 1) for installer software, and Now Vision €2M (Nov 30) for construction progress reporting. Worth digging: software that turns energy-transition regulation into recurring revenue (French tertiary-sector decree reporting, German building energy law, ESG data for property funds)."
+        },
+        {
+          "title": "Physical AI gets a financing and compliance layer",
+          "body": "Cenotian raised a $48M pre-seed of equity and debt led by Plural (Dec 1, Ireland) to underwrite and fund factory robot deployments, bundling Yada, a machinery compliance and security product; TerraFirma raised $290M at $2.9B (Dec 1) for autonomous construction crews. Worth digging: B2B software that de-risks automation projects (performance verification, machinery cybersecurity, CE and Machinery Regulation compliance), a lighter-capex way into the physical AI theme."
+        },
+        {
+          "title": "Document fraud forensics keeps raising",
+          "body": "Veridox (Manchester) raised a $6.5M seed led by PXN Ventures (Dec 1) for AI forensic analysis of documents and images in insurance claims, after a run of AI fraud and compliance rounds in regulated industries in late November. Worth digging: document and identity forensics for lenders, insurers and public procurement in France and DACH, where generative AI is inflating fake invoices and claims."
+        }
+      ]
+    },
+    {
+      "key": "eu",
+      "title": "Europe rounds",
+      "intro": "Thin window (Dec 1 9am to Dec 2 morning): one Series A in France and a few small seed rounds; no new DACH or Benelux software round confirmed.",
+      "items": [
+        {
+          "title": "Thermosphr",
+          "amount": "€9M",
+          "stage": "Series A",
+          "country": "France (Paris), Germany (Berlin)",
+          "investors": "Noria (lead), Alpha Star and Kopa Ventures",
+          "body": "AI autopilot that plugs into building management systems and adjusts heating and ventilation every 10 minutes, with a guaranteed ~30% energy saving (IPMVP); ~30 clients including Unibail-Rodamco-Westfield and BNP Paribas, 100+ buildings; plans to double headcount to ~50 by end 2027. Link: echoes Reonic (Dec 1) on energy-transition software. Fit: European B2B software, Series A, digitizing a service industry (building operations) with recurring revenue.",
+          "fit": true,
+          "url": "https://maddyness.com/2026/12/02/thermosphr-leve-9-millions-deuros-pour-accelerer-le-pilotage-energetique-des-batiments-grace-a-lia",
+          "source": "Maddyness",
+          "announced": "2026-12-02"
+        },
+        {
+          "title": "Veridox",
+          "amount": "$6.5M (≈ €5.6M)",
+          "stage": "Seed",
+          "country": "UK (Manchester)",
+          "investors": "PXN Ventures (lead), Haatch, Outward VC and Seed X Liechtenstein",
+          "body": "AI forensic analysis of documents and images to detect fraud in insurance claims and investigations; ~10 staff, 4,000 files processed a day. Follows a £1M seed in Sep 2025. Fit: B2B SaaS in compliance and fraud, ticket compatible, but UK and still early.",
+          "fit": true,
+          "source": "Specter",
+          "announced": "2026-12-01"
+        },
+        {
+          "title": "Raison",
+          "amount": "€1.5M (plus a €500K loan)",
+          "stage": "Seed",
+          "country": "France",
+          "investors": "360 Capital and business angels",
+          "body": "Subscription AI training and adoption for companies: an assistant inside Teams, Slack and Google Workspace that coaches employees, plus in-house trainers. Fit: French B2B productivity, but small and part services; still very early.",
+          "url": "https://journaldunet.com/start-up/1559477-raison-leve-1-5-million-d-euros-pour-former-les-entreprises-a-l-ia",
+          "source": "Journal du Net",
+          "announced": "2026-12-02"
+        },
+        {
+          "title": "HyperDev AI",
+          "amount": "$1.5M (≈ €1.3M)",
+          "stage": "Seed",
+          "country": "UK (London)",
+          "investors": "Not disclosed",
+          "body": "Generates production-ready full-stack apps from natural-language prompts; $2.5M raised to date. Link: crowded vibe-coding category after Cursor's fold into Grok Build. Fit: weak, mixed B2B and B2C, very early.",
+          "source": "Specter",
+          "announced": "2026-12-01"
+        },
+        {
+          "title": "Kelo AI",
+          "amount": "$1.3M (≈ €1.1M)",
+          "stage": "Seed",
+          "country": "Spain (Madrid)",
+          "investors": "Not disclosed",
+          "body": "Software to grow, operate and unlock liquidity on residential rental portfolios for institutional investors, including rent-to-own. Fit: weak, proptech outside core regions and pre-traction.",
+          "source": "Specter",
+          "announced": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "key": "us",
+      "title": "Big US rounds",
+      "intro": "Money is flowing to the plumbing that lets agents use enterprise data safely: backup data repackaged as AI context (Eon, $7B), guardrails on agent queries (Vuon) and outcome-priced security agents (Rival). Expect European copycats in data governance and agent security within 6 to 12 months.",
+      "items": [
+        {
+          "title": "TerraFirma",
+          "amount": "$290M",
+          "stage": "Series B",
+          "country": "US (Austin)",
+          "investors": "Felicis (lead)",
+          "body": "Autonomous construction: robotic crews remotely operating retrofitted heavy machinery; valued at $2.9B.",
+          "url": "https://www.thecodew.com/2026/12/startup-funding-watch-december-2.html",
+          "source": "The CODEW",
+          "announced": "2026-12-01"
+        },
+        {
+          "title": "Eon",
+          "amount": "$250M",
+          "stage": "Series E",
+          "country": "US",
+          "investors": "Georgian (lead), Sequoia, Lightspeed, Greenoaks and Elad Gil",
+          "body": "Cloud backup and recovery that turns enterprise data into AI-ready context; valuation up from $4B to $7B in about a year.",
+          "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+          "source": "TechCrunch",
+          "announced": "2026-12-01"
+        },
+        {
+          "title": "Vuon",
+          "amount": "$10M",
+          "stage": "Seed",
+          "country": "US (San Francisco)",
+          "investors": "Nat Friedman and Daniel Gross (leads), Shine Capital and Twine Ventures",
+          "body": "Checks AI agents' data requests against approved business definitions before they hit enterprise data systems.",
+          "url": "https://techstartups.com/2026/12/01/startup-funding-news-today-december-1-2026-kepler-quandela-new-lantern-vuon-more/",
+          "source": "Tech Startups",
+          "announced": "2026-12-01"
+        },
+        {
+          "title": "Rival Security",
+          "amount": "$10M",
+          "stage": "Seed",
+          "country": "US (Boston), Israel (Tel Aviv)",
+          "investors": "CRV (lead), Maple Capital, Guillermo Rauch and Squared Circle Ventures",
+          "body": "AI agents that run security workflows and charge only for tasks that meet agreed success criteria (outcome-based pricing).",
+          "url": "https://techstartups.com/2026/12/01/startup-funding-news-today-december-1-2026-kepler-quandela-new-lantern-vuon-more/",
+          "source": "Tech Startups",
+          "announced": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "items": [
+        {
+          "title": "Planet A closes a €200M Fund II and widens beyond climate",
+          "body": "The Berlin seed fund (first fund €160M) now backs \"foundational technologies\" across Europe, about 30 deals, defense excluded (Dec 1). A new early-stage co-investor for industrial and energy software.",
+          "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Porsche Ventures spins out with a €150M Fund II",
+          "body": "Porsche moves its CVC into an independent firm; oversubscribed first close, with institutions and family offices providing most of the capital and Porsche AG as anchor. Focus: early-stage industrial tech, energy transition and mobility in Europe and the US (Dec 1).",
+          "url": "https://thenextweb.com/news/porsche-ventures-fund-150m-deep-tech-independent",
+          "source": "The Next Web"
+        },
+        {
+          "title": "Cenotian: a $48M pre-seed to finance factory robots",
+          "body": "Founded in April 2026 by the Foundamental co-founders, Cenotian raised $48M of equity and debt led by Plural (Dec 1) to underwrite and fund robot deployments in Europe and the US: a sign that robotics-as-a-service financing is becoming its own asset class.",
+          "url": "https://tech.eu/2026/12/01/cenotian-raises-48m-to-make-industrial-robotics-a-new-asset-class-and-power-the-west-s-industrial-automation-ambitions/",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "MWM: $150M private equity round in Paris",
+          "body": "The French mobile app publisher closed one of the largest French tech financings of 2026 (Dec 1), a reminder that profitable consumer software can still draw large growth checks.",
+          "url": "https://decideurs-magazine.com/digital-marketing/65830-mwm-signe-l-une-des-plus-importantes-levees-de-la-french-tech-en-2026.html",
+          "source": "Décideurs Magazine"
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "Anthropic delays its next frontier model and calls for laws to pace AI",
+          "body": "Pretraining slips at least six weeks to January to harden weight security and alignment; Dario Amodei's essay proposes limits on AI speeding up its own successors, and shares rose (Nov 30). Why it matters: release cadence at the frontier may slow, giving application-layer startups a steadier base to build on.",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Amazon launches Quick Docs, Sheets and Slides with built-in agents",
+          "body": "Docs enters preview in December, Sheets and Slides in January 2027, with agents working directly inside files. Why it matters: hyperscalers are moving into the office suite, pressuring point AI tools for documents and reporting.",
+          "url": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
+          "source": "The Decoder"
+        },
+        {
+          "title": "Nvidia requires location-tracking software for non-US AI clouds",
+          "body": "New security and compliance hires, and monitoring software that can help regulators verify where GPUs sit (Nov 30). Why it matters: export compliance becomes a software layer for European neoclouds and sovereign AI projects.",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Mistral releases an open-weight multimodal embedding model",
+          "body": "A 1.2B-parameter model mapping images, video and multilingual text into one vector space, which Mistral says beats open models up to 4B on retrieval. Why it matters: cheaper multimodal search and RAG on sovereign infrastructure for European enterprises.",
+          "url": "https://x.com/MistralAI/status/2127405079850271079",
+          "source": "Mistral AI on X"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "Anthropic delays its next model as Amodei calls for laws to slow the frontier",
+          "body": "The clearest read on the \"pace the frontier\" debate and what it could mean for model roadmaps in 2027.",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Sovereign technologies: what opportunities does the sector's rise open for startups and savers?",
+          "body": "Maddyness on how the sovereignty push (defense, cloud, AI) is reshaping French startup financing (Dec 1).",
+          "url": "https://www.maddyness.com/2026/12/01/technologies-souveraines-startups-epargnants/",
+          "source": "Maddyness"
+        }
+      ]
+    },
+    {
+      "key": "hiring",
+      "title": "They raised, they'll hire",
+      "intro": "Recently funded European startups with open business roles. Roles checked on Dec 2.",
+      "items": [
+        {
+          "title": "Thermosphr",
+          "amount": "€9M",
+          "stage": "Series A",
+          "country": "France (Paris), Germany (Berlin)",
+          "body": "AI autopilot that cuts energy use in commercial buildings; raised €9M on Dec 2 and plans to double its team to ~50, including sales and operations.",
+          "roles": "Operational Excellence Project Manager (Paris)",
+          "careers": "https://www.welcometothejungle.com/fr/companies/thermosphr/jobs",
+          "url": "https://maddyness.com/2026/12/02/thermosphr-leve-9-millions-deuros-pour-accelerer-le-pilotage-energetique-des-batiments-grace-a-lia",
+          "source": "Maddyness",
+          "announced": "2026-12-02"
+        },
+        {
+          "title": "Playbook",
+          "amount": "€8M",
+          "stage": "Seed",
+          "country": "Germany (Berlin, Munich)",
+          "body": "Software that automates SOPs and work instructions for regulatory compliance in life sciences; raised €8M led by Heal Capital on Nov 23.",
+          "roles": "Commercial Enterprise Account Executive (Munich, hybrid), Marketing Brand & Field Marketing Lead (Munich, hybrid)",
+          "careers": "https://careers.playbk.io/",
+          "url": "https://www.startbase.com/news/playbook-erhaelt-8-millionen-euro-fuer-ki-infrastruktur-in-regulierten-branchen",
+          "source": "Startbase",
+          "announced": "2026-11-23"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Thermosphr raises €9M to scale AI-driven building energy management (Maddyness)",
+      "url": "https://maddyness.com/2026/12/02/thermosphr-leve-9-millions-deuros-pour-accelerer-le-pilotage-energetique-des-batiments-grace-a-lia"
+    },
+    {
+      "title": "Noria backs Thermosphr's €9M round (Tech Funding News)",
+      "url": "https://techfundingnews.com/thermosphr-raises-9m-building-energy-autopilot/"
+    },
+    {
+      "title": "Raison raises €1.5M to train companies on AI (Journal du Net)",
+      "url": "https://journaldunet.com/start-up/1559477-raison-leve-1-5-million-d-euros-pour-former-les-entreprises-a-l-ia"
+    },
+    {
+      "title": "AI data startup Eon raises $250M at $7B valuation (TechCrunch)",
+      "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/"
+    },
+    {
+      "title": "Startup funding news today, December 1, 2026 (Tech Startups)",
+      "url": "https://techstartups.com/2026/12/01/startup-funding-news-today-december-1-2026-kepler-quandela-new-lantern-vuon-more/"
+    },
+    {
+      "title": "Startup Funding Watch, December 2 (The CODEW)",
+      "url": "https://www.thecodew.com/2026/12/startup-funding-watch-december-2.html"
+    },
+    {
+      "title": "Cenotian raises $48M (Tech.eu)",
+      "url": "https://tech.eu/2026/12/01/cenotian-raises-48m-to-make-industrial-robotics-a-new-asset-class-and-power-the-west-s-industrial-automation-ambitions/"
+    },
+    {
+      "title": "Planet A looks beyond climate tech with new $215M fund (TechCrunch)",
+      "url": "https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/"
+    },
+    {
+      "title": "Porsche Ventures launches €150M fund and goes independent (The Next Web)",
+      "url": "https://thenextweb.com/news/porsche-ventures-fund-150m-deep-tech-independent"
+    },
+    {
+      "title": "MWM signs one of the largest French Tech raises of 2026 (Décideurs Magazine)",
+      "url": "https://decideurs-magazine.com/digital-marketing/65830-mwm-signe-l-une-des-plus-importantes-levees-de-la-french-tech-en-2026.html"
+    },
+    {
+      "title": "Everything that happened in AI today, December 1 (The Neuron)",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/"
+    },
+    {
+      "title": "Playbook careers",
+      "url": "https://careers.playbk.io/"
+    }
+  ]
+}

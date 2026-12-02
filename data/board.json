@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "companies": [
+  {
+   "name": "Thermosphr",
+   "website": "https://www.thermosphr.com",
+   "what": "AI autopilot that cuts energy use in commercial buildings",
+   "amount": "€9M",
+   "stage": "Series A",
+   "date": "Dec 2026",
+   "sector": "B2B software",
+   "country": "France (Paris)",
+   "careers": "https://www.welcometothejungle.com/fr/companies/thermosphr/jobs",
+   "verified": true,
+   "roles": "Operational Excellence Project Manager (Paris)"
+  },
+  {
+   "name": "Veridox",
+   "website": "https://www.veridox.ai/",
+   "what": "AI forensic document and image analysis to detect insurance fraud",
+   "amount": "$6.5M",
+   "stage": "Seed",
+   "date": "Dec 2026",
+   "sector": "B2B software",
+   "country": "UK (Manchester)",
+   "careers": "https://www.linkedin.com/company/veridox-ai/jobs/",
+   "verified": false
+  },
+  {
+   "name": "HyperDev AI",
+   "website": "https://www.hyperdev.com/",
+   "what": "Generates production-ready full-stack apps from natural-language prompts",
+   "amount": "$1.5M",
+   "stage": "Seed",
+   "date": "Dec 2026",
+   "sector": "AI",
+   "country": "UK (London)",
+   "careers": "https://www.linkedin.com/company/hyperdev-ai/jobs/",
+   "verified": false
+  },
   {
    "name": "Reonic",
    "website": "https://reonic.com/",
@@ -550,9 +587,9 @@
    "date": "Nov 2026",
    "sector": "B2B software",
    "country": "Germany (Berlin)",
-   "careers": "https://www.playbk.io/careers",
+   "careers": "https://careers.playbk.io/",
    "verified": true,
-   "roles": "Founding Enterprise Account Executive, Brand & Field Marketing Lead, Implementation Manager"
+   "roles": "Commercial Enterprise Account Executive (Munich), Marketing Brand & Field Marketing Lead (Munich)"
   }
  ]
 }
