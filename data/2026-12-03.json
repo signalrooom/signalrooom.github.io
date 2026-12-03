@@ -1,0 +1,293 @@
+{
+  "date": "2026-12-03",
+  "headline": "Aikido (Ghent) raises a pre-emptive $370M Series C at $4B to let AI agents ship security fixes, while Berlin's Re-Twin Energy (€4.5M, EnBW) and Eindhoven's InSpace (€7.5M) lead a thin day of in-thesis rounds and Jeff Dean's Discovery Loop closes a record $1.2B seed.",
+  "summary": "Agent security and agent orchestration dominate the week on both sides of the Atlantic; in Europe, energy software adds a third round in two days. French Tech week 48 came in at just €11.2M (Les Pépites Tech).",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "items": [
+        {
+          "title": "Agent security gets a $4B price tag in Europe",
+          "body": "Aikido (Ghent) raises a pre-emptive $370M Series C at $4B on Dec 3, four times its January valuation, pitching AI agents that find, patch and ship security fixes. The same week, Mint Security raised $27M (Dec 1) to monitor and control enterprise AI agents, and Vuon raised $10M (Dec 2) to police what agents can query. Worth digging: European Seed and Series A teams in AI-native AppSec, agent identity and auto-remediation, where Aikido's step-up sets a clear exit and pricing benchmark."
+        },
+        {
+          "title": "Agent orchestration moves from the US to Copenhagen",
+          "body": "Kernel raised $60M at $600M (Dec 1) for cloud browsers that agents run in; on Dec 2 Copenhagen's Agentwork raised a $4.5M pre-seed to coordinate agents across business tools with human sign-off, and London's Devotion AI Labs came out of stealth with models that learn a firm's undocumented workflows. This follows Hoplite ($5.5M, Nov 23) and Alike ($5.5M, Dec 1). Worth digging: who owns the human-in-the-loop and audit layer for agents in mid-market European companies, and which vertical workflow tools get there first."
+        },
+        {
+          "title": "Energy software: from buildings and installers to battery finance",
+          "body": "Re-Twin Energy (Berlin) raised €4.5M led by EnBW New Ventures on Dec 2 for digital twins that forecast battery storage revenue, already used by German regional banks to finance 50+ MW. It lands a day after Reonic's €40M+ (Dec 1) and the same day as Thermosphr's €9M (Dec 2). Worth digging: software that underwrites and operates flexibility assets (storage, heat pumps, EV fleets) for banks, utilities and developers."
+        }
+      ]
+    },
+    {
+      "key": "eu",
+      "title": "Europe rounds",
+      "intro": "Six European software rounds in the window, ranked by fit, led by Aikido's mega round in Ghent.",
+      "items": [
+        {
+          "title": "Re-Twin Energy",
+          "amount": "€4.5M",
+          "stage": "Seed",
+          "country": "Germany (Berlin)",
+          "investors": "EnBW New Ventures (lead), Green Generation Fund, GF BRYCK Ventures, BMH (TF H IV) and Ventic Ventures",
+          "body": "AI digital twins of battery storage projects that produce site-specific revenue forecasts for developers, investors and banks; 2,000+ projects simulated in five countries, 17 staff and a “Headcount Momentum” flag in Specter. Link: echoes Thermosphr (Dec 2) and Reonic (Dec 1). Fit: DACH B2B SaaS digitizing energy finance, Seed with a corporate VC lead.",
+          "fit": true,
+          "url": "https://tech.eu/2026/12/02/re-twin-energy-raises-eur45m-to-scale-its-flight-simulator-for-battery-storage/",
+          "source": "Tech.eu",
+          "announced": "2026-12-02"
+        },
+        {
+          "title": "InSpace",
+          "amount": "€7.5M",
+          "stage": "Growth",
+          "country": "Netherlands (Eindhoven)",
+          "investors": "ALLSAFE Group and Rabobank (co-leads)",
+          "body": "Nova, an AI platform that makes businesses visible in Google and in AI answer engines (ChatGPT, Gemini, Perplexity), plus Aura for social. Fit: European B2B SaaS on the AI-search visibility theme, mid-size ticket; open question on how defensible GEO tooling is versus agencies and incumbents.",
+          "fit": true,
+          "url": "https://www.globenewswire.com/news-release/2026/12/03/3414489/0/en/tech-company-inspace-raises-7-5-million-in-growth-capital.html",
+          "source": "GlobeNewswire",
+          "announced": "2026-12-03"
+        },
+        {
+          "title": "Initiativ",
+          "amount": "€4M",
+          "stage": "Seed",
+          "country": "France (Paris)",
+          "investors": "ISAI and Vireo Ventures (co-leads), Kima Ventures, the Peugeot family office, U-Investors and Holmarcom",
+          "body": "AI-based exchange where industrial companies trade EU carbon allowances, later energy and compute; 80+ institutions interested, still awaiting French regulatory approval. Fit: French B2B backed by ISAI, but a regulated marketplace that has not launched yet.",
+          "url": "https://tech.eu/2026/12/02/french-eu-carbon-trading-fintech-initiativ-raises-eur4m",
+          "source": "Tech.eu",
+          "announced": "2026-12-02"
+        },
+        {
+          "title": "Agentwork",
+          "amount": "$4.5M (≈ €3.8M)",
+          "stage": "Pre-seed",
+          "country": "Denmark (Copenhagen)",
+          "investors": "Eight investors (not named in public sources)",
+          "body": "Coordinates AI agents to automate cross-tool workflows with human oversight; founded 2025, six people. Link: same orchestration layer as Kernel (Dec 1) and Hoplite (Nov 23). Fit: applied AI for productivity, still pre-seed; one to track.",
+          "source": "Specter",
+          "announced": "2026-12-02"
+        },
+        {
+          "title": "Aikido Security",
+          "amount": "$370M (≈ €317M)",
+          "stage": "Series C",
+          "country": "Belgium (Ghent)",
+          "investors": "PSG Equity (lead), ADIA, Headline, Macquarie Capital and Teachers' Venture Growth",
+          "body": "AI-native security platform covering code, cloud, runtime and endpoints, whose agents verify threats and ship fixes; 200,000+ teams, revenue up 5x since its Series B 10 months ago, valuation $4B, headcount to go from 400 to 700+ in 2027. Fit: European B2B cybersecurity at late stage; read it as a benchmark for the category.",
+          "url": "https://www.helpnetsecurity.com/2026/12/03/aikido-security-370-million-funding/",
+          "source": "Help Net Security",
+          "announced": "2026-12-03"
+        },
+        {
+          "title": "Zero Industries",
+          "amount": "$3.5M (≈ €3M)",
+          "stage": "Seed",
+          "country": "France (Toulouse)",
+          "investors": "Not disclosed",
+          "body": "AI navigation software for drones in GPS-denied environments, licensed to defense and aerospace players. Fit: software-led but defense and deeptech rather than core B2B software.",
+          "source": "Specter",
+          "announced": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "key": "us",
+      "title": "Big US rounds",
+      "intro": "Few mega software rounds since yesterday morning, but they point the same way: AI that runs research itself (Discovery Loop's record $1.2B seed) and AI that replaces human research workflows inside companies (Outset). Expect European customer-research and science-automation teams to pitch the same story.",
+      "items": [
+        {
+          "title": "Discovery Loop",
+          "amount": "$1.2B (≈ €1.03B)",
+          "stage": "Seed",
+          "country": "US",
+          "investors": "Radical Ventures and Khosla Ventures (co-leads), Lightspeed, Kleiner Perkins, Doerr Capital, Alphabet and 200+ angels",
+          "body": "Jeff Dean's public benefit corporation using AI to run scientific experiments, with its own infra stack. One of the largest seed rounds ever.",
+          "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+          "source": "TechCrunch",
+          "announced": "2026-12-02"
+        },
+        {
+          "title": "Outset",
+          "amount": "$80M (≈ €69M)",
+          "stage": "Series C",
+          "country": "US (San Francisco)",
+          "investors": "Scale Venture Partners (lead), Dropbox, Figma, HubSpot Ventures, Y Combinator, 8VC and Radical Ventures",
+          "body": "AI-moderated interviews, usability tests and surveys, plus digital twins of research participants; $131M raised in total. Link: same theme as LATO and noah (Nov 19) in Europe.",
+          "url": "https://www.prnewswire.com/news-releases/outset-raises-80-million-series-c-to-bring-customer-understanding-into-every-decision-302954622.html",
+          "source": "PR Newswire",
+          "announced": "2026-12-02"
+        },
+        {
+          "title": "GovAI",
+          "amount": "$18M (≈ €15M)",
+          "stage": "Series A",
+          "country": "US",
+          "investors": "Inovia Capital (lead on the $10M Series A)",
+          "body": "AI agents for local governments across North America (permits, citizen requests, back office).",
+          "url": "https://www.prnewswire.com/news-releases/govai-raises-18m-to-bring-ai-agents-to-local-governments-across-north-america-302954704.html",
+          "source": "PR Newswire",
+          "announced": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "items": [
+        {
+          "title": "Microsoft's M12 backs Model ML",
+          "body": "Strategic investment (amount undisclosed) on Dec 2 in London's Model ML, the $1.5B AI platform for bankers and consultants that runs on Azure, weeks after its $250M Series B co-led by General Atlantic and QED. Big Tech corporate VCs keep buying distribution into European vertical AI.",
+          "url": "https://tech.eu/2026/12/02/microsofts-m12-backs-ai-unicorn-model-ml-in-strategic-investment/",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "French Tech, week 48: €11.2M in five rounds (Les Pépites Tech)",
+          "body": "VirtualBrain (€4M Series A) led a thin week, with Elysia Bioscience (€2.7M), Pepina (€2.2M), Blumana (€1.2M) and Kosme (€1.1M); a sharp drop from €543M in week 47. Data rooom updated.",
+          "url": "https://lespepitestech.com/blog/2026/11/30/112-millions-deuros-leves-par-les-startups-francaises-semaine-48-2026",
+          "source": "Les Pépites Tech"
+        },
+        {
+          "title": "Aikido quadruples its valuation in 10 months",
+          "body": "Ghent's Aikido goes from $1B (Jan 14) to $4B (Dec 3) with PSG doubling down and ADIA joining, a rare pace for a European software company.",
+          "url": "https://www.helpnetsecurity.com/2026/12/03/aikido-security-370-million-funding/",
+          "source": "Help Net Security"
+        },
+        {
+          "title": "Devotion AI Labs launches in London",
+          "body": "Founded by Mark Girolami (ex Chief Scientist, Alan Turing Institute) and alumni of DeepMind, JPMorgan and Meta, it builds “conditioning models” that learn a company's workflows and cut token costs before prompts reach frontier models. Funding not disclosed.",
+          "url": "https://tech.eu/2026/12/02/devotion-ai-labs-emerges-from-stealth-to-rethink-enterprise-ai/",
+          "source": "Tech.eu"
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "Amazon ships Ergo, an open-weights model for coding and agents",
+          "body": "Released Dec 2 on Bedrock at 400+ tokens per second. Why it matters: cheaper, faster open models for agent workloads compress margins for application startups reselling frontier APIs and favor those with workflow lock-in.",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026/",
+          "source": "The Neuron"
+        },
+        {
+          "title": "Claude goes on-premises through AWS",
+          "body": "AWS now offers Anthropic's Claude inside customers' own data centers (TechCrunch, Dec 1). Why it matters: removes a key objection in regulated European industries and weakens the sovereignty pitch of some local model vendors.",
+          "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "OpenAI opens Dots, its always-on assistant, worldwide",
+          "body": "Available to Plus, Pro, Business and Enterprise users since Dec 2, including the UK. Why it matters: horizontal assistants keep moving into scheduling, inbox and task follow-up, the turf of many productivity startups.",
+          "url": "https://tech.eu/2026/12/02/openai-rolls-out-ai-assistant-dots-in-uk/",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "Agents still fail half of real research-code tasks",
+          "body": "Berkeley's FrontierCS 2 benchmark (Dec 2) asked agents to improve 48 published computer science implementations; the best setup passed 28. Why it matters: useful sanity check on “autonomous engineer” claims in pitch decks.",
+          "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+          "source": "Berkeley BAIR"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "Invest Like the Best: Gabe Stengel on building investing superintelligence",
+          "body": "Rogo's founder on AI for financial analysts, a good companion to Model ML's M12 deal and the race for the banker's desktop.",
+          "url": "https://open.spotify.com/episode/0nOViyyaD0hwjK9fRtEX7U",
+          "source": "Invest Like the Best"
+        },
+        {
+          "title": "FrontierCS 2: can agents improve real research code?",
+          "body": "Short, concrete read on where coding agents stand, with task-level results.",
+          "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+          "source": "Berkeley BAIR"
+        }
+      ]
+    },
+    {
+      "key": "hiring",
+      "title": "They raised, they'll hire",
+      "intro": "Recently funded European startups with open business roles. Roles checked on Dec 3.",
+      "items": [
+        {
+          "title": "Aikido Security",
+          "amount": "$370M (≈ €317M)",
+          "stage": "Series C",
+          "country": "Belgium (Ghent), offices in London and remote across Europe",
+          "body": "AI-native security platform for developers; raised a $370M Series C at $4B on Dec 3 and plans to grow from 400 to 700+ people in 2027.",
+          "roles": "Sales Manager SMB (Ghent), Account Executive AI Pentest (Ghent), Product Marketer Noon (Ghent), Marketing Operations Specialist (Ghent/Brussels), Solutions Engineer Pre-Sales (Ghent), Account Executive Enterprise France (remote), Account Executive London (London), Sales Manager Mid-Market (London)",
+          "careers": "https://aikidosecurity.recruitee.com/",
+          "url": "https://www.helpnetsecurity.com/2026/12/03/aikido-security-370-million-funding/",
+          "source": "Help Net Security",
+          "announced": "2026-12-03"
+        },
+        {
+          "title": "Pliant",
+          "amount": "€200M+ (debt)",
+          "stage": "Debt",
+          "country": "Germany (Berlin), offices in London and New York",
+          "body": "B2B card issuing and payments platform for companies and fintechs; secured over €200M in debt financing on Nov 24.",
+          "roles": "Business Development Manager DACH (Berlin), Sales Development Representative DACH (Berlin), Partner Success Manager (Berlin), Junior Finance Manager (Berlin), Credit Risk Manager LMM (Berlin, London), Business Development Manager UK (London)",
+          "careers": "https://jobs.ashbyhq.com/pliant",
+          "url": "https://tech.eu/2026/11/24/pliant-secures-over-eur200m-in-debt-financing-to-scale-european-payments-business/",
+          "source": "Tech.eu",
+          "announced": "2026-11-24"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aikido's $370 million raise backs a push to get security fixes into production faster (Help Net Security)",
+      "url": "https://www.helpnetsecurity.com/2026/12/03/aikido-security-370-million-funding/"
+    },
+    {
+      "title": "Re-Twin Energy raises €4.5M to scale its “flight simulator” for battery storage (Tech.eu)",
+      "url": "https://tech.eu/2026/12/02/re-twin-energy-raises-eur45m-to-scale-its-flight-simulator-for-battery-storage/"
+    },
+    {
+      "title": "Tech company InSpace raises €7.5 million in growth capital (GlobeNewswire)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/03/3414489/0/en/tech-company-inspace-raises-7-5-million-in-growth-capital.html"
+    },
+    {
+      "title": "French EU carbon trading fintech Initiativ raises €4M (Tech.eu)",
+      "url": "https://tech.eu/2026/12/02/french-eu-carbon-trading-fintech-initiativ-raises-eur4m"
+    },
+    {
+      "title": "Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed (TechCrunch)",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+    },
+    {
+      "title": "Outset raises $80 million Series C (PR Newswire)",
+      "url": "https://www.prnewswire.com/news-releases/outset-raises-80-million-series-c-to-bring-customer-understanding-into-every-decision-302954622.html"
+    },
+    {
+      "title": "Startup Funding News Today, December 2, 2026 (Tech Startups)",
+      "url": "https://techstartups.com/2026/12/02/startup-funding-news-today-december-2-2026-augment-captura-terrafirma-eon-refeyn-kernel-more/"
+    },
+    {
+      "title": "Microsoft's M12 backs AI unicorn Model ML (Tech.eu)",
+      "url": "https://tech.eu/2026/12/02/microsofts-m12-backs-ai-unicorn-model-ml-in-strategic-investment/"
+    },
+    {
+      "title": "€11.2M raised by French startups, week 48, 2026 (Les Pépites Tech)",
+      "url": "https://lespepitestech.com/blog/2026/11/30/112-millions-deuros-leves-par-les-startups-francaises-semaine-48-2026"
+    },
+    {
+      "title": "Everything that happened in AI today, December 3 (The Neuron)",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026/"
+    },
+    {
+      "title": "Pliant secures over €200M in debt financing (Tech.eu)",
+      "url": "https://tech.eu/2026/11/24/pliant-secures-over-eur200m-in-debt-financing-to-scale-european-payments-business/"
+    }
+  ]
+}

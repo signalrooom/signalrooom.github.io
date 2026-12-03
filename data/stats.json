@@ -1,19 +1,14 @@
 {
- "source": "Les Pépites Tech weekly recaps of French startup funding, 10 weeks (Sep 14 to Nov 22, 2026)",
- "period": "Sep 14 to Nov 22, 2026",
+ "source": "Les Pépites Tech weekly recaps of French startup funding, 10 weeks (Sep 21 to Nov 29, 2026)",
+ "period": "Sep 21 to Nov 29, 2026",
  "kpis": {
-  "total": 1794.5,
-  "deals": 110,
-  "median": 5.5,
+  "total": 1725.5,
+  "deals": 109,
+  "median": 5,
   "ai_share": 35,
   "weeks": 10
  },
  "weeks": [
-  {
-   "week": "Week of Sep 14",
-   "total": 80.2,
-   "deals": 6
-  },
   {
    "week": "Week of Sep 21",
    "total": 193.6,
@@ -58,12 +53,17 @@
    "week": "Week of Nov 16",
    "total": 543,
    "deals": 14
+  },
+  {
+   "week": "Week of Nov 23",
+   "total": 11.2,
+   "deals": 5
   }
  ],
  "stages": [
   {
    "label": "Pre-seed",
-   "value": 9
+   "value": 10
   },
   {
    "label": "Seed",
@@ -75,7 +75,7 @@
   },
   {
    "label": "Series B",
-   "value": 8
+   "value": 6
   },
   {
    "label": "Series C+",
@@ -90,7 +90,7 @@
   {
    "label": "AI & software",
    "deals": 38,
-   "amount": 470.7
+   "amount": 461.9
   },
   {
    "label": "Hardware & robotics",
@@ -99,8 +99,8 @@
   },
   {
    "label": "Health & bio",
-   "deals": 17,
-   "amount": 225.8
+   "deals": 19,
+   "amount": 229.6
   },
   {
    "label": "Climate & energy",
@@ -109,24 +109,24 @@
   },
   {
    "label": "Data & fintech",
-   "deals": 9,
-   "amount": 167.2
-  },
-  {
-   "label": "Cybersecurity",
-   "deals": 6,
-   "amount": 33.7
+   "deals": 8,
+   "amount": 117.7
   },
   {
    "label": "Consumer",
-   "deals": 5,
-   "amount": 23.4
+   "deals": 6,
+   "amount": 25.6
+  },
+  {
+   "label": "Cybersecurity",
+   "deals": 3,
+   "amount": 17.0
   }
  ],
  "investors": [
   {
    "label": "Bpifrance",
-   "value": 23
+   "value": 21
   },
   {
    "label": "Kima Ventures",
@@ -137,24 +137,16 @@
    "value": 4
   },
   {
+   "label": "Paris Business Angels",
+   "value": 4
+  },
+  {
    "label": "UI Investissement",
    "value": 4
   },
   {
-   "label": "Founders Future",
-   "value": 3
-  },
-  {
-   "label": "Frst",
-   "value": 3
-  },
-  {
-   "label": "Seedcamp",
-   "value": 3
-  },
-  {
-   "label": "Paris Business Angels",
-   "value": 3
+   "label": "Business Angels",
+   "value": 4
   },
   {
    "label": "Elaia",
@@ -162,6 +154,14 @@
   },
   {
    "label": "Global Founders Capital",
+   "value": 3
+  },
+  {
+   "label": "Ovni Capital",
+   "value": 3
+  },
+  {
+   "label": "Plug and Play Ventures",
    "value": 3
   }
  ],
@@ -192,11 +192,6 @@
    "stage": "Series B"
   },
   {
-   "label": "Kaiko",
-   "value": 49.5,
-   "stage": "Series B"
-  },
-  {
    "label": "Resilience Care",
    "value": 48,
    "stage": "Other"
@@ -205,6 +200,11 @@
    "label": "Wiremind",
    "value": 35,
    "stage": "Other"
+  },
+  {
+   "label": "Biolevate",
+   "value": 30,
+   "stage": "Series A"
   }
  ]
 }

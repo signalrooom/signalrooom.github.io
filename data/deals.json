@@ -1,1299 +1,1375 @@
 {
- "source": "Les Pépites Tech weekly recaps of French startup funding",
- "weeks": [
-  {
-   "start": "2026-09-14",
-   "total": 80.2
-  },
-  {
-   "start": "2026-09-21",
-   "total": 193.6
-  },
-  {
-   "start": "2026-09-28",
-   "total": 55
-  },
-  {
-   "start": "2026-10-05",
-   "total": 267.1
-  },
-  {
-   "start": "2026-10-12",
-   "total": 108.8
-  },
-  {
-   "start": "2026-10-19",
-   "total": 367.9
-  },
-  {
-   "start": "2026-10-26",
-   "total": 25.4
-  },
-  {
-   "start": "2026-11-02",
-   "total": 24.45
-  },
-  {
-   "start": "2026-11-09",
-   "total": 129
-  },
-  {
-   "start": "2026-11-16",
-   "total": 543
-  }
- ],
- "deals": [
-  {
-   "week": "2026-09-14",
-   "name": "Kaiko",
-   "amount": 49.5,
-   "stage": "Series B",
-   "sector": "Data & fintech",
-   "investors": [
-    "S&P Global",
-    "Alura Capital",
-    "Royal Bank of Canada",
-    "BNP Paribas",
-    "Bpifrance",
-    "Coinbase Ventures"
-   ]
-  },
-  {
-   "week": "2026-09-14",
-   "name": "Hackuity",
-   "amount": 13.5,
-   "stage": "Series B",
-   "sector": "Cybersecurity",
-   "investors": [
-    "Forgepoint Capital International",
-    "Bpifrance",
-    "Seventure Partners",
-    "Bright Pixel"
-   ]
-  },
-  {
-   "week": "2026-09-14",
-   "name": "Delos",
-   "amount": 10,
-   "stage": "Series A",
-   "sector": "AI & software",
-   "investors": [
-    "Bpifrance",
-    "C4 Ventures",
-    "Founders Future"
-   ]
-  },
-  {
-   "week": "2026-09-14",
-   "name": "Opio",
-   "amount": 4,
-   "stage": "Seed",
-   "sector": "AI & software",
-   "investors": [
-    "Frst",
-    "Seedcamp"
-   ]
-  },
-  {
-   "week": "2026-09-14",
-   "name": "AAIS",
-   "amount": 2.2,
-   "stage": "Seed",
-   "sector": "Cybersecurity",
-   "investors": [
-    "Generis Capital Partners"
-   ]
-  },
-  {
-   "week": "2026-09-14",
-   "name": "BlueSecure",
-   "amount": 1,
-   "stage": "Seed",
-   "sector": "Cybersecurity",
-   "investors": [
-    "Paris Business Angels"
-   ]
-  },
-  {
-   "week": "2026-09-21",
-   "name": "HighLife",
-   "amount": 90,
-   "stage": "Other",
-   "sector": "Hardware & robotics",
-   "investors": [
-    "Sofinnova Investments",
-    "Mérieux Equity Partners",
-    "Supernova Capital",
-    "BNP Paribas Développement",
-    "Capricorn Partners"
-   ]
-  },
-  {
-   "week": "2026-09-21",
-   "name": "Biolevate",
-   "amount": 30,
-   "stage": "Series A",
-   "sector": "Health & bio",
-   "investors": [
-    "Raise France",
-    "MSD Global Health Innovation Fund",
-    "Orange Ventures",
-    "EQT Ventures"
-   ]
-  },
-  {
-   "week": "2026-09-21",
-   "name": "Wealthcome",
-   "amount": 15,
-   "stage": "Series B",
-   "sector": "Data & fintech",
-   "investors": [
-    "Breega",
-    "BlackFin Capital Partners"
-   ]
-  },
-  {
-   "week": "2026-09-21",
-   "name": "Incepto Medical",
-   "amount": 14,
-   "stage": "Series C+",
-   "sector": "Health & bio",
-   "investors": [
-    "LBO France",
-    "Karista",
-    "Bpifrance"
-   ]
-  },
-  {
-   "week": "2026-09-21",
-   "name": "Kheops",
-   "amount": 12,
-   "stage": "Series A",
-   "sector": "AI & software",
-   "investors": [
-    "Odyssée Venture",
-    "Isai",
-    "Elaia"
-   ]
-  },
-  {
-   "week": "2026-09-21",
-   "name": "Zeliq",
-   "amount": 7,
-   "stage": "Seed",
-   "sector": "AI & software",
-   "investors": [
-    "Cleo Ventures",
-    "The Moon Venture",
-    "Ora Global"
-   ]
-  },
-  {
-   "week": "2026-09-21",
-   "name": "PRIMO",
-   "amount": 7,
-   "stage": "Series A",
-   "sector": "Hardware & robotics",
-   "investors": [
-    "Global Founders Capital",
-    "Headline"
-   ]
-  },
-  {
-   "week": "2026-09-21",
-   "name": "RelaiSanté",
-   "amount": 6,
-   "stage": "Seed",
-   "sector": "Health & bio",
-   "investors": [
-    "Ternel",
-    "Aquiti Gestion",
-    "Elaia",
-    "AFI Ventures"
-   ]
-  },
-  {
-   "week": "2026-09-21",
-   "name": "Lightspring",
-   "amount": 3.5,
-   "stage": "Seed",
-   "sector": "Hardware & robotics",
-   "investors": [
-    "Concept Ventures",
-    "Atlantic Bridge",
-    "Ovni Capital",
-    "Plug and Play Ventures"
-   ]
-  },
-  {
-   "week": "2026-09-21",
-   "name": "Reecall",
-   "amount": 3.5,
-   "stage": "Other",
-   "sector": "AI & software",
-   "investors": [
-    "Founders Future",
-    "Newfund",
-    "Kima Ventures"
-   ]
-  },
-  {
-   "week": "2026-09-21",
-   "name": "Iopole",
-   "amount": 3,
-   "stage": "Seed",
-   "sector": "Data & fintech",
-   "investors": [
-    "Irdi Capital Investissement",
-    "Sofilaro"
-   ]
-  },
-  {
-   "week": "2026-09-21",
-   "name": "AbTx",
-   "amount": 1.7,
-   "stage": "Seed",
-   "sector": "Health & bio",
-   "investors": [
-    "Covalab",
-    "Capital Cell",
-    "Calyseed"
-   ]
-  },
-  {
-   "week": "2026-09-21",
-   "name": "AlphaYoda",
-   "amount": 0.9,
-   "stage": "Pre-seed",
-   "sector": "Data & fintech",
-   "investors": []
-  },
-  {
-   "week": "2026-09-28",
-   "name": "Inbolt",
-   "amount": 11,
-   "stage": "Series B",
-   "sector": "Hardware & robotics",
-   "investors": [
-    "Bridges Climate Transition Partners",
-    "Shift4Good",
-    "BNP Paribas Développement",
-    "Ora Global"
-   ]
-  },
-  {
-   "week": "2026-09-28",
-   "name": "Rayon",
-   "amount": 10,
-   "stage": "Series A",
-   "sector": "AI & software",
-   "investors": [
-    "Partech"
-   ]
-  },
-  {
-   "week": "2026-09-28",
-   "name": "Amoéba",
-   "amount": 7.9,
-   "stage": "Other",
-   "sector": "Climate & energy",
-   "investors": []
-  },
-  {
-   "week": "2026-09-28",
-   "name": "Graneet",
-   "amount": 7,
-   "stage": "Series B",
-   "sector": "AI & software",
-   "investors": [
-    "Point Nine Capital",
-    "Foundamental"
-   ]
-  },
-  {
-   "week": "2026-09-28",
-   "name": "Marble",
-   "amount": 6.5,
-   "stage": "Series A",
-   "sector": "Climate & energy",
-   "investors": [
-    "Smartfin",
-    "Passion Capital",
-    "42Capital",
-    "Hexa"
-   ]
-  },
-  {
-   "week": "2026-09-28",
-   "name": "Shadow",
-   "amount": 2.5,
-   "stage": "Seed",
-   "sector": "Climate & energy",
-   "investors": [
-    "Impact Seed Ventures",
-    "Paris Business Angels"
-   ]
-  },
-  {
-   "week": "2026-09-28",
-   "name": "Revalue",
-   "amount": 2.2,
-   "stage": "Seed",
-   "sector": "Climate & energy",
-   "investors": [
-    "Asterion Ventures",
-    "Hoji Ventures",
-    "Kima Ventures"
-   ]
-  },
-  {
-   "week": "2026-09-28",
-   "name": "SoonGo",
-   "amount": 2.2,
-   "stage": "Seed",
-   "sector": "AI & software",
-   "investors": [
-    "Go Capital"
-   ]
-  },
-  {
-   "week": "2026-09-28",
-   "name": "Spash",
-   "amount": 2,
-   "stage": "Series A",
-   "sector": "Consumer",
-   "investors": []
-  },
-  {
-   "week": "2026-09-28",
-   "name": "Joe AI",
-   "amount": 2,
-   "stage": "Seed",
-   "sector": "AI & software",
-   "investors": [
-    "Plug and Play Ventures"
-   ]
-  },
-  {
-   "week": "2026-09-28",
-   "name": "C-Clerc",
-   "amount": 1.2,
-   "stage": "Seed",
-   "sector": "AI & software",
-   "investors": [
-    "Adnexus"
-   ]
-  },
-  {
-   "week": "2026-09-28",
-   "name": "LegiPilot",
-   "amount": 0.5,
-   "stage": "Seed",
-   "sector": "AI & software",
-   "investors": [
-    "Bpifrance"
-   ]
-  },
-  {
-   "week": "2026-10-05",
-   "name": "Spiko",
-   "amount": 80,
-   "stage": "Series B",
-   "sector": "Data & fintech",
-   "investors": [
-    "Flourish Ventures",
-    "EQNX",
-    "NEA",
-    "Speedinvest",
-    "Bpifrance",
-    "Index Ventures",
-    "Frst"
-   ]
-  },
-  {
-   "week": "2026-10-05",
-   "name": "Wiremind",
-   "amount": 35,
-   "stage": "Other",
-   "sector": "AI & software",
-   "investors": [
-    "IronWave",
-    "Seaya Andromeda",
-    "Bpifrance"
-   ]
-  },
-  {
-   "week": "2026-10-05",
-   "name": "Vates",
-   "amount": 30,
-   "stage": "Other",
-   "sector": "AI & software",
-   "investors": [
-    "Iris",
-    "Bpifrance"
-   ]
-  },
-  {
-   "week": "2026-10-05",
-   "name": "VoltR",
-   "amount": 22,
-   "stage": "Series A",
-   "sector": "Climate & energy",
-   "investors": [
-    "Bpifrance",
-    "Decathlon Pulse"
-   ]
-  },
-  {
-   "week": "2026-10-05",
-   "name": "WhiteLab Genomics",
-   "amount": 22,
-   "stage": "Series B",
-   "sector": "Health & bio",
-   "investors": [
-    "Omnes Capital",
-    "Debiopharm Innovation Fund"
-   ]
-  },
-  {
-   "week": "2026-10-05",
-   "name": "Vocca",
-   "amount": 17.9,
-   "stage": "Series A",
-   "sector": "Health & bio",
-   "investors": [
-    "Norrsken VC",
-    "Heal Capital",
-    "Speedinvest",
-    "firstminute Capital"
-   ]
-  },
-  {
-   "week": "2026-10-05",
-   "name": "Edonia",
-   "amount": 15,
-   "stage": "Series A",
-   "sector": "Consumer",
-   "investors": [
-    "SWEN Capital Partners",
-    "EIT Food",
-    "Asterion Ventures"
-   ]
-  },
-  {
-   "week": "2026-10-05",
-   "name": "Netsec",
-   "amount": 9,
-   "stage": "Other",
-   "sector": "Cybersecurity",
-   "investors": [
-    "Primo Capital",
-    "Partech"
-   ]
-  },
-  {
-   "week": "2026-10-05",
-   "name": "Cleavr",
-   "amount": 8,
-   "stage": "Seed",
-   "sector": "AI & software",
-   "investors": [
-    "Varsity",
-    "Kerala Ventures",
-    "Kima Ventures"
-   ]
-  },
-  {
-   "week": "2026-10-05",
-   "name": "AlloBrain",
-   "amount": 6.3,
-   "stage": "Seed",
-   "sector": "AI & software",
-   "investors": [
-    "Varsity"
-   ]
-  },
-  {
-   "week": "2026-10-05",
-   "name": "Verso",
-   "amount": 5.4,
-   "stage": "Seed",
-   "sector": "AI & software",
-   "investors": [
-    "Angular Ventures",
-    "100IN",
-    "Kima Ventures",
-    "Olympe Capital"
-   ]
-  },
-  {
-   "week": "2026-10-05",
-   "name": "Fleuret AI",
-   "amount": 4,
-   "stage": "Seed",
-   "sector": "Cybersecurity",
-   "investors": [
-    "Auriga Cyber Ventures",
-    "Wind Capital"
-   ]
-  },
-  {
-   "week": "2026-10-05",
-   "name": "Voltaback",
-   "amount": 2.8,
-   "stage": "Seed",
-   "sector": "AI & software",
-   "investors": [
-    "Serena"
-   ]
-  },
-  {
-   "week": "2026-10-05",
-   "name": "Vasco",
-   "amount": 1.7,
-   "stage": "Seed",
-   "sector": "Climate & energy",
-   "investors": [
-    "Aquiti Gestion",
-    "Makesense"
-   ]
-  },
-  {
-   "week": "2026-10-12",
-   "name": "Rivercell",
-   "amount": 22.5,
-   "stage": "Seed",
-   "sector": "Health & bio",
-   "investors": [
-    "HV Capital",
-    "HCVC",
-    "Alven",
-    "Bpifrance"
-   ]
-  },
-  {
-   "week": "2026-10-12",
-   "name": "Epyr",
-   "amount": 15,
-   "stage": "Series A",
-   "sector": "Climate & energy",
-   "investors": [
-    "Slate Ventures",
-    "Daphni",
-    "Ovni Capital",
-    "WEPA Ventures"
-   ]
-  },
-  {
-   "week": "2026-10-12",
-   "name": "HyLight",
-   "amount": 13,
-   "stage": "Series A",
-   "sector": "Hardware & robotics",
-   "investors": [
-    "Rubio Impact Ventures",
-    "DRW",
-    "Y Combinator",
-    "Ring Capital"
-   ]
-  },
-  {
-   "week": "2026-10-12",
-   "name": "Goodweek",
-   "amount": 10.7,
-   "stage": "Seed",
-   "sector": "AI & software",
-   "investors": [
-    "Adara Ventures",
-    "True Ventures",
-    "FJ Labs"
-   ]
-  },
-  {
-   "week": "2026-10-12",
-   "name": "Wavo",
-   "amount": 10,
-   "stage": "Other",
-   "sector": "Data & fintech",
-   "investors": [
-    "Eurazeo",
-    "Axeleo Capital",
-    "HUB612"
-   ]
-  },
-  {
-   "week": "2026-10-12",
-   "name": "Archeon Medical",
-   "amount": 7.5,
-   "stage": "Series A",
-   "sector": "Health & bio",
-   "investors": [
-    "Newfund",
-    "Eiffel Investment Group",
-    "UI Investissement"
-   ]
-  },
-  {
-   "week": "2026-10-12",
-   "name": "CarbonFarm",
-   "amount": 7,
-   "stage": "Series A",
-   "sector": "Climate & energy",
-   "investors": [
-    "Proparco",
-    "Serena",
-    "Makesense"
-   ]
-  },
-  {
-   "week": "2026-10-12",
-   "name": "Webyn",
-   "amount": 7,
-   "stage": "Seed",
-   "sector": "AI & software",
-   "investors": [
-    "Reflexion Capital",
-    "Tomcat Invest"
-   ]
-  },
-  {
-   "week": "2026-10-12",
-   "name": "Sintermat",
-   "amount": 6,
-   "stage": "Series B",
-   "sector": "Hardware & robotics",
-   "investors": [
-    "Supernova Invest",
-    "Bpifrance",
-    "Safran Corporate Ventures",
-    "UI Investissement"
-   ]
-  },
-  {
-   "week": "2026-10-12",
-   "name": "Bruxless",
-   "amount": 4,
-   "stage": "Other",
-   "sector": "Health & bio",
-   "investors": []
-  },
-  {
-   "week": "2026-10-12",
-   "name": "Koddex",
-   "amount": 3,
-   "stage": "Seed",
-   "sector": "AI & software",
-   "investors": [
-    "Breega",
-    "Exotec"
-   ]
-  },
-  {
-   "week": "2026-10-12",
-   "name": "H&B Materials",
-   "amount": 2.1,
-   "stage": "Pre-seed",
-   "sector": "Climate & energy",
-   "investors": [
-    "Bpifrance",
-    "Keenest"
-   ]
-  },
-  {
-   "week": "2026-10-12",
-   "name": "UZAI",
-   "amount": 1,
-   "stage": "Seed",
-   "sector": "AI & software",
-   "investors": [
-    "Paris Business Angels",
-    "HUB612"
-   ]
-  },
-  {
-   "week": "2026-10-12",
-   "name": "LeZèbre",
-   "amount": null,
-   "stage": "Seed",
-   "sector": "Data & fintech",
-   "investors": [
-    "Swiss Life France",
-    "Pro BTP"
-   ]
-  },
-  {
-   "week": "2026-10-19",
-   "name": "Pigment",
-   "amount": 222.5,
-   "stage": "Series C+",
-   "sector": "AI & software",
-   "investors": [
-    "EQT",
-    "Greenoaks",
-    "ICONIQ",
-    "IVP",
-    "Meritech",
-    "NVIDIA"
-   ]
-  },
-  {
-   "week": "2026-10-19",
-   "name": "Flying Whales",
-   "amount": 90,
-   "stage": "Series C+",
-   "sector": "Hardware & robotics",
-   "investors": [
-    "CMA CGM",
-    "Air Liquide",
-    "Bouygues"
-   ]
-  },
-  {
-   "week": "2026-10-19",
-   "name": "Elax Énergie",
-   "amount": 30,
-   "stage": "Series A",
-   "sector": "Climate & energy",
-   "investors": [
-    "Noria",
-    "Crédit Mutuel Impact"
-   ]
-  },
-  {
-   "week": "2026-10-19",
-   "name": "Bageera",
-   "amount": 10,
-   "stage": "Series A",
-   "sector": "Climate & energy",
-   "investors": [
-    "Varsity",
-    "Eurazeo",
-    "Frst",
-    "Banyan Ventures"
-   ]
-  },
-  {
-   "week": "2026-10-19",
-   "name": "Cardiawave",
-   "amount": 5,
-   "stage": "Other",
-   "sector": "Health & bio",
-   "investors": [
-    "UI Investissement",
-    "Capital Cell"
-   ]
-  },
-  {
-   "week": "2026-10-19",
-   "name": "Reduck",
-   "amount": 2.7,
-   "stage": "Pre-seed",
-   "sector": "AI & software",
-   "investors": [
-    "Daphni",
-    "Drysdale Ventures"
-   ]
-  },
-  {
-   "week": "2026-10-19",
-   "name": "Weflayr",
-   "amount": 2.2,
-   "stage": "Pre-seed",
-   "sector": "AI & software",
-   "investors": [
-    "Founders Future",
-    "Kima Ventures",
-    "Plug and Play Ventures"
-   ]
-  },
-  {
-   "week": "2026-10-19",
-   "name": "Treewater",
-   "amount": 1.9,
-   "stage": "Seed",
-   "sector": "Climate & energy",
-   "investors": []
-  },
-  {
-   "week": "2026-10-19",
-   "name": "Kompa",
-   "amount": 1.6,
-   "stage": "Seed",
-   "sector": "AI & software",
-   "investors": [
-    "Bpifrance"
-   ]
-  },
-  {
-   "week": "2026-10-19",
-   "name": "Bravi",
-   "amount": 1.5,
-   "stage": "Seed",
-   "sector": "AI & software",
-   "investors": [
-    "Y Combinator",
-    "Bpifrance"
-   ]
-  },
-  {
-   "week": "2026-10-19",
-   "name": "Lift",
-   "amount": null,
-   "stage": "Seed",
-   "sector": "Health & bio",
-   "investors": [
-    "Kima Ventures"
-   ]
-  },
-  {
-   "week": "2026-10-19",
-   "name": "Pesia",
-   "amount": 0.5,
-   "stage": "Seed",
-   "sector": "AI & software",
-   "investors": []
-  },
-  {
-   "week": "2026-10-26",
-   "name": "Wormsensing",
-   "amount": 9.5,
-   "stage": "Series A",
-   "sector": "Hardware & robotics",
-   "investors": [
-    "Supernova Invest",
-    "Bpifrance",
-    "UI Investissement",
-    "Innovacom"
-   ]
-  },
-  {
-   "week": "2026-10-26",
-   "name": "Bleu Robotics",
-   "amount": 5,
-   "stage": "Pre-seed",
-   "sector": "Hardware & robotics",
-   "investors": [
-    "Contrarian Ventures",
-    "Ovni Capital",
-    "WEPA Ventures",
-    "Motier Ventures"
-   ]
-  },
-  {
-   "week": "2026-10-26",
-   "name": "AQQI",
-   "amount": 4,
-   "stage": "Pre-seed",
-   "sector": "Consumer",
-   "investors": [
-    "Axeleo Capital",
-    "Aquiti Gestion",
-    "Kima Ventures"
-   ]
-  },
-  {
-   "week": "2026-10-26",
-   "name": "Dyameo",
-   "amount": 3,
-   "stage": "Seed",
-   "sector": "Health & bio",
-   "investors": [
-    "Bpifrance"
-   ]
-  },
-  {
-   "week": "2026-10-26",
-   "name": "Aíma",
-   "amount": 2.2,
-   "stage": "Seed",
-   "sector": "Health & bio",
-   "investors": [
-    "Bpifrance"
-   ]
-  },
-  {
-   "week": "2026-10-26",
-   "name": "Pint",
-   "amount": 1.7,
-   "stage": "Seed",
-   "sector": "Hardware & robotics",
-   "investors": []
-  },
-  {
-   "week": "2026-10-26",
-   "name": "Entroview",
-   "amount": null,
-   "stage": "Other",
-   "sector": "Climate & energy",
-   "investors": [
-    "Covéa",
-    "AFI Ventures"
-   ]
-  },
-  {
-   "week": "2026-11-02",
-   "name": "Gallium Defense",
-   "amount": 7.1,
-   "stage": "Seed",
-   "sector": "Hardware & robotics",
-   "investors": [
-    "Keen Venture Partners",
-    "360 Capital",
-    "Omnes Capital"
-   ]
-  },
-  {
-   "week": "2026-11-02",
-   "name": "Granit",
-   "amount": 5,
-   "stage": "Seed",
-   "sector": "Health & bio",
-   "investors": [
-    "Seedcamp",
-    "Drysdale Ventures",
-    "Cleo Ventures",
-    "Kima Ventures"
-   ]
-  },
-  {
-   "week": "2026-11-02",
-   "name": "Sedipec",
-   "amount": 4,
-   "stage": "Other",
-   "sector": "Climate & energy",
-   "investors": [
-    "Starquest Capital"
-   ]
-  },
-  {
-   "week": "2026-11-02",
-   "name": "AICE Power",
-   "amount": 4,
-   "stage": "Seed",
-   "sector": "Hardware & robotics",
-   "investors": [
-    "Motier Ventures",
-    "Global Founders Capital"
-   ]
-  },
-  {
-   "week": "2026-11-02",
-   "name": "QRU",
-   "amount": 1.65,
-   "stage": "Seed",
-   "sector": "Consumer",
-   "investors": [
-    "Bpifrance"
-   ]
-  },
-  {
-   "week": "2026-11-02",
-   "name": "Gimii",
-   "amount": 1.5,
-   "stage": "Seed",
-   "sector": "AI & software",
-   "investors": [
-    "Daphni",
-    "Tomcat Invest"
-   ]
-  },
-  {
-   "week": "2026-11-02",
-   "name": "Playa Rent",
-   "amount": 0.8,
-   "stage": "Seed",
-   "sector": "Consumer",
-   "investors": []
-  },
-  {
-   "week": "2026-11-02",
-   "name": "Shaarp",
-   "amount": 0.4,
-   "stage": "Pre-seed",
-   "sector": "AI & software",
-   "investors": [
-    "Bpifrance"
-   ]
-  },
-  {
-   "week": "2026-11-09",
-   "name": "Resilience Care",
-   "amount": 48,
-   "stage": "Other",
-   "sector": "Health & bio",
-   "investors": [
-    "PSG Equity"
-   ]
-  },
-  {
-   "week": "2026-11-09",
-   "name": "Orakl Oncology",
-   "amount": 30,
-   "stage": "Series A",
-   "sector": "Health & bio",
-   "investors": [
-    "Norrsken VC",
-    "Serena",
-    "Bpifrance"
-   ]
-  },
-  {
-   "week": "2026-11-09",
-   "name": "Gama",
-   "amount": 15,
-   "stage": "Seed",
-   "sector": "Hardware & robotics",
-   "investors": [
-    "Transition",
-    "Planet A",
-    "Draper Associates"
-   ]
-  },
-  {
-   "week": "2026-11-09",
-   "name": "triPica",
-   "amount": 12.4,
-   "stage": "Other",
-   "sector": "AI & software",
-   "investors": [
-    "TiLT Capital Partners"
-   ]
-  },
-  {
-   "week": "2026-11-09",
-   "name": "Physicl",
-   "amount": 9,
-   "stage": "Seed",
-   "sector": "AI & software",
-   "investors": [
-    "Inovia Capital",
-    "US Venture Partners"
-   ]
-  },
-  {
-   "week": "2026-11-09",
-   "name": "NGPES",
-   "amount": 5,
-   "stage": "Other",
-   "sector": "Data & fintech",
-   "investors": []
-  },
-  {
-   "week": "2026-11-09",
-   "name": "Heal.dev",
-   "amount": 4,
-   "stage": "Seed",
-   "sector": "Cybersecurity",
-   "investors": [
-    "Mango Capital",
-    "Alven"
-   ]
-  },
-  {
-   "week": "2026-11-09",
-   "name": "Well",
-   "amount": 3.5,
-   "stage": "Pre-seed",
-   "sector": "AI & software",
-   "investors": [
-    "Speedinvest",
-    "Kima Ventures"
-   ]
-  },
-  {
-   "week": "2026-11-09",
-   "name": "Humbird",
-   "amount": 1.1,
-   "stage": "Seed",
-   "sector": "Hardware & robotics",
-   "investors": []
-  },
-  {
-   "week": "2026-11-09",
-   "name": "Armor Check",
-   "amount": 1,
-   "stage": "Seed",
-   "sector": "Hardware & robotics",
-   "investors": [
-    "Breizh Up"
-   ]
-  },
-  {
-   "week": "2026-11-16",
-   "name": "Genesis AI",
-   "amount": 455,
-   "stage": "Series A",
-   "sector": "Hardware & robotics",
-   "investors": [
-    "Premji Invest",
-    "Khosla Ventures",
-    "Eclipse Ventures",
-    "Bpifrance",
-    "NVIDIA",
-    "AMD Ventures",
-    "HSG",
-    "Durable Capital Partners"
-   ]
-  },
-  {
-   "week": "2026-11-16",
-   "name": "Remanence",
-   "amount": 27.3,
-   "stage": "Seed",
-   "sector": "AI & software",
-   "investors": [
-    "EQT Ventures",
-    "FirstMark Capital",
-    "Zero Prime",
-    "Emblem",
-    "Drysdale Ventures",
-    "Global Founders Capital",
-    "Yellow"
-   ]
-  },
-  {
-   "week": "2026-11-16",
-   "name": "HoloSolis",
-   "amount": 15,
-   "stage": "Series A",
-   "sector": "Climate & energy",
-   "investors": [
-    "Crédit Agricole",
-    "Algebris",
-    "Trina Solar",
-    "StarCharge"
-   ]
-  },
-  {
-   "week": "2026-11-16",
-   "name": "Stryx AI",
-   "amount": 7.7,
-   "stage": "Seed",
-   "sector": "Hardware & robotics",
-   "investors": [
-    "Impala"
-   ]
-  },
-  {
-   "week": "2026-11-16",
-   "name": "MountAIn",
-   "amount": 7.3,
-   "stage": "Seed",
-   "sector": "AI & software",
-   "investors": [
-    "360 Capital",
-    "Supernova Invest",
-    "Crédit Agricole Alpes Développement"
-   ]
-  },
-  {
-   "week": "2026-11-16",
-   "name": "Stimuli Technology",
-   "amount": 7,
-   "stage": "Series A",
-   "sector": "Health & bio",
-   "investors": [
-    "Seventure Partners",
-    "Technofounders"
-   ]
-  },
-  {
-   "week": "2026-11-16",
-   "name": "Anyos",
-   "amount": 5.5,
-   "stage": "Series A",
-   "sector": "Climate & energy",
-   "investors": [
-    "NMP Développement",
-    "Région Sud Investissement",
-    "Sowefund"
-   ]
-  },
-  {
-   "week": "2026-11-16",
-   "name": "Qluster",
-   "amount": 4.7,
-   "stage": "Pre-seed",
-   "sector": "Hardware & robotics",
-   "investors": [
-    "Quantonation",
-    "Quantum Launchpad",
-    "Bpifrance"
-   ]
-  },
-  {
-   "week": "2026-11-16",
-   "name": "Previsia",
-   "amount": 3.8,
-   "stage": "Seed",
-   "sector": "Data & fintech",
-   "investors": [
-    "IRDI Capital Investissement",
-    "ARIS"
-   ]
-  },
-  {
-   "week": "2026-11-16",
-   "name": "Koncrete",
-   "amount": 3.2,
-   "stage": "Series A",
-   "sector": "AI & software",
-   "investors": [
-    "SkreenHouse Ventures",
-    "CircleRock Capital",
-    "Archipel Ventures",
-    "Super Capital",
-    "Campus Fund",
-    "Neo Founders"
-   ]
-  },
-  {
-   "week": "2026-11-16",
-   "name": "Revio",
-   "amount": 2.5,
-   "stage": "Seed",
-   "sector": "AI & software",
-   "investors": [
-    "Isai",
-    "Kima Ventures"
-   ]
-  },
-  {
-   "week": "2026-11-16",
-   "name": "Speeral",
-   "amount": 2.5,
-   "stage": "Seed",
-   "sector": "AI & software",
-   "investors": [
-    "Aquiti Gestion",
-    "Kima Ventures",
-    "Atlantique Vendée Investissement",
-    "Pays de la Loire Participations",
-    "Sonorcap"
-   ]
-  },
-  {
-   "week": "2026-11-16",
-   "name": "Namkin",
-   "amount": 1.5,
-   "stage": "Seed",
-   "sector": "AI & software",
-   "investors": [
-    "Hand Partners"
-   ]
-  },
-  {
-   "week": "2026-11-16",
-   "name": "Pelagon",
-   "amount": null,
-   "stage": "Seed",
-   "sector": "Hardware & robotics",
-   "investors": [
-    "Bpifrance",
-    "Elaia",
-    "Seedcamp",
-    "Hexa"
-   ]
-  }
- ]
+  "source": "Les Pépites Tech weekly recaps of French startup funding",
+  "weeks": [
+    {
+      "start": "2026-09-14",
+      "total": 80.2
+    },
+    {
+      "start": "2026-09-21",
+      "total": 193.6
+    },
+    {
+      "start": "2026-09-28",
+      "total": 55
+    },
+    {
+      "start": "2026-10-05",
+      "total": 267.1
+    },
+    {
+      "start": "2026-10-12",
+      "total": 108.8
+    },
+    {
+      "start": "2026-10-19",
+      "total": 367.9
+    },
+    {
+      "start": "2026-10-26",
+      "total": 25.4
+    },
+    {
+      "start": "2026-11-02",
+      "total": 24.45
+    },
+    {
+      "start": "2026-11-09",
+      "total": 129
+    },
+    {
+      "start": "2026-11-16",
+      "total": 543
+    },
+    {
+      "start": "2026-11-23",
+      "total": 11.2
+    }
+  ],
+  "deals": [
+    {
+      "week": "2026-09-14",
+      "name": "Kaiko",
+      "amount": 49.5,
+      "stage": "Series B",
+      "sector": "Data & fintech",
+      "investors": [
+        "S&P Global",
+        "Alura Capital",
+        "Royal Bank of Canada",
+        "BNP Paribas",
+        "Bpifrance",
+        "Coinbase Ventures"
+      ]
+    },
+    {
+      "week": "2026-09-14",
+      "name": "Hackuity",
+      "amount": 13.5,
+      "stage": "Series B",
+      "sector": "Cybersecurity",
+      "investors": [
+        "Forgepoint Capital International",
+        "Bpifrance",
+        "Seventure Partners",
+        "Bright Pixel"
+      ]
+    },
+    {
+      "week": "2026-09-14",
+      "name": "Delos",
+      "amount": 10,
+      "stage": "Series A",
+      "sector": "AI & software",
+      "investors": [
+        "Bpifrance",
+        "C4 Ventures",
+        "Founders Future"
+      ]
+    },
+    {
+      "week": "2026-09-14",
+      "name": "Opio",
+      "amount": 4,
+      "stage": "Seed",
+      "sector": "AI & software",
+      "investors": [
+        "Frst",
+        "Seedcamp"
+      ]
+    },
+    {
+      "week": "2026-09-14",
+      "name": "AAIS",
+      "amount": 2.2,
+      "stage": "Seed",
+      "sector": "Cybersecurity",
+      "investors": [
+        "Generis Capital Partners"
+      ]
+    },
+    {
+      "week": "2026-09-14",
+      "name": "BlueSecure",
+      "amount": 1,
+      "stage": "Seed",
+      "sector": "Cybersecurity",
+      "investors": [
+        "Paris Business Angels"
+      ]
+    },
+    {
+      "week": "2026-09-21",
+      "name": "HighLife",
+      "amount": 90,
+      "stage": "Other",
+      "sector": "Hardware & robotics",
+      "investors": [
+        "Sofinnova Investments",
+        "Mérieux Equity Partners",
+        "Supernova Capital",
+        "BNP Paribas Développement",
+        "Capricorn Partners"
+      ]
+    },
+    {
+      "week": "2026-09-21",
+      "name": "Biolevate",
+      "amount": 30,
+      "stage": "Series A",
+      "sector": "Health & bio",
+      "investors": [
+        "Raise France",
+        "MSD Global Health Innovation Fund",
+        "Orange Ventures",
+        "EQT Ventures"
+      ]
+    },
+    {
+      "week": "2026-09-21",
+      "name": "Wealthcome",
+      "amount": 15,
+      "stage": "Series B",
+      "sector": "Data & fintech",
+      "investors": [
+        "Breega",
+        "BlackFin Capital Partners"
+      ]
+    },
+    {
+      "week": "2026-09-21",
+      "name": "Incepto Medical",
+      "amount": 14,
+      "stage": "Series C+",
+      "sector": "Health & bio",
+      "investors": [
+        "LBO France",
+        "Karista",
+        "Bpifrance"
+      ]
+    },
+    {
+      "week": "2026-09-21",
+      "name": "Kheops",
+      "amount": 12,
+      "stage": "Series A",
+      "sector": "AI & software",
+      "investors": [
+        "Odyssée Venture",
+        "Isai",
+        "Elaia"
+      ]
+    },
+    {
+      "week": "2026-09-21",
+      "name": "Zeliq",
+      "amount": 7,
+      "stage": "Seed",
+      "sector": "AI & software",
+      "investors": [
+        "Cleo Ventures",
+        "The Moon Venture",
+        "Ora Global"
+      ]
+    },
+    {
+      "week": "2026-09-21",
+      "name": "PRIMO",
+      "amount": 7,
+      "stage": "Series A",
+      "sector": "Hardware & robotics",
+      "investors": [
+        "Global Founders Capital",
+        "Headline"
+      ]
+    },
+    {
+      "week": "2026-09-21",
+      "name": "RelaiSanté",
+      "amount": 6,
+      "stage": "Seed",
+      "sector": "Health & bio",
+      "investors": [
+        "Ternel",
+        "Aquiti Gestion",
+        "Elaia",
+        "AFI Ventures"
+      ]
+    },
+    {
+      "week": "2026-09-21",
+      "name": "Lightspring",
+      "amount": 3.5,
+      "stage": "Seed",
+      "sector": "Hardware & robotics",
+      "investors": [
+        "Concept Ventures",
+        "Atlantic Bridge",
+        "Ovni Capital",
+        "Plug and Play Ventures"
+      ]
+    },
+    {
+      "week": "2026-09-21",
+      "name": "Reecall",
+      "amount": 3.5,
+      "stage": "Other",
+      "sector": "AI & software",
+      "investors": [
+        "Founders Future",
+        "Newfund",
+        "Kima Ventures"
+      ]
+    },
+    {
+      "week": "2026-09-21",
+      "name": "Iopole",
+      "amount": 3,
+      "stage": "Seed",
+      "sector": "Data & fintech",
+      "investors": [
+        "Irdi Capital Investissement",
+        "Sofilaro"
+      ]
+    },
+    {
+      "week": "2026-09-21",
+      "name": "AbTx",
+      "amount": 1.7,
+      "stage": "Seed",
+      "sector": "Health & bio",
+      "investors": [
+        "Covalab",
+        "Capital Cell",
+        "Calyseed"
+      ]
+    },
+    {
+      "week": "2026-09-21",
+      "name": "AlphaYoda",
+      "amount": 0.9,
+      "stage": "Pre-seed",
+      "sector": "Data & fintech",
+      "investors": []
+    },
+    {
+      "week": "2026-09-28",
+      "name": "Inbolt",
+      "amount": 11,
+      "stage": "Series B",
+      "sector": "Hardware & robotics",
+      "investors": [
+        "Bridges Climate Transition Partners",
+        "Shift4Good",
+        "BNP Paribas Développement",
+        "Ora Global"
+      ]
+    },
+    {
+      "week": "2026-09-28",
+      "name": "Rayon",
+      "amount": 10,
+      "stage": "Series A",
+      "sector": "AI & software",
+      "investors": [
+        "Partech"
+      ]
+    },
+    {
+      "week": "2026-09-28",
+      "name": "Amoéba",
+      "amount": 7.9,
+      "stage": "Other",
+      "sector": "Climate & energy",
+      "investors": []
+    },
+    {
+      "week": "2026-09-28",
+      "name": "Graneet",
+      "amount": 7,
+      "stage": "Series B",
+      "sector": "AI & software",
+      "investors": [
+        "Point Nine Capital",
+        "Foundamental"
+      ]
+    },
+    {
+      "week": "2026-09-28",
+      "name": "Marble",
+      "amount": 6.5,
+      "stage": "Series A",
+      "sector": "Climate & energy",
+      "investors": [
+        "Smartfin",
+        "Passion Capital",
+        "42Capital",
+        "Hexa"
+      ]
+    },
+    {
+      "week": "2026-09-28",
+      "name": "Shadow",
+      "amount": 2.5,
+      "stage": "Seed",
+      "sector": "Climate & energy",
+      "investors": [
+        "Impact Seed Ventures",
+        "Paris Business Angels"
+      ]
+    },
+    {
+      "week": "2026-09-28",
+      "name": "Revalue",
+      "amount": 2.2,
+      "stage": "Seed",
+      "sector": "Climate & energy",
+      "investors": [
+        "Asterion Ventures",
+        "Hoji Ventures",
+        "Kima Ventures"
+      ]
+    },
+    {
+      "week": "2026-09-28",
+      "name": "SoonGo",
+      "amount": 2.2,
+      "stage": "Seed",
+      "sector": "AI & software",
+      "investors": [
+        "Go Capital"
+      ]
+    },
+    {
+      "week": "2026-09-28",
+      "name": "Spash",
+      "amount": 2,
+      "stage": "Series A",
+      "sector": "Consumer",
+      "investors": []
+    },
+    {
+      "week": "2026-09-28",
+      "name": "Joe AI",
+      "amount": 2,
+      "stage": "Seed",
+      "sector": "AI & software",
+      "investors": [
+        "Plug and Play Ventures"
+      ]
+    },
+    {
+      "week": "2026-09-28",
+      "name": "C-Clerc",
+      "amount": 1.2,
+      "stage": "Seed",
+      "sector": "AI & software",
+      "investors": [
+        "Adnexus"
+      ]
+    },
+    {
+      "week": "2026-09-28",
+      "name": "LegiPilot",
+      "amount": 0.5,
+      "stage": "Seed",
+      "sector": "AI & software",
+      "investors": [
+        "Bpifrance"
+      ]
+    },
+    {
+      "week": "2026-10-05",
+      "name": "Spiko",
+      "amount": 80,
+      "stage": "Series B",
+      "sector": "Data & fintech",
+      "investors": [
+        "Flourish Ventures",
+        "EQNX",
+        "NEA",
+        "Speedinvest",
+        "Bpifrance",
+        "Index Ventures",
+        "Frst"
+      ]
+    },
+    {
+      "week": "2026-10-05",
+      "name": "Wiremind",
+      "amount": 35,
+      "stage": "Other",
+      "sector": "AI & software",
+      "investors": [
+        "IronWave",
+        "Seaya Andromeda",
+        "Bpifrance"
+      ]
+    },
+    {
+      "week": "2026-10-05",
+      "name": "Vates",
+      "amount": 30,
+      "stage": "Other",
+      "sector": "AI & software",
+      "investors": [
+        "Iris",
+        "Bpifrance"
+      ]
+    },
+    {
+      "week": "2026-10-05",
+      "name": "VoltR",
+      "amount": 22,
+      "stage": "Series A",
+      "sector": "Climate & energy",
+      "investors": [
+        "Bpifrance",
+        "Decathlon Pulse"
+      ]
+    },
+    {
+      "week": "2026-10-05",
+      "name": "WhiteLab Genomics",
+      "amount": 22,
+      "stage": "Series B",
+      "sector": "Health & bio",
+      "investors": [
+        "Omnes Capital",
+        "Debiopharm Innovation Fund"
+      ]
+    },
+    {
+      "week": "2026-10-05",
+      "name": "Vocca",
+      "amount": 17.9,
+      "stage": "Series A",
+      "sector": "Health & bio",
+      "investors": [
+        "Norrsken VC",
+        "Heal Capital",
+        "Speedinvest",
+        "firstminute Capital"
+      ]
+    },
+    {
+      "week": "2026-10-05",
+      "name": "Edonia",
+      "amount": 15,
+      "stage": "Series A",
+      "sector": "Consumer",
+      "investors": [
+        "SWEN Capital Partners",
+        "EIT Food",
+        "Asterion Ventures"
+      ]
+    },
+    {
+      "week": "2026-10-05",
+      "name": "Netsec",
+      "amount": 9,
+      "stage": "Other",
+      "sector": "Cybersecurity",
+      "investors": [
+        "Primo Capital",
+        "Partech"
+      ]
+    },
+    {
+      "week": "2026-10-05",
+      "name": "Cleavr",
+      "amount": 8,
+      "stage": "Seed",
+      "sector": "AI & software",
+      "investors": [
+        "Varsity",
+        "Kerala Ventures",
+        "Kima Ventures"
+      ]
+    },
+    {
+      "week": "2026-10-05",
+      "name": "AlloBrain",
+      "amount": 6.3,
+      "stage": "Seed",
+      "sector": "AI & software",
+      "investors": [
+        "Varsity"
+      ]
+    },
+    {
+      "week": "2026-10-05",
+      "name": "Verso",
+      "amount": 5.4,
+      "stage": "Seed",
+      "sector": "AI & software",
+      "investors": [
+        "Angular Ventures",
+        "100IN",
+        "Kima Ventures",
+        "Olympe Capital"
+      ]
+    },
+    {
+      "week": "2026-10-05",
+      "name": "Fleuret AI",
+      "amount": 4,
+      "stage": "Seed",
+      "sector": "Cybersecurity",
+      "investors": [
+        "Auriga Cyber Ventures",
+        "Wind Capital"
+      ]
+    },
+    {
+      "week": "2026-10-05",
+      "name": "Voltaback",
+      "amount": 2.8,
+      "stage": "Seed",
+      "sector": "AI & software",
+      "investors": [
+        "Serena"
+      ]
+    },
+    {
+      "week": "2026-10-05",
+      "name": "Vasco",
+      "amount": 1.7,
+      "stage": "Seed",
+      "sector": "Climate & energy",
+      "investors": [
+        "Aquiti Gestion",
+        "Makesense"
+      ]
+    },
+    {
+      "week": "2026-10-12",
+      "name": "Rivercell",
+      "amount": 22.5,
+      "stage": "Seed",
+      "sector": "Health & bio",
+      "investors": [
+        "HV Capital",
+        "HCVC",
+        "Alven",
+        "Bpifrance"
+      ]
+    },
+    {
+      "week": "2026-10-12",
+      "name": "Epyr",
+      "amount": 15,
+      "stage": "Series A",
+      "sector": "Climate & energy",
+      "investors": [
+        "Slate Ventures",
+        "Daphni",
+        "Ovni Capital",
+        "WEPA Ventures"
+      ]
+    },
+    {
+      "week": "2026-10-12",
+      "name": "HyLight",
+      "amount": 13,
+      "stage": "Series A",
+      "sector": "Hardware & robotics",
+      "investors": [
+        "Rubio Impact Ventures",
+        "DRW",
+        "Y Combinator",
+        "Ring Capital"
+      ]
+    },
+    {
+      "week": "2026-10-12",
+      "name": "Goodweek",
+      "amount": 10.7,
+      "stage": "Seed",
+      "sector": "AI & software",
+      "investors": [
+        "Adara Ventures",
+        "True Ventures",
+        "FJ Labs"
+      ]
+    },
+    {
+      "week": "2026-10-12",
+      "name": "Wavo",
+      "amount": 10,
+      "stage": "Other",
+      "sector": "Data & fintech",
+      "investors": [
+        "Eurazeo",
+        "Axeleo Capital",
+        "HUB612"
+      ]
+    },
+    {
+      "week": "2026-10-12",
+      "name": "Archeon Medical",
+      "amount": 7.5,
+      "stage": "Series A",
+      "sector": "Health & bio",
+      "investors": [
+        "Newfund",
+        "Eiffel Investment Group",
+        "UI Investissement"
+      ]
+    },
+    {
+      "week": "2026-10-12",
+      "name": "CarbonFarm",
+      "amount": 7,
+      "stage": "Series A",
+      "sector": "Climate & energy",
+      "investors": [
+        "Proparco",
+        "Serena",
+        "Makesense"
+      ]
+    },
+    {
+      "week": "2026-10-12",
+      "name": "Webyn",
+      "amount": 7,
+      "stage": "Seed",
+      "sector": "AI & software",
+      "investors": [
+        "Reflexion Capital",
+        "Tomcat Invest"
+      ]
+    },
+    {
+      "week": "2026-10-12",
+      "name": "Sintermat",
+      "amount": 6,
+      "stage": "Series B",
+      "sector": "Hardware & robotics",
+      "investors": [
+        "Supernova Invest",
+        "Bpifrance",
+        "Safran Corporate Ventures",
+        "UI Investissement"
+      ]
+    },
+    {
+      "week": "2026-10-12",
+      "name": "Bruxless",
+      "amount": 4,
+      "stage": "Other",
+      "sector": "Health & bio",
+      "investors": []
+    },
+    {
+      "week": "2026-10-12",
+      "name": "Koddex",
+      "amount": 3,
+      "stage": "Seed",
+      "sector": "AI & software",
+      "investors": [
+        "Breega",
+        "Exotec"
+      ]
+    },
+    {
+      "week": "2026-10-12",
+      "name": "H&B Materials",
+      "amount": 2.1,
+      "stage": "Pre-seed",
+      "sector": "Climate & energy",
+      "investors": [
+        "Bpifrance",
+        "Keenest"
+      ]
+    },
+    {
+      "week": "2026-10-12",
+      "name": "UZAI",
+      "amount": 1,
+      "stage": "Seed",
+      "sector": "AI & software",
+      "investors": [
+        "Paris Business Angels",
+        "HUB612"
+      ]
+    },
+    {
+      "week": "2026-10-12",
+      "name": "LeZèbre",
+      "amount": null,
+      "stage": "Seed",
+      "sector": "Data & fintech",
+      "investors": [
+        "Swiss Life France",
+        "Pro BTP"
+      ]
+    },
+    {
+      "week": "2026-10-19",
+      "name": "Pigment",
+      "amount": 222.5,
+      "stage": "Series C+",
+      "sector": "AI & software",
+      "investors": [
+        "EQT",
+        "Greenoaks",
+        "ICONIQ",
+        "IVP",
+        "Meritech",
+        "NVIDIA"
+      ]
+    },
+    {
+      "week": "2026-10-19",
+      "name": "Flying Whales",
+      "amount": 90,
+      "stage": "Series C+",
+      "sector": "Hardware & robotics",
+      "investors": [
+        "CMA CGM",
+        "Air Liquide",
+        "Bouygues"
+      ]
+    },
+    {
+      "week": "2026-10-19",
+      "name": "Elax Énergie",
+      "amount": 30,
+      "stage": "Series A",
+      "sector": "Climate & energy",
+      "investors": [
+        "Noria",
+        "Crédit Mutuel Impact"
+      ]
+    },
+    {
+      "week": "2026-10-19",
+      "name": "Bageera",
+      "amount": 10,
+      "stage": "Series A",
+      "sector": "Climate & energy",
+      "investors": [
+        "Varsity",
+        "Eurazeo",
+        "Frst",
+        "Banyan Ventures"
+      ]
+    },
+    {
+      "week": "2026-10-19",
+      "name": "Cardiawave",
+      "amount": 5,
+      "stage": "Other",
+      "sector": "Health & bio",
+      "investors": [
+        "UI Investissement",
+        "Capital Cell"
+      ]
+    },
+    {
+      "week": "2026-10-19",
+      "name": "Reduck",
+      "amount": 2.7,
+      "stage": "Pre-seed",
+      "sector": "AI & software",
+      "investors": [
+        "Daphni",
+        "Drysdale Ventures"
+      ]
+    },
+    {
+      "week": "2026-10-19",
+      "name": "Weflayr",
+      "amount": 2.2,
+      "stage": "Pre-seed",
+      "sector": "AI & software",
+      "investors": [
+        "Founders Future",
+        "Kima Ventures",
+        "Plug and Play Ventures"
+      ]
+    },
+    {
+      "week": "2026-10-19",
+      "name": "Treewater",
+      "amount": 1.9,
+      "stage": "Seed",
+      "sector": "Climate & energy",
+      "investors": []
+    },
+    {
+      "week": "2026-10-19",
+      "name": "Kompa",
+      "amount": 1.6,
+      "stage": "Seed",
+      "sector": "AI & software",
+      "investors": [
+        "Bpifrance"
+      ]
+    },
+    {
+      "week": "2026-10-19",
+      "name": "Bravi",
+      "amount": 1.5,
+      "stage": "Seed",
+      "sector": "AI & software",
+      "investors": [
+        "Y Combinator",
+        "Bpifrance"
+      ]
+    },
+    {
+      "week": "2026-10-19",
+      "name": "Lift",
+      "amount": null,
+      "stage": "Seed",
+      "sector": "Health & bio",
+      "investors": [
+        "Kima Ventures"
+      ]
+    },
+    {
+      "week": "2026-10-19",
+      "name": "Pesia",
+      "amount": 0.5,
+      "stage": "Seed",
+      "sector": "AI & software",
+      "investors": []
+    },
+    {
+      "week": "2026-10-26",
+      "name": "Wormsensing",
+      "amount": 9.5,
+      "stage": "Series A",
+      "sector": "Hardware & robotics",
+      "investors": [
+        "Supernova Invest",
+        "Bpifrance",
+        "UI Investissement",
+        "Innovacom"
+      ]
+    },
+    {
+      "week": "2026-10-26",
+      "name": "Bleu Robotics",
+      "amount": 5,
+      "stage": "Pre-seed",
+      "sector": "Hardware & robotics",
+      "investors": [
+        "Contrarian Ventures",
+        "Ovni Capital",
+        "WEPA Ventures",
+        "Motier Ventures"
+      ]
+    },
+    {
+      "week": "2026-10-26",
+      "name": "AQQI",
+      "amount": 4,
+      "stage": "Pre-seed",
+      "sector": "Consumer",
+      "investors": [
+        "Axeleo Capital",
+        "Aquiti Gestion",
+        "Kima Ventures"
+      ]
+    },
+    {
+      "week": "2026-10-26",
+      "name": "Dyameo",
+      "amount": 3,
+      "stage": "Seed",
+      "sector": "Health & bio",
+      "investors": [
+        "Bpifrance"
+      ]
+    },
+    {
+      "week": "2026-10-26",
+      "name": "Aíma",
+      "amount": 2.2,
+      "stage": "Seed",
+      "sector": "Health & bio",
+      "investors": [
+        "Bpifrance"
+      ]
+    },
+    {
+      "week": "2026-10-26",
+      "name": "Pint",
+      "amount": 1.7,
+      "stage": "Seed",
+      "sector": "Hardware & robotics",
+      "investors": []
+    },
+    {
+      "week": "2026-10-26",
+      "name": "Entroview",
+      "amount": null,
+      "stage": "Other",
+      "sector": "Climate & energy",
+      "investors": [
+        "Covéa",
+        "AFI Ventures"
+      ]
+    },
+    {
+      "week": "2026-11-02",
+      "name": "Gallium Defense",
+      "amount": 7.1,
+      "stage": "Seed",
+      "sector": "Hardware & robotics",
+      "investors": [
+        "Keen Venture Partners",
+        "360 Capital",
+        "Omnes Capital"
+      ]
+    },
+    {
+      "week": "2026-11-02",
+      "name": "Granit",
+      "amount": 5,
+      "stage": "Seed",
+      "sector": "Health & bio",
+      "investors": [
+        "Seedcamp",
+        "Drysdale Ventures",
+        "Cleo Ventures",
+        "Kima Ventures"
+      ]
+    },
+    {
+      "week": "2026-11-02",
+      "name": "Sedipec",
+      "amount": 4,
+      "stage": "Other",
+      "sector": "Climate & energy",
+      "investors": [
+        "Starquest Capital"
+      ]
+    },
+    {
+      "week": "2026-11-02",
+      "name": "AICE Power",
+      "amount": 4,
+      "stage": "Seed",
+      "sector": "Hardware & robotics",
+      "investors": [
+        "Motier Ventures",
+        "Global Founders Capital"
+      ]
+    },
+    {
+      "week": "2026-11-02",
+      "name": "QRU",
+      "amount": 1.65,
+      "stage": "Seed",
+      "sector": "Consumer",
+      "investors": [
+        "Bpifrance"
+      ]
+    },
+    {
+      "week": "2026-11-02",
+      "name": "Gimii",
+      "amount": 1.5,
+      "stage": "Seed",
+      "sector": "AI & software",
+      "investors": [
+        "Daphni",
+        "Tomcat Invest"
+      ]
+    },
+    {
+      "week": "2026-11-02",
+      "name": "Playa Rent",
+      "amount": 0.8,
+      "stage": "Seed",
+      "sector": "Consumer",
+      "investors": []
+    },
+    {
+      "week": "2026-11-02",
+      "name": "Shaarp",
+      "amount": 0.4,
+      "stage": "Pre-seed",
+      "sector": "AI & software",
+      "investors": [
+        "Bpifrance"
+      ]
+    },
+    {
+      "week": "2026-11-09",
+      "name": "Resilience Care",
+      "amount": 48,
+      "stage": "Other",
+      "sector": "Health & bio",
+      "investors": [
+        "PSG Equity"
+      ]
+    },
+    {
+      "week": "2026-11-09",
+      "name": "Orakl Oncology",
+      "amount": 30,
+      "stage": "Series A",
+      "sector": "Health & bio",
+      "investors": [
+        "Norrsken VC",
+        "Serena",
+        "Bpifrance"
+      ]
+    },
+    {
+      "week": "2026-11-09",
+      "name": "Gama",
+      "amount": 15,
+      "stage": "Seed",
+      "sector": "Hardware & robotics",
+      "investors": [
+        "Transition",
+        "Planet A",
+        "Draper Associates"
+      ]
+    },
+    {
+      "week": "2026-11-09",
+      "name": "triPica",
+      "amount": 12.4,
+      "stage": "Other",
+      "sector": "AI & software",
+      "investors": [
+        "TiLT Capital Partners"
+      ]
+    },
+    {
+      "week": "2026-11-09",
+      "name": "Physicl",
+      "amount": 9,
+      "stage": "Seed",
+      "sector": "AI & software",
+      "investors": [
+        "Inovia Capital",
+        "US Venture Partners"
+      ]
+    },
+    {
+      "week": "2026-11-09",
+      "name": "NGPES",
+      "amount": 5,
+      "stage": "Other",
+      "sector": "Data & fintech",
+      "investors": []
+    },
+    {
+      "week": "2026-11-09",
+      "name": "Heal.dev",
+      "amount": 4,
+      "stage": "Seed",
+      "sector": "Cybersecurity",
+      "investors": [
+        "Mango Capital",
+        "Alven"
+      ]
+    },
+    {
+      "week": "2026-11-09",
+      "name": "Well",
+      "amount": 3.5,
+      "stage": "Pre-seed",
+      "sector": "AI & software",
+      "investors": [
+        "Speedinvest",
+        "Kima Ventures"
+      ]
+    },
+    {
+      "week": "2026-11-09",
+      "name": "Humbird",
+      "amount": 1.1,
+      "stage": "Seed",
+      "sector": "Hardware & robotics",
+      "investors": []
+    },
+    {
+      "week": "2026-11-09",
+      "name": "Armor Check",
+      "amount": 1,
+      "stage": "Seed",
+      "sector": "Hardware & robotics",
+      "investors": [
+        "Breizh Up"
+      ]
+    },
+    {
+      "week": "2026-11-16",
+      "name": "Genesis AI",
+      "amount": 455,
+      "stage": "Series A",
+      "sector": "Hardware & robotics",
+      "investors": [
+        "Premji Invest",
+        "Khosla Ventures",
+        "Eclipse Ventures",
+        "Bpifrance",
+        "NVIDIA",
+        "AMD Ventures",
+        "HSG",
+        "Durable Capital Partners"
+      ]
+    },
+    {
+      "week": "2026-11-16",
+      "name": "Remanence",
+      "amount": 27.3,
+      "stage": "Seed",
+      "sector": "AI & software",
+      "investors": [
+        "EQT Ventures",
+        "FirstMark Capital",
+        "Zero Prime",
+        "Emblem",
+        "Drysdale Ventures",
+        "Global Founders Capital",
+        "Yellow"
+      ]
+    },
+    {
+      "week": "2026-11-16",
+      "name": "HoloSolis",
+      "amount": 15,
+      "stage": "Series A",
+      "sector": "Climate & energy",
+      "investors": [
+        "Crédit Agricole",
+        "Algebris",
+        "Trina Solar",
+        "StarCharge"
+      ]
+    },
+    {
+      "week": "2026-11-16",
+      "name": "Stryx AI",
+      "amount": 7.7,
+      "stage": "Seed",
+      "sector": "Hardware & robotics",
+      "investors": [
+        "Impala"
+      ]
+    },
+    {
+      "week": "2026-11-16",
+      "name": "MountAIn",
+      "amount": 7.3,
+      "stage": "Seed",
+      "sector": "AI & software",
+      "investors": [
+        "360 Capital",
+        "Supernova Invest",
+        "Crédit Agricole Alpes Développement"
+      ]
+    },
+    {
+      "week": "2026-11-16",
+      "name": "Stimuli Technology",
+      "amount": 7,
+      "stage": "Series A",
+      "sector": "Health & bio",
+      "investors": [
+        "Seventure Partners",
+        "Technofounders"
+      ]
+    },
+    {
+      "week": "2026-11-16",
+      "name": "Anyos",
+      "amount": 5.5,
+      "stage": "Series A",
+      "sector": "Climate & energy",
+      "investors": [
+        "NMP Développement",
+        "Région Sud Investissement",
+        "Sowefund"
+      ]
+    },
+    {
+      "week": "2026-11-16",
+      "name": "Qluster",
+      "amount": 4.7,
+      "stage": "Pre-seed",
+      "sector": "Hardware & robotics",
+      "investors": [
+        "Quantonation",
+        "Quantum Launchpad",
+        "Bpifrance"
+      ]
+    },
+    {
+      "week": "2026-11-16",
+      "name": "Previsia",
+      "amount": 3.8,
+      "stage": "Seed",
+      "sector": "Data & fintech",
+      "investors": [
+        "IRDI Capital Investissement",
+        "ARIS"
+      ]
+    },
+    {
+      "week": "2026-11-16",
+      "name": "Koncrete",
+      "amount": 3.2,
+      "stage": "Series A",
+      "sector": "AI & software",
+      "investors": [
+        "SkreenHouse Ventures",
+        "CircleRock Capital",
+        "Archipel Ventures",
+        "Super Capital",
+        "Campus Fund",
+        "Neo Founders"
+      ]
+    },
+    {
+      "week": "2026-11-16",
+      "name": "Revio",
+      "amount": 2.5,
+      "stage": "Seed",
+      "sector": "AI & software",
+      "investors": [
+        "Isai",
+        "Kima Ventures"
+      ]
+    },
+    {
+      "week": "2026-11-16",
+      "name": "Speeral",
+      "amount": 2.5,
+      "stage": "Seed",
+      "sector": "AI & software",
+      "investors": [
+        "Aquiti Gestion",
+        "Kima Ventures",
+        "Atlantique Vendée Investissement",
+        "Pays de la Loire Participations",
+        "Sonorcap"
+      ]
+    },
+    {
+      "week": "2026-11-16",
+      "name": "Namkin",
+      "amount": 1.5,
+      "stage": "Seed",
+      "sector": "AI & software",
+      "investors": [
+        "Hand Partners"
+      ]
+    },
+    {
+      "week": "2026-11-16",
+      "name": "Pelagon",
+      "amount": null,
+      "stage": "Seed",
+      "sector": "Hardware & robotics",
+      "investors": [
+        "Bpifrance",
+        "Elaia",
+        "Seedcamp",
+        "Hexa"
+      ]
+    },
+    {
+      "week": "2026-11-23",
+      "name": "VirtualBrain",
+      "amount": 4.0,
+      "stage": "Series A",
+      "sector": "AI & software",
+      "investors": [
+        "Odyssée Venture",
+        "Sparking Capital",
+        "Óbuda Uni Venture Capital",
+        "Altaïr VC",
+        "Pragmatech",
+        "Paris Business Angels",
+        "Side Angels"
+      ]
+    },
+    {
+      "week": "2026-11-23",
+      "name": "Elysia Bioscience",
+      "amount": 2.7,
+      "stage": "Seed",
+      "sector": "Health & bio",
+      "investors": [
+        "Demea Invest",
+        "Crédit Agricole Aquitaine Expansion",
+        "Intellagri Capital",
+        "Business Angels"
+      ]
+    },
+    {
+      "week": "2026-11-23",
+      "name": "Pepina",
+      "amount": 2.2,
+      "stage": "Seed",
+      "sector": "Consumer",
+      "investors": [
+        "Mint",
+        "miléun Capital",
+        "Banque des Territoires",
+        "France Active",
+        "Banque Populaire Grand Ouest",
+        "Business Angels"
+      ]
+    },
+    {
+      "week": "2026-11-23",
+      "name": "Blumana",
+      "amount": 1.2,
+      "stage": "Seed",
+      "sector": "AI & software",
+      "investors": [
+        "SideAngels",
+        "Business Angels",
+        "Paris Business Angels",
+        "Sowefund",
+        "Campus Fund",
+        "ESSEC Alumni Business Angels"
+      ]
+    },
+    {
+      "week": "2026-11-23",
+      "name": "Kosme",
+      "amount": 1.1,
+      "stage": "Pre-seed",
+      "sector": "Health & bio",
+      "investors": [
+        "MBA Mutuelle",
+        "Business Angels",
+        "Bpifrance",
+        "Région Bretagne"
+      ]
+    }
+  ]
 }
