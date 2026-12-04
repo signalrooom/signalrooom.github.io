@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "companies": [
+    {
+      "name": "Model ML",
+      "website": "https://modelml.com",
+      "what": "AI agents that build financial models, presentations and documents for financial and professional services firms",
+      "amount": "$250M",
+      "stage": "Series B",
+      "date": "Dec 2026",
+      "sector": "AI & software",
+      "country": "UK (London)",
+      "careers": "https://modelml.com/careers",
+      "verified": true,
+      "roles": "Strategic Account Executive (London, New York or Singapore)"
+    },
+    {
+      "name": "Hiverge",
+      "website": "https://hiverge.ai",
+      "what": "AI agents that discover and optimize algorithms for enterprises such as Airbus",
+      "amount": "$40M (≈ €37M)",
+      "stage": "Not disclosed",
+      "date": "Dec 2026",
+      "sector": "AI & software",
+      "country": "UK (Cambridge)",
+      "careers": "https://www.welcometothejungle.com/en/jobs?query=Hiverge",
+      "verified": false,
+      "roles": "Account Executive, Optimization; Account Executive, R&D and AI infrastructure (San Francisco)"
+    },
     {
       "name": "Aikido Security",
       "website": "https://www.aikido.dev",

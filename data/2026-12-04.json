@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-04",
+  "headline": "Coding agents and inference get re-priced in a day (Cognition at $78B, Baseten at $30B), while in Europe Cambridge’s Hiverge raises $40M from Plural and Nvidia for AI that designs algorithms for industry.",
+  "summary": "A thin day for European B2B rounds: Hiverge and Assuric (AI compliance for digital health) are the only in-window software deals. The US mega-rounds and Amazon’s open-weight coding model point value toward tooling around AI-written code.",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "items": [
+        {
+          "title": "Coding agents and inference re-priced in a single day",
+          "body": "On Dec 3, Cognition raised $3B+ at $78B (up from $48B in September, run rate from ~$900M to $1.4B+) and Baseten raised $3B at $30B, more than double its June valuation; the same day Amazon released Ergo, an open-weight 1.1T-parameter model built for agentic coding. This follows Hoplite's $5.5M seed (Nov 23) and the second coding-agent control-plane seed of the week (Dec 1 edition), plus Aikido's $370M on AI agents that ship security fixes (Dec 3). Worth digging: European tooling around AI-written code (testing, review, security, governance of agent output), where US valuations now leave room for focused seed and Series A players."
+        },
+        {
+          "title": "AI that designs the algorithm, not just the answer",
+          "body": "Cambridge's Hiverge raised $40M led by Plural with Nvidia on Dec 3 for agents that discover and optimize algorithms for enterprises, with Airbus using it for satellite observation planning. It echoes Newtwen's €7.5M for physics-based digital twins (Dec 1) and the physical AI software layer flagged all week. Worth digging: optimization and scheduling software for industrial, logistics and energy operators in DACH and France, where the buyer pays for measurable efficiency gains."
+        },
+        {
+          "title": "Compliance for regulated AI keeps getting funded",
+          "body": "London's Assuric raised €2.29M on Dec 3 for an AI compliance workspace for digital health companies, after Playbook's €8M for life sciences compliance (Nov 24), Sequent and Fault Line in AI assurance (Nov 25) and Veridox in document fraud (Dec 2). Worth digging: compliance automation for medtech and pharma under MDR and the EU AI Act in France and Germany, and whether these tools can expand from one vertical to regulated industry at large."
+        }
+      ]
+    },
+    {
+      "key": "eu",
+      "title": "Europe rounds",
+      "intro": "A thin day for European B2B software rounds: two UK AI software deals made the window, and most other rounds announced Dec 3 were hardware, medtech or consumer.",
+      "items": [
+        {
+          "title": "Hiverge",
+          "amount": "$40M (≈ €37M)",
+          "stage": "Not disclosed",
+          "country": "UK (Cambridge)",
+          "investors": "Plural (lead), Nvidia and existing investors",
+          "body": "Founded by former Google DeepMind researchers, Hiverge runs AI agents (“the Hive”) that discover and improve algorithms for corporate clients; Airbus has used it to optimize satellite observation planning. It raised a $5M seed in Sep 2025. Link: same day as Cognition and Baseten’s mega-rounds, and close to Newtwen’s digital twins (Dec 1). Fit: European B2B applied AI for industry with a blue-chip reference; a larger round than a typical Seed to Series B ticket.",
+          "fit": true,
+          "url": "https://www.eu-startups.com/2026/12/nvidia-backs-british-ai-startup-hiverge-in-e37-million-round-to-accelerate-algorithm-discovery/",
+          "source": "EU-Startups",
+          "announced": "2026-12-03"
+        },
+        {
+          "title": "Assuric",
+          "amount": "€2.29M",
+          "stage": "Seed",
+          "country": "UK (London)",
+          "investors": "Eka Ventures (lead), Founders Capital and Proximo Ventures",
+          "body": "Founded by an NHS doctor and an ex-Palantir engineer, Assuric sells an AI compliance workspace that helps digital health companies and healthcare organizations adopt AI safely and pass regulatory reviews. Link: third AI assurance and compliance round in ten days. Fit: European B2B compliance software at Seed, in a healthcare niche.",
+          "url": "https://www.eu-startups.com/2026/12/nhs-doctor-and-ex-palantir-engineers-assuric-raises-e2-29-million-to-accelerate-safe-ai-adoption-in-healthcare/",
+          "source": "EU-Startups",
+          "announced": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "key": "us",
+      "title": "Big US rounds",
+      "intro": "Two $3B rounds on the same day show where the money goes: coding agents and the inference layer, both with valuations doubling in three to six months. Expect European AI dev tools to be benchmarked against these multiples in 2027 pitches.",
+      "items": [
+        {
+          "title": "Cognition",
+          "amount": "$3B+",
+          "stage": "Late stage",
+          "country": "US (San Francisco)",
+          "investors": "Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir",
+          "body": "Maker of the Devin coding agent, now valued at $78B, up from $48B in September; annualized revenue run rate above $1.4B, up from ~$900M in September.",
+          "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b",
+          "source": "TechCrunch",
+          "announced": "2026-12-03"
+        },
+        {
+          "title": "Baseten",
+          "amount": "$3B",
+          "stage": "Series G",
+          "country": "US (San Francisco)",
+          "investors": "Sands Capital and Altimeter Capital (leads), including Nvidia, CapitalG, General Atlantic, IVP and Greylock",
+          "body": "Inference platform for running AI models in production, valued at $30B, more than double June’s $11B to $13B; it says its run rate has tripled.",
+          "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+          "source": "TechCrunch",
+          "announced": "2026-12-03"
+        },
+        {
+          "title": "AlphaSense",
+          "amount": "$700M (debt)",
+          "stage": "Debt",
+          "country": "US (New York)",
+          "investors": "Not disclosed",
+          "body": "Market intelligence and AI search platform for financial and corporate research teams; debt financing logged Dec 3, a sign that mature AI-enabled SaaS can fund growth without new equity.",
+          "source": "Specter",
+          "announced": "2026-12-03"
+        },
+        {
+          "title": "Pangram Labs",
+          "amount": "$50M",
+          "stage": "Series A",
+          "country": "US",
+          "investors": "Andreessen Horowitz and Cadenza Ventures, among others",
+          "body": "Detects AI-generated text and images for schools, publishers and platforms; up from a $9M round in July.",
+          "source": "Specter",
+          "announced": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "items": [
+        {
+          "title": "JOIN Impact Fund launches with €50M",
+          "body": "Billed as Europe’s first dedicated social impact fund of funds, it launched Dec 3 to back impact VC managers across Europe.",
+          "url": "https://www.eu-startups.com/2026/12/join-impact-fund-launches-today-with-e50-million-europes-first-dedicated-social-impact-fund-of-funds/",
+          "source": "EU-Startups"
+        },
+        {
+          "title": "Choose Europe: €700M for research, nothing on startup reform",
+          "body": "The Commission’s new research package (Dec 3) puts €700M behind attracting researchers but leaves startup reform, including the contested EU Inc proposal, unaddressed.",
+          "url": "https://tech.eu/2026/12/03/choose-europe-eur700m-for-research-but-silence-on-startup-reform",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "Cleantech: Europe’s 10 most-funded companies in H1 2026",
+          "body": "Tech.eu’s ranking (Dec 3) shows where climate capital concentrated in the first half, useful context after this week’s Thermosphr, Reonic and Re-Twin Energy rounds.",
+          "url": "https://tech.eu/2026/12/03/cleantech-europes-10-most-funded-companies-in-h1-2026",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "Data rooom: no new French Tech weekly figure yet",
+          "body": "Les Pépites Tech’s week 49 recap is not out yet; week 48 (€11.2M across five rounds) remains the latest data point.",
+          "source": "Les Pépites Tech"
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "Amazon releases Ergo, a 1.1T open-weight model for agentic coding",
+          "body": "A mixture-of-experts model with 55B active parameters, a 1M-token context and 74.2% on DeepSWE. Why it matters: a strong open-weight coding model lowers the cost floor for every dev-tool startup and weakens lock-in to closed labs.",
+          "url": "https://www.ai-news-brief.info/amazon-releases-ergo-1-1t-open-weight-moe-model-for-agentic-coding-3/",
+          "source": "AI News Brief"
+        },
+        {
+          "title": "OpenAI reverses its plan to cut off Cursor",
+          "body": "A new deal tied to SpaceX restores access. Why it matters: platform risk for app-layer AI companies is real and gets settled by commercial deals, a diligence question for any startup built on one model provider.",
+          "url": "https://www.ai-news-brief.info/openai-reverses-cursor-cutoff-after-new-deal-with-spacex-2/",
+          "source": "AI News Brief"
+        },
+        {
+          "title": "3M rolls out AWS Quick to 30,000 employees",
+          "body": "AWS becomes 3M’s strategic agentic AI provider and preferred cloud for enterprise IT and SAP. Why it matters: industrial incumbents are buying agent platforms from hyperscalers, so European vertical AI vendors need to plug into those stacks rather than replace them.",
+          "url": "https://www.ai-news-brief.info/3m-expands-aws-ai-collaboration-with-30000-employee-quick-rollout/",
+          "source": "AI News Brief"
+        },
+        {
+          "title": "AI-accelerated attacks shrink a company takeover to hours",
+          "body": "At re:Invent, AWS argued that mathematical proofs should decide how much autonomy agents get, as exploitation windows fall from weeks to hours. Why it matters: runtime defense and verifiable agent controls become a budget line, supporting the Aikido-style valuations seen this week.",
+          "url": "https://www.ai-news-brief.info/ai-accelerated-attacks-shrink-a-company-takeover-to-four-hours/",
+          "source": "AI News Brief"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "Choose Europe: €700M for research, but silence on startup reform (Tech.eu)",
+          "body": "A quick read on what Brussels funds and what it keeps postponing for founders.",
+          "url": "https://tech.eu/2026/12/03/choose-europe-eur700m-for-research-but-silence-on-startup-reform",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "Weekly top startup and VC news, Dec 3 (Parsers)",
+          "body": "A compact digest of the week’s global rounds and fund news, good for catching what the daily feed missed.",
+          "url": "https://parsers.substack.com/p/weekly-top-startup-vc-news-of-december-43f",
+          "source": "Parsers"
+        }
+      ]
+    },
+    {
+      "key": "hiring",
+      "title": "They raised, they'll hire",
+      "intro": "Recently funded startups with open business roles. Roles checked on Dec 4.",
+      "items": [
+        {
+          "title": "Model ML",
+          "amount": "$250M",
+          "stage": "Series B",
+          "country": "UK (London), offices in New York, San Francisco and Hong Kong",
+          "body": "AI agents that build financial models, decks and documents for financial and professional services firms; raised $250M at $1.5B led by General Atlantic and QED on Dec 3.",
+          "roles": "Strategic Account Executive (London, New York or Singapore)",
+          "careers": "https://modelml.com/careers",
+          "url": "https://news.crunchbase.com/venture/biggest-startup-rounds-science-neurotech-model-ml-galvanize-therapeutics",
+          "source": "Crunchbase News",
+          "announced": "2026-12-03"
+        },
+        {
+          "title": "Hiverge",
+          "amount": "$40M (≈ €37M)",
+          "stage": "Not disclosed",
+          "country": "UK (Cambridge)",
+          "body": "AI agents that discover and optimize algorithms for enterprises such as Airbus; raised $40M led by Plural with Nvidia on Dec 3.",
+          "roles": "Account Executive, Optimization (4 locations), Account Executive, R&D and AI infrastructure (San Francisco)",
+          "careers": "https://builtin.com/company/hiverge/jobs",
+          "url": "https://www.eu-startups.com/2026/12/nvidia-backs-british-ai-startup-hiverge-in-e37-million-round-to-accelerate-algorithm-discovery/",
+          "source": "EU-Startups",
+          "announced": "2026-12-03"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Nvidia backs British AI startup Hiverge in €37M round (EU-Startups)",
+      "url": "https://www.eu-startups.com/2026/12/nvidia-backs-british-ai-startup-hiverge-in-e37-million-round-to-accelerate-algorithm-discovery/"
+    },
+    {
+      "title": "Assuric raises €2.29M (EU-Startups)",
+      "url": "https://www.eu-startups.com/2026/12/nhs-doctor-and-ex-palantir-engineers-assuric-raises-e2-29-million-to-accelerate-safe-ai-adoption-in-healthcare/"
+    },
+    {
+      "title": "Cognition reaches $78B valuation (TechCrunch)",
+      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b"
+    },
+    {
+      "title": "Baseten raises $3B at $30B valuation (TechCrunch)",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+    },
+    {
+      "title": "Biggest rounds: Model ML (Crunchbase News)",
+      "url": "https://news.crunchbase.com/venture/biggest-startup-rounds-science-neurotech-model-ml-galvanize-therapeutics"
+    },
+    {
+      "title": "Startups that raised on Dec 3, 2026 (RecentFunding)",
+      "url": "https://recentfunding.com/recently-funded/2026-12-03/"
+    },
+    {
+      "title": "AI News Brief roundup, Dec 3",
+      "url": "https://www.ai-news-brief.info/ai-news-brief-roundup-2026-12-03-anthropic-crypto-breakthrough-openai-cursor-deal-amazon-ergo-model/"
+    },
+    {
+      "title": "Choose Europe (Tech.eu)",
+      "url": "https://tech.eu/2026/12/03/choose-europe-eur700m-for-research-but-silence-on-startup-reform"
+    },
+    {
+      "title": "JOIN Impact Fund (EU-Startups)",
+      "url": "https://www.eu-startups.com/2026/12/join-impact-fund-launches-today-with-e50-million-europes-first-dedicated-social-impact-fund-of-funds/"
+    }
+  ]
+}
