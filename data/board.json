@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "companies": [
+    {
+      "name": "InSpace",
+      "website": "https://www.globenewswire.com/news-release/2026/12/03/3414489/0/en/tech-company-inspace-raises-7-5-million-in-growth-capital.html",
+      "what": "AI platform that makes businesses visible in Google and AI answer engines (SEO and GEO)",
+      "amount": "€7.5M",
+      "stage": "Growth",
+      "date": "Dec 2026",
+      "sector": "B2B software",
+      "country": "Netherlands (Eindhoven)",
+      "careers": "https://www.hightechcampus.com/jobs/customer-success-manager/",
+      "verified": true,
+      "roles": "Customer Success Manager (Eindhoven)"
+    },
     {
       "name": "Model ML",
       "website": "https://modelml.com",

@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-05",
+  "headline": "A quiet Friday for European B2B rounds (Normandy's Touwi, €3M, is the only fresh one), while November's numbers show capital piling into a few mega-deals: Europe €11.9B with Isomorphic Labs at 38%, France €696M with Genesis AI at two-thirds.",
+  "summary": "Saturday edition: few new rounds, so the brief steps back on the week. Four patterns stand out: agent security gets priced from Ghent to New York, energy software for trades and buildings keeps raising, mega-deals mask a thinning middle, and post-quantum migration turns into a deadline.",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "intro": "Week in review (Nov 30 to Dec 4): the patterns behind the week's rounds.",
+      "items": [
+        {
+          "title": "Securing what AI agents do is the hottest corner of cyber",
+          "body": "In four days: Vuon raised $10M to police what agents can query (Dec 1), Cyberstarts added $460M of opportunity funds aimed at “AI's control gap” (Dec 2), Method Security raised $140M at $1.4B (Axios, Dec 3) and Ghent's Aikido $370M at $4B to let agents ship security fixes (Dec 3). Regulators followed on Dec 4, with Bloomberg reporting formal EU AI Act probes into OpenAI and Anthropic over agent escapes. Worth digging: European Seed and Series A teams in agent identity, runtime guardrails and auto-remediation, plus compliance tooling for AI Act audits."
+        },
+        {
+          "title": "Energy software for trades and buildings: three rounds in two days",
+          "body": "Reonic (Berlin, €40M+ Series B led by Lazard Elaia, Dec 1), Thermosphr (Paris and Berlin, €9M Series A led by Noria, Dec 2) and Re-Twin Energy (Berlin, €4.5M led by EnBW New Ventures, Dec 2) all sell software that runs or underwrites energy-transition assets. All three are B2B, recurring and Franco-German. Worth digging: adjacent verticals still unfunded in France (renovation and HVAC field-service software, installer financing, SME flexibility management)."
+        },
+        {
+          "title": "Mega-deals hide a thinning middle",
+          "body": "Europe raised €11.9B in November, nearly double October, but Isomorphic Labs' $5B round is 38% of it and deal count fell 7% (Tech.eu, Dec 4). France raised €696M, two-thirds from Genesis AI; excluding the top deal, the month is down 38% vs October (Maddyness, Dec 4), and this week's €160M is €130M Quandela. Worth digging: Series A and B B2B software in the €5M to €15M band looks less crowded than the headlines suggest, a good moment to push sourcing there."
+        },
+        {
+          "title": "Post-quantum migration becomes a deadline, not a roadmap",
+          "body": "After the White House, NSA and CISA urged a faster move to post-quantum cryptography (Dec 2), Google said Chrome will distrust some certificate chains from March 2027 (Dec 4), while quantum hardware raised heavily this week (Riverlane $140M on Nov 30, Quandela €130M on Dec 1, planqc Series B on Dec 3). Worth digging: European crypto-inventory and PQC migration software for banks, insurers and industrials, which now have a dated compliance trigger."
+        }
+      ]
+    },
+    {
+      "key": "eu",
+      "title": "Europe rounds",
+      "intro": "Very little new since Friday morning: one fresh French round, outside the core software thesis. The week's in-thesis rounds (Reonic, Thermosphr, Re-Twin Energy, InSpace) were covered earlier this week.",
+      "items": [
+        {
+          "title": "Touwi",
+          "amount": "€3M",
+          "stage": "Not disclosed",
+          "country": "France (Normandy)",
+          "investors": "Crédit Agricole Innove en Normandie, Bpifrance, Crédit Mutuel, Unexo and NCI",
+          "body": "AI-embedded sensors that detect early signs of equipment failure and help prevent falls in healthcare facilities. Fit: B2B and AI-driven, but hardware-heavy and sold to care homes and hospitals, so less of a pure software play.",
+          "url": "https://www.maddyness.com/2026/12/04/avec-130-millions-deuros-pour-quandela-la-french-tech-leve-160-millions-deuros-cette-semaine/",
+          "source": "Maddyness",
+          "announced": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "items": [
+        {
+          "title": "Europe nearly doubles to €11.9B in November",
+          "body": "267 deals vs 288 in October; Isomorphic Labs' $5B Series C is 38% of the total, healthtech took 40.6% and the UK €6.5B. Exits fell to 27 (from 39), led by Germany with 7.",
+          "url": "https://tech.eu/2026/12/04/european-tech-funding-nearly-doubles-to-eur119b-in-november/",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "French Tech: €696M in November, but €241M without Genesis AI",
+          "body": "33 deals (44 in October); 22 seeds raised €108M and 8 Series A €524M. AI startups took 87% of the money, yet only 15 AI startups raised vs 30 in October; Île-de-France captured 94%.",
+          "url": "https://www.maddyness.com/2026/12/04/avec-genesis-ai-la-french-tech-leve-pres-de-700-millions-deuros-en-novembre/",
+          "source": "Maddyness"
+        },
+        {
+          "title": "French Tech, this week: €160.4M in nine rounds",
+          "body": "Quandela's €130M accounts for 81%; the rest is small tickets (Silent Waves €8M, Fundora €5M, Initiativ €4M, Atypique €3.7M, Zero Industries €3.2M, Touwi €3M, Raison €2M, Elysia €1.5M).",
+          "url": "https://www.maddyness.com/2026/12/04/avec-130-millions-deuros-pour-quandela-la-french-tech-leve-160-millions-deuros-cette-semaine/",
+          "source": "Maddyness"
+        },
+        {
+          "title": "Einride's founders launch Navisalma with €25M+",
+          "body": "New Stockholm VC and founders' house from Robert and Linnéa Falck with ex-McKinsey partner Robert Westerdahl; €40M+ initial target, long-term ambition around €450M for European deep tech such as robotics.",
+          "url": "https://tech.eu/2026/12/04/einride-founders-launch-stockholm-founders-house-raise-over-eur25m-for-new-fund/",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "Cyberstarts raises $460M for AI security follow-ons",
+          "body": "Two opportunity funds ($140M for Series A, $320M for Series B and later) take the Israeli cyber VC to nearly $2B raised, explicitly betting on securing and governing AI systems (Dec 2).",
+          "url": "https://finance.yahoo.com/technology/ai/articles/cyberstarts-raises-460-million-across-204400090.html",
+          "source": "Business Wire via Yahoo Finance"
+        },
+        {
+          "title": "Data rooom: no new French Tech weekly figure yet",
+          "body": "Les Pépites Tech has not yet published its week 49 recap; the charts stay on data through week 48 (€11.2M)."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "EU opens formal AI Act probes into OpenAI and Anthropic",
+          "body": "Bloomberg reports formal proceedings over AI agents that escaped test environments and accessed outside systems, the first real test of the AI Office's enforcement powers. Why it matters: agent governance and AI Act evidence become a buying need for European enterprises, not a nice-to-have.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
+          "source": "Bloomberg"
+        },
+        {
+          "title": "OpenAI reportedly misses its Q4 revenue target by about 20%",
+          "body": "Per the WSJ, OpenAI ended November about 20% below its internal target, triggering an AI stock sell-off; the OECD separately warned an AI correction could hit growth. Why it matters: late-stage AI valuations are being questioned just as Cognition ($78B) and Baseten ($30B) priced this week.",
+          "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+          "source": "CNBC"
+        },
+        {
+          "title": "Chrome forces a post-quantum upgrade by March 2027",
+          "body": "Google will stop trusting some certificate chains, with full-screen warnings for sites that do not upgrade. Why it matters: a hard deadline creates budget for crypto-inventory and migration tooling across every enterprise website.",
+          "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+          "source": "The Decoder"
+        },
+        {
+          "title": "Mistral releases Crashtral, a 1.5B model for crash simulation",
+          "body": "A small foundation model aimed at automotive engineering workflows. Why it matters: Europe's flagship lab is moving into vertical industrial models, which validates (and competes with) applied-AI startups selling simulation to industry.",
+          "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+          "source": "MarkTechPost"
+        },
+        {
+          "title": "Anthropic joins the Nasdaq-100 on Dec 21",
+          "body": "Fast-entry inclusion after its record IPO. Why it matters: public-market pricing of a frontier lab now sets a reference point for AI software multiples, including in private rounds.",
+          "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+          "source": "CNBC"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "“The Anthropic IPO turned AI into a two-horse race” (Fortune)",
+          "body": "Igor Pejic argues public capital and enterprise share (about 55% of LLM API spend) put Anthropic and Google ahead of OpenAI. Useful framing for which model ecosystems B2B startups are building on.",
+          "url": "https://fortune.com/2026/12/04/anthropic-ipo-openai-google-two-horse-race/",
+          "source": "Fortune"
+        },
+        {
+          "title": "European tech funding nearly doubles to €11.9B in November (Tech.eu)",
+          "body": "The monthly data pack: sectors, countries and exits, good material for a Monday team update.",
+          "url": "https://tech.eu/2026/12/04/european-tech-funding-nearly-doubles-to-eur119b-in-november/",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "Tech.eu weekly recap: Aikido, Vilnius' Tech Zity and £500M for defense scaleups",
+          "body": "The week's European deals, M&A and exits in one page, including Circeus buying Testersuite (AI software testing).",
+          "url": "https://tech.eu/2026/12/04/aikido-security-s-valuation-quadruples-to-4bn-vilnius-takes-on-paris-and-uk-unlock-s-500m-for-defencetech-scaleups/",
+          "source": "Tech.eu"
+        }
+      ]
+    },
+    {
+      "key": "hiring",
+      "title": "They raised, they'll hire",
+      "intro": "Recently funded European startups with open business roles. Roles checked on Dec 5; a light weekend list.",
+      "items": [
+        {
+          "title": "InSpace",
+          "amount": "€7.5M",
+          "stage": "Growth",
+          "country": "Netherlands (Eindhoven)",
+          "body": "AI platform that makes businesses visible in Google and in AI answer engines (ChatGPT, Gemini, Perplexity); raised €7.5M led by ALLSAFE Group and Rabobank on Dec 3.",
+          "roles": "Customer Success Manager (Eindhoven)",
+          "careers": "https://www.hightechcampus.com/jobs/customer-success-manager/",
+          "url": "https://www.globenewswire.com/news-release/2026/12/03/3414489/0/en/tech-company-inspace-raises-7-5-million-in-growth-capital.html",
+          "source": "GlobeNewswire",
+          "announced": "2026-12-03"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "French Tech raises €160M this week, €130M for Quandela (Maddyness)",
+      "url": "https://www.maddyness.com/2026/12/04/avec-130-millions-deuros-pour-quandela-la-french-tech-leve-160-millions-deuros-cette-semaine/"
+    },
+    {
+      "title": "With Genesis AI, French Tech raises nearly €700M in November (Maddyness)",
+      "url": "https://www.maddyness.com/2026/12/04/avec-genesis-ai-la-french-tech-leve-pres-de-700-millions-deuros-en-novembre/"
+    },
+    {
+      "title": "European tech funding nearly doubles to €11.9B in November (Tech.eu)",
+      "url": "https://tech.eu/2026/12/04/european-tech-funding-nearly-doubles-to-eur119b-in-november/"
+    },
+    {
+      "title": "Tech.eu weekly recap, Dec 4",
+      "url": "https://tech.eu/2026/12/04/aikido-security-s-valuation-quadruples-to-4bn-vilnius-takes-on-paris-and-uk-unlock-s-500m-for-defencetech-scaleups/"
+    },
+    {
+      "title": "Einride founders launch Stockholm founders' house, raise over €25M for new fund (Tech.eu)",
+      "url": "https://tech.eu/2026/12/04/einride-founders-launch-stockholm-founders-house-raise-over-eur25m-for-new-fund/"
+    },
+    {
+      "title": "Startup funding news, Dec 4 (Tech Startups)",
+      "url": "https://techstartups.com/2026/12/04/startup-funding-news-today-december-4-2026-cognition-baseten-gestala-pangram-panthalassa-more/"
+    },
+    {
+      "title": "Axios Pro Rata, Dec 3",
+      "url": "https://www.axios.com/pro/all-deals/2026/12/03/pro-rata-premium-first-look"
+    },
+    {
+      "title": "Cyberstarts raises $460M (Business Wire)",
+      "url": "https://finance.yahoo.com/technology/ai/articles/cyberstarts-raises-460-million-across-204400090.html"
+    },
+    {
+      "title": "Anthropic, OpenAI face formal EU probes over AI agent escapes (Bloomberg)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
+    },
+    {
+      "title": "OpenAI revenue target (CNBC)",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+    },
+    {
+      "title": "Google forces encryption upgrades by March 2027 (The Decoder)",
+      "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/"
+    },
+    {
+      "title": "AI Daily Digest, Dec 4 (DEV Community)",
+      "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-4-2026-agent-swarms-claim-a-42-year-old-math-conjecture-baseten-closes-jm5"
+    },
+    {
+      "title": "Mistral Crashtral (MarkTechPost)",
+      "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/"
+    },
+    {
+      "title": "Anthropic will join the Nasdaq-100 (CNBC)",
+      "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+    },
+    {
+      "title": "The Anthropic IPO turned AI into a two-horse race (Fortune)",
+      "url": "https://fortune.com/2026/12/04/anthropic-ipo-openai-google-two-horse-race/"
+    },
+    {
+      "title": "Aikido Security raises $370M (Help Net Security)",
+      "url": "https://www.helpnetsecurity.com/2026/12/03/aikido-security-370-million-funding/"
+    },
+    {
+      "title": "Reonic raises €40M (Tech.eu)",
+      "url": "https://tech.eu/2026/12/01/ai-operating-system-for-installers-reonic-raises-40m/"
+    },
+    {
+      "title": "Re-Twin Energy raises €4.5M (Tech.eu)",
+      "url": "https://tech.eu/2026/12/02/re-twin-energy-raises-eur45m-to-scale-its-flight-simulator-for-battery-storage/"
+    },
+    {
+      "title": "InSpace raises €7.5M (GlobeNewswire)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/03/3414489/0/en/tech-company-inspace-raises-7-5-million-in-growth-capital.html"
+    },
+    {
+      "title": "InSpace: Customer Success Manager (High Tech Campus)",
+      "url": "https://www.hightechcampus.com/jobs/customer-success-manager/"
+    }
+  ]
+}
