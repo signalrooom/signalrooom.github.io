@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-06",
+  "headline": "F5's ~$700M deal for Zenity gives agent security its first big strategic exit, capping a week when Europe's clearest cluster was energy software for trades and buildings and AI rollups started buying small vertical SaaS.",
+  "summary": "Sunday week in review: no new European B2B software round since Saturday, so the brief steps back on four patterns (agent security priced from seed to exit, energy software for trades, vertical SaaS consolidation, mega-rounds over a thin middle) and what to watch next week.",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "intro": "Sunday week in review: no new European B2B software round since Saturday's edition, so here are the four patterns of the week and what to watch next week.",
+      "items": [
+        {
+          "title": "Agent security gets its first big strategic exit",
+          "body": "The week priced agent security at every stage: Vuon raised $10M to police what agents can query (Dec 1), Cyberstarts added $460M for “AI's control gap” (Dec 2), Aikido raised $370M at $4B in Ghent (Dec 3), and on Dec 4 F5 agreed to buy New York's Zenity for about $700M to pair its inline traffic control with per-agent identity and posture. Network and security incumbents now have a reason to buy rather than build. Worth digging: European agent identity, posture and authorization startups at Seed to Series A, which are now plausible targets for F5, Palo Alto, Cloudflare or Zscaler-type buyers.",
+          "url": "https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security/",
+          "source": "CyberScoop"
+        },
+        {
+          "title": "Energy software for trades and buildings: the week's clearest European cluster",
+          "body": "Reonic raised €40M+ led by Lazard Elaia for installer software (Berlin, Dec 1), Thermosphr €9M led by Noria for an HVAC autopilot (Paris and Berlin, Dec 2), and Re-Twin Energy €4.5M led by EnBW New Ventures for battery revenue twins (Berlin, Dec 2). All three sell vertical software to the physical energy transition, with DACH as the center of gravity. Worth digging: quoting and field-service software for adjacent trades (electricians, roofers, HVAC maintenance) and the data layer banks use to finance storage and heat pumps."
+        },
+        {
+          "title": "Consolidation of small European vertical SaaS picks up",
+          "body": "General Catalyst backed Aries Global with $500M to buy B2B technology businesses and push AI through them (Dec 1); Circeus bought Testersuite for AI software testing (Dec 3); Verdane-backed Talentech bought Stockholm's Jobylon (Dec 4); Omni's Infoshare+ closed its 12th UK council software deal (Dec 4); Smartness bought Italy's WuBook in hospitality software (Dec 5). Buy-and-build with an AI thesis is now a real exit route for subscale vertical SaaS. Worth digging: which Seed to Series B companies are natural add-ons for these platforms, and which could be buyers themselves.",
+          "url": "https://tech.eu/2026/12/01/aries-global-secures-500m-to-accelerate-ai-transformation-across-b2b-technology-businesses/",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "Mega-rounds at the top, a thin middle, and what to watch next week",
+          "body": "Cognition raised $3B+ at $78B and Baseten $3B at $30B (Dec 3), Discovery Loop closed a $1.2B seed (Dec 2), while Europe's €11.9B November was 38% Isomorphic Labs and French Tech's €160.4M week was €130M Quandela (Maddyness, Dec 4). Next week: Les Pépites Tech's week 49 recap (Monday), fallout from Nvidia's delayed 10-Q and internal control weaknesses (Dec 4), and Anthropic's Nasdaq-100 entry on Dec 21. Worth digging: whether Series A and B volumes in European B2B software hold up into year end once the outliers are stripped out."
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "intro": "Mostly M&A this weekend, plus two catch-ups from the week.",
+      "items": [
+        {
+          "title": "F5 to buy agent security firm Zenity for about $700M",
+          "body": "Announced Dec 4, closing expected in F5's fiscal Q2 2027. Zenity maps each agent's identity, reach and purpose; F5 adds enforcement in the traffic path of the apps, APIs and models agents call. The clearest strategic price tag yet for agent security.",
+          "url": "https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security/",
+          "source": "CyberScoop"
+        },
+        {
+          "title": "Smartness buys WuBook in hospitality software",
+          "body": "Italy's Smartness, which raised a €47M Series B in May led by United Ventures and CDP Venture Capital, acquires WuBook to widen its European hospitality software footprint (Dec 5). Another vertical SaaS consolidation move after its Mycomp deal.",
+          "url": "https://www.phocuswire.com/news/finance/smartness-acquires-wubook-expand-european-hospitality-software-market",
+          "source": "PhocusWire"
+        },
+        {
+          "title": "Talentech buys Jobylon",
+          "body": "Verdane and Viking Growth backed Talentech acquires Stockholm's Jobylon, an enterprise recruiting platform, to expand in the Nordics and beyond (Dec 4). Nordic HR software keeps consolidating under PE-backed platforms.",
+          "url": "https://dealroom.co/news/178908-talentech-buys-jobylon-to-expand-enterprise-hiring-in-the-nordics-and-be/",
+          "source": "Dealroom"
+        },
+        {
+          "title": "Catch-up: Aries Global raises $500M from General Catalyst for AI rollups",
+          "body": "The London-founded group will buy B2B technology businesses and deploy AI across them, with US acquisitions in cybersecurity in view (Tech.eu, Dec 1; Sifted). A well-funded new buyer for European vertical software.",
+          "url": "https://tech.eu/2026/12/01/aries-global-secures-500m-to-accelerate-ai-transformation-across-b2b-technology-businesses/",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "Data rooom: no new French Tech weekly figure yet",
+          "body": "Les Pépites Tech's week 49 recap (Nov 30 to Dec 6) is expected Monday; the Data rooom still ends at week 48 (€11.2M). Maddyness counted €160.4M across nine French rounds this week, €130M of it Quandela."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "Nvidia misses its 10-Q deadline and flags material weaknesses",
+          "body": "Nvidia delayed its quarterly filing and acknowledged material weaknesses in internal control over financial reporting, tied to the investigation into Jensen Huang (Dec 4). Why it matters: the bellwether of AI infrastructure now carries governance risk, which could weigh on AI multiples and compute-heavy late-stage rounds.",
+          "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q",
+          "source": "Axios"
+        },
+        {
+          "title": "Alibaba releases Qwen4-35B-A3B under Apache 2.0",
+          "body": "The first open-weight Qwen 4 model is a multimodal MoE with 3B active parameters and a 1M token context, built to run locally (Dec 4). Why it matters: one more week where open models good enough for on-prem agents got cheaper, after Amazon's Ergo; good news for European B2B apps selling data residency.",
+          "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+          "source": "MarkTechPost"
+        },
+        {
+          "title": "US permitting law makes data center developers pay for their power",
+          "body": "The new law requires developers to cover the generation and transmission their facilities need and sets deadlines for environmental reviews (Dec 5). Why it matters: compute costs pass further down to inference providers and, eventually, AI software margins.",
+          "url": "https://ai.info/daily/2026-12-05",
+          "source": "AI.info"
+        },
+        {
+          "title": "Sweden blocks ChatGPT and Claude for civil servants, who switch to their phones",
+          "body": "Maddyness looks at shadow AI after Sweden's ban (Dec 4): bans push usage to personal devices instead of stopping it. Why it matters: demand for governed, sovereign enterprise AI and for AI usage monitoring is rising in the European public sector.",
+          "url": "https://www.maddyness.com/2026/12/04/shadow-ai-interdiction-ia-travail-risques/",
+          "source": "Maddyness"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "“The Week's 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup” (Crunchbase News)",
+          "body": "The quickest way to see where US late-stage money went this week: coding agents, inference and agent infrastructure.",
+          "url": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
+          "source": "Crunchbase News"
+        },
+        {
+          "title": "Stratechery, “2026.49: Agent Questions”",
+          "body": "Ben Thompson's weekly roundup on agentic commerce, AWS strategy and its Ergo model, and chip policy; a good frame for the agent security and agent data layer rounds of the week.",
+          "url": "https://stratechery.com/2026/agent-questions/",
+          "source": "Stratechery"
+        },
+        {
+          "title": "“With €130M for Quandela, French Tech raises €160M this week” (Maddyness)",
+          "body": "Maddyness' weekly French Tech recap: nine rounds, one dominant deal.",
+          "url": "https://www.maddyness.com/2026/12/04/avec-130-millions-deuros-pour-quandela-la-french-tech-leve-160-millions-deuros-cette-semaine/",
+          "source": "Maddyness"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "F5 to buy AI agent security firm Zenity for about $700 million (CyberScoop)",
+      "url": "https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security/"
+    },
+    {
+      "title": "Smartness acquires WuBook (PhocusWire)",
+      "url": "https://www.phocuswire.com/news/finance/smartness-acquires-wubook-expand-european-hospitality-software-market"
+    },
+    {
+      "title": "Talentech buys Jobylon (Dealroom)",
+      "url": "https://dealroom.co/news/178908-talentech-buys-jobylon-to-expand-enterprise-hiring-in-the-nordics-and-be/"
+    },
+    {
+      "title": "Aries Global secures $500M (Tech.eu)",
+      "url": "https://tech.eu/2026/12/01/aries-global-secures-500m-to-accelerate-ai-transformation-across-b2b-technology-businesses/"
+    },
+    {
+      "title": "M&A and funding in France and Europe, Dec 5 (Proplace)",
+      "url": "https://proplace.co/actualites/fusions-acquisitions-et-levees-de-fonds-france-2026-12-05/"
+    },
+    {
+      "title": "Funding Recap: $3B AI Megadeals, Europe Rebounds (StartupCorners)",
+      "url": "https://startupcorners.com/digest/funding-digest-2026-12-05"
+    },
+    {
+      "title": "Nvidia acknowledges material weaknesses (Axios)",
+      "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"
+    },
+    {
+      "title": "Alibaba Qwen4-35B-A3B (MarkTechPost)",
+      "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/"
+    },
+    {
+      "title": "The Daily, Saturday Dec 5, 2026 (AI.info)",
+      "url": "https://ai.info/daily/2026-12-05"
+    },
+    {
+      "title": "Sweden blocks ChatGPT and Claude (Maddyness)",
+      "url": "https://www.maddyness.com/2026/12/04/shadow-ai-interdiction-ia-travail-risques/"
+    },
+    {
+      "title": "With €130M for Quandela, French Tech raises €160M this week (Maddyness)",
+      "url": "https://www.maddyness.com/2026/12/04/avec-130-millions-deuros-pour-quandela-la-french-tech-leve-160-millions-deuros-cette-semaine/"
+    },
+    {
+      "title": "The Week's 10 Biggest Funding Rounds (Crunchbase News)",
+      "url": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/"
+    },
+    {
+      "title": "2026.49: Agent Questions (Stratechery)",
+      "url": "https://stratechery.com/2026/agent-questions/"
+    }
+  ]
+}
