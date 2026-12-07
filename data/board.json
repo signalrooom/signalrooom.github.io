@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "companies": [
+    {
+      "name": "Sumary",
+      "website": "https://thehub.io/startups/sumary-aps",
+      "what": "AI operating system for accounting firms: bookkeeping, controlling and financial analysis",
+      "amount": "$25M (≈ €21.5M)",
+      "stage": "Seed",
+      "date": "Nov 2026",
+      "sector": "B2B software",
+      "country": "Denmark (Copenhagen)",
+      "careers": "https://thehub.io/startups/sumary-aps",
+      "verified": true,
+      "roles": "Founding Growth Lead (London), Founding Account Executive (London), Commercial Associate (London), Forward Deployed Accountant (London or Copenhagen), Student Assistant, Customer Success (Copenhagen)"
+    },
     {
       "name": "InSpace",
       "website": "https://www.globenewswire.com/news-release/2026/12/03/3414489/0/en/tech-company-inspace-raises-7-5-million-in-growth-capital.html",

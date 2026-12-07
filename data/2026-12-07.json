@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-07",
+  "headline": "No fresh European B2B round over the weekend; the story is encryption, as OpenAI and Anthropic say their models found weaknesses in some internet cryptography and the NSA reportedly had AI labs pause that research.",
+  "summary": "Press and Specter show no new European B2B software round and no large US software round since Sunday 9am. The weekend's AI disclosures turn post-quantum migration from a roadmap item into a 2027 budget line, while AI accounting keeps hiring on the back of November seeds.",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "items": [
+        {
+          "title": "Post-quantum migration just became urgent",
+          "body": "On Dec 2 the NSA told national security operators to “immediately accelerate” their move to post-quantum cryptography; this weekend (Dec 6) OpenAI and Anthropic said researchers testing unreleased models found weaknesses in some internet encryption, and Reuters reported Google, OpenAI and Anthropic paused AI encryption research at the NSA's request. Friday's edition already flagged post-quantum as “a deadline, not a roadmap”; now it has a trigger event CISOs can take to their boards. Worth digging: European crypto-agility and cryptographic inventory vendors (discovery of RSA/ECC usage, key management, PQC migration services) at Seed to Series A, and whether banks and industrials pull 2027 PQC budgets forward."
+        },
+        {
+          "title": "AI accounting: the seeds are now hiring go-to-market",
+          "body": "Sumary (Copenhagen, $25M seed led by Singular, Nov 10) is now hiring a Founding Growth Lead, a Founding Account Executive and a Commercial Associate in London; nextesy (Zurich, $10.4M, Nov 26) and Kabilio (Barcelona, $11.3M, Nov) raised in the same month, after the SMB back-office cluster flagged on Nov 27 and Nov 30. Seed money in this vertical is turning into sales teams within weeks, which usually precedes a Series A race. Worth digging: the adjacent layers (payroll like Valeria HR, audit and controlling, tax filing) and which accounting firms are signing as design partners."
+        },
+        {
+          "title": "New money is going to defense and dual use, not B2B software",
+          "body": "Smartfin held an €80M first close (Dec 6) for a €150M space and defense fund, following the UK MoD and Bridgepoint's £500M defense scaleup program (Dec 1) and Planet A widening beyond climate (Dec 2). Fund formation this month leans to sovereignty themes while generalist software funds stay quiet. Worth digging: dual-use software plays (secure comms, mission planning, compliance for defense suppliers) that fit a software ticket rather than hardware capex."
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "items": [
+        {
+          "title": "Smartfin hits €80M first close for a space and defense fund",
+          "body": "Belgian growth investor Smartfin reached €80M toward a €150M target (Dec 6) for European space, defense and dual-use companies. Another sign that new European fund vehicles are clustering around sovereignty themes.",
+          "url": "https://fundmomentum.vc/blog/smartfin-80m-first-close-space-defence-fund-2026",
+          "source": "Fund Momentum"
+        },
+        {
+          "title": "Data rooom: no new French Tech weekly figure yet",
+          "body": "Les Pépites Tech has not yet published its week 49 recap (Nov 30 to Dec 6); the Data rooom stays at week 48. Maddyness counted €160.4M across nine French rounds that week, €130M of it Quandela.",
+          "url": "https://www.maddyness.com/2026/12/04/avec-130-millions-deuros-pour-quandela-la-french-tech-leve-160-millions-deuros-cette-semaine/",
+          "source": "Maddyness"
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "OpenAI and Anthropic: our models found weaknesses in internet encryption",
+          "body": "Over the weekend (Dec 6) both labs said researchers testing unreleased models found weaknesses in some widely used encryption and that they are adding safeguards so their models cannot help build new attacks. Why it matters: frontier models are now a security event in their own right, and every enterprise using RSA or elliptic curve crypto has a new reason to inventory it.",
+          "url": "https://www.cnbc.com/amp/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+          "source": "CNBC"
+        },
+        {
+          "title": "NSA reportedly had Google, OpenAI and Anthropic pause AI encryption research",
+          "body": "Reuters reported (Dec 6) that all three complied; the NSA is weighing clearances for AI staff on encryption work and first look at major code-breaking findings. Bitcoin fell to nearly $40,000 on Saturday before recovering to about $47,300. Why it matters: AI security research may become regulated like export-controlled tech, which shapes who can sell offensive security tooling in Europe.",
+          "url": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request",
+          "source": "CoinDesk"
+        },
+        {
+          "title": "Agent buyers churn faster, says the 20VC Trio",
+          "body": "Rory O'Driscoll (Scale) and Jason Lemkin (SaaStr) argue that buyers procuring through agents are less swayed by sales tactics and quicker to churn when a product underperforms or gets expensive. Why it matters: retention and price per outcome become the diligence questions for AI-native SaaS, not pipeline.",
+          "url": "https://20vc.substack.com/p/20vc-newsletter-6th-december-2026",
+          "source": "20VC"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "20VC newsletter: VenCap's David Clark on fund performance",
+          "body": "Why a fund's first five years say little about its outcome, why fund sizes and ownership are out of balance, and how LPs co-invest in capital-hungry AI. Useful for anyone learning how LPs judge managers.",
+          "url": "https://20vc.substack.com/p/20vc-newsletter-6th-december-2026",
+          "source": "20VC"
+        },
+        {
+          "title": "Vestbee: top European rounds closed in November",
+          "body": "49 rounds from Orakl Oncology to Sumary, with a useful B2B software short list (conlio, Perry AI, Valeria, Playbook, Ancep).",
+          "url": "https://www.vestbee.com/insights/articles/top-european-funding-rounds-closed-in-november-2026",
+          "source": "Vestbee"
+        },
+        {
+          "title": "Tech.eu weekly recap: 70+ deals, over €1.7B",
+          "body": "Aikido's $4B valuation, Vilnius versus Paris, and the UK's £500M for defense scaleups: the cleanest summary of last week in Europe.",
+          "url": "https://tech.eu/2026/12/04/aikido-security-s-valuation-quadruples-to-4bn-vilnius-takes-on-paris-and-uk-unlock-s-500m-for-defencetech-scaleups/",
+          "source": "Tech.eu"
+        }
+      ]
+    },
+    {
+      "key": "hiring",
+      "title": "They raised, they'll hire",
+      "intro": "Recently funded European startups with open business roles. Roles checked on Dec 7. A thin pick today: few new rounds over the weekend.",
+      "items": [
+        {
+          "title": "Sumary",
+          "amount": "$25M (≈ €21.5M)",
+          "stage": "Seed",
+          "country": "Denmark (Copenhagen), offices in London",
+          "body": "AI operating system for accounting firms (bookkeeping, controlling, analysis), used by Deloitte, Grant Thornton and Baker Tilly; raised a $25M seed led by Singular on Nov 10.",
+          "roles": "Founding Growth Lead (London), Founding Account Executive (London), Commercial Associate (London), Forward Deployed Accountant (London or Copenhagen), Student Assistant, Customer Success (Copenhagen)",
+          "careers": "https://thehub.io/startups/sumary-aps",
+          "url": "https://tech.eu/2026/11/10/sumary-secures-25m-to-expand-its-accounting-software-across-europe/",
+          "source": "Tech.eu",
+          "announced": "2026-11-10"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "CNBC: OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+      "url": "https://www.cnbc.com/amp/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
+    },
+    {
+      "title": "CoinDesk: Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request",
+      "url": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request"
+    },
+    {
+      "title": "Tech.eu: Sumary secures $25M to expand its accounting software across Europe",
+      "url": "https://tech.eu/2026/11/10/sumary-secures-25m-to-expand-its-accounting-software-across-europe/"
+    },
+    {
+      "title": "Fund Momentum: Smartfin hits €80M first close for space and defense fund",
+      "url": "https://fundmomentum.vc/blog/smartfin-80m-first-close-space-defence-fund-2026"
+    },
+    {
+      "title": "20VC newsletter, Dec 6, 2026",
+      "url": "https://20vc.substack.com/p/20vc-newsletter-6th-december-2026"
+    },
+    {
+      "title": "Vestbee: Top European funding rounds closed in November 2026",
+      "url": "https://www.vestbee.com/insights/articles/top-european-funding-rounds-closed-in-november-2026"
+    },
+    {
+      "title": "Tech.eu weekly recap, Dec 4, 2026",
+      "url": "https://tech.eu/2026/12/04/aikido-security-s-valuation-quadruples-to-4bn-vilnius-takes-on-paris-and-uk-unlock-s-500m-for-defencetech-scaleups/"
+    },
+    {
+      "title": "Maddyness: With €130M for Quandela, French Tech raises €160M this week",
+      "url": "https://www.maddyness.com/2026/12/04/avec-130-millions-deuros-pour-quandela-la-french-tech-leve-160-millions-deuros-cette-semaine/"
+    }
+  ]
+}
