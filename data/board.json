@@ -1,6 +1,45 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "companies": [
+    {
+      "name": "Viktor",
+      "website": "https://viktor.com",
+      "what": "AI coworker that works inside Slack and Teams",
+      "amount": "$100M (≈ €86M)",
+      "stage": "Series B",
+      "date": "Dec 2026",
+      "sector": "B2B software",
+      "country": "Poland (Warsaw)",
+      "careers": "https://viktor.com/careers",
+      "verified": true,
+      "roles": "Growth Account Executive (Warsaw or Dublin), AI Performance Consultant (Warsaw), Partner Development Manager (Warsaw), Product Manager (Warsaw, Munich or remote Europe), User Operations (Warsaw), Legal Counsel (Warsaw or remote Europe)"
+    },
+    {
+      "name": "Dotfile",
+      "website": "https://www.dotfile.com",
+      "what": "AI agents that run KYB and AML compliance reviews for financial institutions",
+      "amount": "$12M (≈ €10.3M)",
+      "stage": "Series A",
+      "date": "Dec 2026",
+      "sector": "B2B software",
+      "country": "France (Paris)",
+      "careers": "https://www.welcometothejungle.com/fr/jobs?query=Dotfile",
+      "verified": false,
+      "roles": ""
+    },
+    {
+      "name": "Arondite",
+      "website": "https://www.arondite.com",
+      "what": "AI-native mission orchestration software for defense teams",
+      "amount": "$30M (≈ €26M)",
+      "stage": "Series A",
+      "date": "Dec 2026",
+      "sector": "B2B software",
+      "country": "UK (London)",
+      "careers": "https://www.welcometothejungle.com/en/jobs?query=Arondite",
+      "verified": false,
+      "roles": ""
+    },
     {
       "name": "Sumary",
       "website": "https://thehub.io/startups/sumary-aps",

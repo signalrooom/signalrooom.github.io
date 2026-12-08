@@ -1,19 +1,14 @@
 {
- "source": "Les Pépites Tech weekly recaps of French startup funding, 10 weeks (Sep 21 to Nov 29, 2026)",
- "period": "Sep 21 to Nov 29, 2026",
+ "source": "Les Pépites Tech weekly recaps of French startup funding, 10 weeks (Sep 28 to Dec 6, 2026)",
+ "period": "Sep 28 to Dec 6, 2026",
  "kpis": {
-  "total": 1725.5,
-  "deals": 109,
-  "median": 5,
-  "ai_share": 35,
+  "total": 1718.5,
+  "deals": 108,
+  "median": 4.8,
+  "ai_share": 33,
   "weeks": 10
  },
  "weeks": [
-  {
-   "week": "Week of Sep 21",
-   "total": 193.6,
-   "deals": 13
-  },
   {
    "week": "Week of Sep 28",
    "total": 55,
@@ -58,6 +53,11 @@
    "week": "Week of Nov 23",
    "total": 11.2,
    "deals": 5
+  },
+  {
+   "week": "Week of Nov 30",
+   "total": 186.6,
+   "deals": 12
   }
  ],
  "stages": [
@@ -67,7 +67,7 @@
   },
   {
    "label": "Seed",
-   "value": 53
+   "value": 55
   },
   {
    "label": "Series A",
@@ -75,7 +75,7 @@
   },
   {
    "label": "Series B",
-   "value": 6
+   "value": 5
   },
   {
    "label": "Series C+",
@@ -83,39 +83,39 @@
   },
   {
    "label": "Other",
-   "value": 14
+   "value": 12
   }
  ],
  "sectors": [
   {
    "label": "AI & software",
-   "deals": 38,
-   "amount": 461.9
+   "deals": 36,
+   "amount": 441.4
   },
   {
    "label": "Hardware & robotics",
    "deals": 19,
-   "amount": 732.3
-  },
-  {
-   "label": "Health & bio",
-   "deals": 19,
-   "amount": 229.6
+   "amount": 773.0
   },
   {
    "label": "Climate & energy",
-   "deals": 16,
-   "amount": 133.3
+   "deals": 18,
+   "amount": 146.8
   },
   {
-   "label": "Data & fintech",
-   "deals": 8,
-   "amount": 117.7
+   "label": "Health & bio",
+   "deals": 18,
+   "amount": 190.1
   },
   {
    "label": "Consumer",
-   "deals": 6,
-   "amount": 25.6
+   "deals": 7,
+   "amount": 29.3
+  },
+  {
+   "label": "Data & fintech",
+   "deals": 7,
+   "amount": 112.8
   },
   {
    "label": "Cybersecurity",
@@ -126,42 +126,42 @@
  "investors": [
   {
    "label": "Bpifrance",
-   "value": 21
+   "value": 25
   },
   {
    "label": "Kima Ventures",
    "value": 11
   },
   {
-   "label": "Aquiti Gestion",
-   "value": 4
+   "label": "Business Angels",
+   "value": 7
   },
   {
    "label": "Paris Business Angels",
-   "value": 4
+   "value": 5
   },
   {
    "label": "UI Investissement",
-   "value": 4
+   "value": 5
   },
   {
-   "label": "Business Angels",
-   "value": 4
-  },
-  {
-   "label": "Elaia",
+   "label": "Speedinvest",
    "value": 3
   },
   {
-   "label": "Global Founders Capital",
+   "label": "Omnes Capital",
    "value": 3
   },
   {
-   "label": "Ovni Capital",
+   "label": "Varsity",
    "value": 3
   },
   {
-   "label": "Plug and Play Ventures",
+   "label": "Serena",
+   "value": 3
+  },
+  {
+   "label": "Aquiti Gestion",
    "value": 3
   }
  ],
@@ -177,9 +177,9 @@
    "stage": "Series C+"
   },
   {
-   "label": "HighLife",
-   "value": 90,
-   "stage": "Other"
+   "label": "Quandela",
+   "value": 130,
+   "stage": "Series C+"
   },
   {
    "label": "Flying Whales",
@@ -202,9 +202,9 @@
    "stage": "Other"
   },
   {
-   "label": "Biolevate",
+   "label": "Vates",
    "value": 30,
-   "stage": "Series A"
+   "stage": "Other"
   }
  ]
 }

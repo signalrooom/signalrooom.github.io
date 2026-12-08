@@ -44,6 +44,10 @@
     {
       "start": "2026-11-23",
       "total": 11.2
+    },
+    {
+      "start": "2026-11-30",
+      "total": 186.6
     }
   ],
   "deals": [
@@ -1369,6 +1373,180 @@
         "Business Angels",
         "Bpifrance",
         "Région Bretagne"
+      ]
+    },
+    {
+      "week": "2026-11-30",
+      "name": "Quandela",
+      "amount": 130,
+      "stage": "Series C+",
+      "sector": "Hardware & robotics",
+      "investors": [
+        "574 Invest",
+        "Bpifrance",
+        "EIC Fund",
+        "Crédit Mutuel Innovation",
+        "Omnes Capital",
+        "ALC Capital",
+        "Firgun Ventures",
+        "Equans"
+      ]
+    },
+    {
+      "week": "2026-11-30",
+      "name": "Fundora",
+      "amount": 10,
+      "stage": "Seed",
+      "sector": "Data & fintech",
+      "investors": [
+        "Pariente family office"
+      ]
+    },
+    {
+      "week": "2026-11-30",
+      "name": "Thermosphr",
+      "amount": 9,
+      "stage": "Series A",
+      "sector": "Climate & energy",
+      "investors": [
+        "Noria",
+        "Alpha Star",
+        "Kopa Ventures",
+        "Entrepreneurs First",
+        "seed+speed Ventures"
+      ]
+    },
+    {
+      "week": "2026-11-30",
+      "name": "Silent Waves",
+      "amount": 8,
+      "stage": "Seed",
+      "sector": "Hardware & robotics",
+      "investors": [
+        "Pléiade Venture",
+        "French Tech Seed",
+        "BNP Paribas Développement",
+        "C2AD",
+        "Avenir Industrie Auvergne-Rhône-Alpes"
+      ]
+    },
+    {
+      "week": "2026-11-30",
+      "name": "Tolergyx",
+      "amount": 8,
+      "stage": "Seed",
+      "sector": "Health & bio",
+      "investors": [
+        "Paris Business Angels",
+        "UI Investissement",
+        "Crédit Agricole Centre France",
+        "Angels Santé",
+        "Occitanie Angels",
+        "Deeperly",
+        "Cléry",
+        "Key Ventures",
+        "Bpifrance",
+        "Business Angels"
+      ]
+    },
+    {
+      "week": "2026-11-30",
+      "name": "Melia",
+      "amount": 4.5,
+      "stage": "Seed",
+      "sector": "Climate & energy",
+      "investors": [
+        "Les Saules",
+        "50 Partners",
+        "Bpifrance",
+        "BNP Paribas",
+        "Business Angels"
+      ]
+    },
+    {
+      "week": "2026-11-30",
+      "name": "Initiativ",
+      "amount": 4,
+      "stage": "Seed",
+      "sector": "Data & fintech",
+      "investors": [
+        "Isai",
+        "Vireo Ventures",
+        "Kima Ventures",
+        "1st Kind",
+        "U-Investors",
+        "Holmarcom Group"
+      ]
+    },
+    {
+      "week": "2026-11-30",
+      "name": "Atypique",
+      "amount": 3.7,
+      "stage": "Series A",
+      "sector": "Consumer",
+      "investors": [
+        "Banque des Territoires",
+        "Impactivist",
+        "50 Partners",
+        "BNP Paribas",
+        "CIC",
+        "Crédit Agricole Centre-Est"
+      ]
+    },
+    {
+      "week": "2026-11-30",
+      "name": "Zero Industries",
+      "amount": 3.2,
+      "stage": "Seed",
+      "sector": "Hardware & robotics",
+      "investors": [
+        "Expeditions Fund",
+        "Project Europe",
+        "Heartfelt Capital"
+      ]
+    },
+    {
+      "week": "2026-11-30",
+      "name": "Touwi",
+      "amount": 3,
+      "stage": "Series A",
+      "sector": "Health & bio",
+      "investors": [
+        "NCI",
+        "Unexo",
+        "Crédit Agricole Innove en Normandie",
+        "Bpifrance",
+        "Caisse d'Épargne Normandie",
+        "Crédit Mutuel"
+      ]
+    },
+    {
+      "week": "2026-11-30",
+      "name": "Raison",
+      "amount": 2,
+      "stage": "Pre-seed",
+      "sector": "AI & software",
+      "investors": [
+        "360 Capital",
+        "Alexandre Fretti",
+        "Francis Lelong",
+        "Yann Lechelle",
+        "Alexandre Défossez",
+        "Driss Ibenmansour"
+      ]
+    },
+    {
+      "week": "2026-11-30",
+      "name": "MyCareProcess",
+      "amount": 1.2,
+      "stage": "Seed",
+      "sector": "Health & bio",
+      "investors": [
+        "Caisse d'Épargne Normandie",
+        "BNP Paribas",
+        "Bpifrance",
+        "Région Normandie",
+        "Business Angels"
       ]
     }
   ]

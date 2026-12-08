@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-08",
+  "headline": "Paris-based Dotfile raises a $12M Series A for AI agents that run KYB and AML checks, while Warsaw's Viktor hits a $2B valuation with a $100M Series B and Ora's $75M makes “agent-ready” software a category.",
+  "summary": "Compliance AI for finance logs its third round in eight days, agent integration tooling appears on both sides of the Atlantic, and French Tech's week 49 (€186.6M) is 70% quantum.",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "items": [
+        {
+          "title": "Making software usable by AI agents becomes a category",
+          "body": "Ora raised $75M at a $435M valuation on Dec 8 to make websites work for agents, the same day Specter logged Edinburgh's Indices ($3M pre-seed, Dec 7) for API-free integrations for agents and London's Tuner ($1.5M, Dec 7) for voice-agent testing. It follows Vuon ($10M, Dec 2) on what agents can query. Worth digging: European players making B2B portals (e-procurement, insurance broker extranets, supplier onboarding) readable and actionable by agents."
+        },
+        {
+          "title": "AI compliance for financial services keeps raising",
+          "body": "Paris-based Dotfile raised a $12M Series A on Dec 8 for AI agents that run KYB and AML reviews, after Veridox (document fraud, $6.5M seed, Dec 1) and Assuric (compliance for regulated AI, Dec 4). Three compliance rounds in eight days, all selling to regulated finance. Worth digging: AML tooling for the non-bank obliged entities (notaries, real estate, crypto under MiCA) ahead of the new EU AML authority."
+        },
+        {
+          "title": "The AI coworker in Slack and Teams gets a $2B price",
+          "body": "Warsaw's Viktor raised a $100M Series B at $2B on Dec 7, ten months after launch, for an AI employee that lives in Slack and Teams; Paris's Raison raised a €2M pre-seed on Dec 2 for a training agent in the same tools. Worth digging: vertical coworkers for mid-market teams in France and DACH (finance ops, HR, procurement) that a horizontal player will not prioritize."
+        },
+        {
+          "title": "Post-quantum money follows the encryption scare",
+          "body": "One day after OpenAI and Anthropic said their models found weaknesses in some internet cryptography (Dec 6 to 7), QIZ Security announced a $19M Series A led by Team8 for cryptographic posture management (Dec 7), five months after a $17M seed. Worth digging: European crypto-inventory and PQC migration tools, and which banks and operators are already budgeting the work for 2027."
+        }
+      ]
+    },
+    {
+      "key": "eu",
+      "title": "Europe rounds",
+      "intro": "A thin Monday-to-Tuesday window: one clear B2B software Series A (Dotfile), two UK pre-seeds on agent tooling found via Specter, and two larger rounds outside the sweet spot.",
+      "items": [
+        {
+          "title": "Dotfile",
+          "amount": "$12M (≈ €10.3M)",
+          "stage": "Series A",
+          "country": "France (Paris)",
+          "investors": "Proofpoint Capital and Companyon Ventures (co-leads), with Seaya Ventures, Serena and Hexa",
+          "body": "AI agents that run KYB, risk scoring and AML reviews for 100+ financial institutions in 15 countries; $22M raised in total, New York office planned for early 2027. Link: third compliance round in eight days after Veridox (Dec 1) and Assuric (Dec 4). Fit: European B2B compliance software at Series A, in the €2M to €15M range.",
+          "fit": true,
+          "url": "https://www.maddyness.com/2026/12/08/dotfile-leve-12-millions-de-dollars-pour-automatiser-la-conformite-grace-a-lia/",
+          "source": "Maddyness",
+          "announced": "2026-12-08"
+        },
+        {
+          "title": "Indices",
+          "amount": "$3M (≈ €2.6M)",
+          "stage": "Pre-seed",
+          "country": "UK (Edinburgh)",
+          "investors": "5 investors (not disclosed)",
+          "body": "API-free integration layer so AI agents and apps can connect to any system; founded 2026, claims 100 clients. Link: same agent-integration problem as Ora's $75M in the US today. Fit: B2B infrastructure, but very early.",
+          "source": "Specter",
+          "announced": "2026-12-07"
+        },
+        {
+          "title": "Tuner",
+          "amount": "$1.5M (≈ €1.3M)",
+          "stage": "Pre-seed",
+          "country": "UK (London)",
+          "investors": "4 investors (not disclosed)",
+          "body": "Observability and testing for voice AI agents in production calls. Link: agent reliability tooling, like Indices and Vuon. Fit: B2B software, too early for a Series A fund.",
+          "source": "Specter",
+          "announced": "2026-12-07"
+        },
+        {
+          "title": "Viktor",
+          "amount": "$100M (≈ €86M)",
+          "stage": "Series B",
+          "country": "Poland (Warsaw)",
+          "investors": "DST Global (lead)",
+          "body": "AI coworker that works inside Slack and Teams; $2B valuation ten months after launch, after a $75M Series A led by Accel in May. Link: Raison (Paris, Dec 2) builds a training agent for the same tools. Fit: B2B productivity AI, but a late, large round.",
+          "url": "https://sifted.eu/articles/viktor-ai-startup-funding-round",
+          "source": "Sifted",
+          "announced": "2026-12-07"
+        },
+        {
+          "title": "Arondite",
+          "amount": "$30M (≈ €26M)",
+          "stage": "Series A",
+          "country": "UK (London), office in Oslo",
+          "investors": "HV Capital (lead), with Schroders Capital and Paladin Capital Group; Index Ventures, Concept Ventures and Creator Fund returning",
+          "body": "Cobalt, an AI-native mission orchestration platform that connects military hardware, software and data; used by UK Defence and expanding to Norway. Fit: software, but defense rather than B2B.",
+          "url": "https://ventureburn.com/arondite-raises-30m-expand-ai-defence-platform-europe/",
+          "source": "Ventureburn",
+          "announced": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "key": "us",
+      "title": "Big US rounds",
+      "intro": "A quiet Monday in the US. What did raise points to two themes: companies owning the data behind their AI (DatologyAI at $1B) and the plumbing that lets agents use software built for humans (Ora). The second one already has European seeds (Indices, Tuner).",
+      "items": [
+        {
+          "title": "DatologyAI",
+          "amount": "$100M",
+          "stage": "Series B",
+          "country": "US (San Mateo)",
+          "investors": "Bain Capital Ventures and NEA (co-leads), with Battery Ventures, HRT Ventures, Amplify Partners, Felicis and Radical Ventures",
+          "body": "Curation Studio turns public, licensed and proprietary data into training sets for companies building their own models, inside their cloud or on-premises; $1B valuation.",
+          "url": "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html",
+          "source": "PR Newswire",
+          "announced": "2026-12-07"
+        },
+        {
+          "title": "Ora",
+          "amount": "$75M",
+          "stage": "Seed and Series A",
+          "country": "US (San Francisco), team in Tel Aviv",
+          "investors": "Sequoia Capital and Index Ventures (seed), Bessemer Venture Partners (Series A lead); angels include Andrew Ng and Marc Benioff",
+          "body": "Finds where agents struggle on a website and gives tools to adapt it for agents without breaking the human experience; $435M valuation with 25 staff.",
+          "url": "https://mondetech.fr/ora-leve-75-m-pour-adapter-le-web-aux-agents-ia/",
+          "source": "MondeTech",
+          "announced": "2026-12-08"
+        },
+        {
+          "title": "QIZ Security",
+          "amount": "$19M",
+          "stage": "Series A",
+          "country": "US",
+          "investors": "Team8 (lead)",
+          "body": "Cryptographic posture management and post-quantum migration for enterprises; follows a $17M seed in July.",
+          "url": "https://www.thecodew.com/2026/12/startup-funding-watch-december-8.html",
+          "source": "The CODEW",
+          "announced": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "items": [
+        {
+          "title": "French Tech, week 49: €186.6M in 12 rounds, 70% of it Quandela",
+          "body": "Les Pépites Tech counts €186.6M for the week of Nov 30, but Quandela's €130M is 70% of it; the other 11 rounds add up to €56.6M, with Thermosphr (€9M Series A) and Raison (€2M) the only B2B software deals. The Data rooom now includes this week.",
+          "url": "https://lespepitestech.com/blog/2026/12/07/1866-millions-deuros-leves-par-les-startups-francaises-semaine-49-2026",
+          "source": "Les Pépites Tech"
+        },
+        {
+          "title": "Quobly extends its Series A to €140M",
+          "body": "Grenoble's silicon quantum computing startup adds €25M (Dec 8) and talks about a stock market listing around 2030. With Quandela, French quantum has raised €155M in a week, more than all French B2B software combined.",
+          "url": "https://www.maddyness.com/2026/12/08/quantique-quobly-porte-sa-serie-a-a-140-millions-deuros-pour-industrialiser-son-pari-du-silicium/",
+          "source": "Maddyness"
+        },
+        {
+          "title": "Europe: 70+ deals and over €1.7B in the week to Dec 4",
+          "body": "Tech.eu's weekly recap is led by Aries Global ($500M), Aikido ($370M), MWM ($150M), Riverlane ($140M) and Quandela (€130M), with more than 10 exits including F2G's £1.2B sale and Acast's purchase of Libsyn.",
+          "url": "https://tech.eu/2026/12/07/european-tech-weekly-recap-eur17b-in-deals-and-novembers-highlights",
+          "source": "Tech.eu"
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "Amazon releases Chronos-3 forecasting models",
+          "body": "Downloadable models that forecast numeric series and can read written context about upcoming events; Amazon reports about 30% lower error with text. Why it matters: demand planning and FP&A startups that sell forecasting as their moat now compete with a free baseline.",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/",
+          "source": "The Neuron"
+        },
+        {
+          "title": "Apple weighs an app store for AI agents",
+          "body": "Bloomberg reports Apple is considering a storefront for third-party agents, or letting apps bundle agents that Siri can call; nothing is confirmed. Why it matters: if agents get a distribution channel, being agent-ready (the Ora bet) becomes a go-to-market question for every B2B app.",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/",
+          "source": "The Neuron"
+        },
+        {
+          "title": "OpenEuroLLM ships Prelude 9B, fully open",
+          "body": "A 35-language base model under Apache 2.0, with weights, training data, code and logs. Why it matters: a credible sovereign base for European vertical software that needs auditability, though it is a foundation for builders, not an assistant.",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/",
+          "source": "The Neuron"
+        },
+        {
+          "title": "Agents still can't run AI research",
+          "body": "Meta FAIR's Mini-Frontier-Lab benchmark (29 tasks) shows the best model meeting the expert bar on 3.4% of tasks at first try. Why it matters: a useful counterweight to agent hype when underwriting “autonomous” claims in pitch decks.",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/",
+          "source": "The Neuron"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "20VC: VenCap's David Clark, then Rory O'Driscoll and Jason Lemkin",
+          "body": "Clark on why early DPI and TVPI predict little and why selling winners early hurts; O'Driscoll and Lemkin argue ownership targets must come down in the AI era. Good grounding for fund-model conversations.",
+          "url": "https://20vc.substack.com/p/20vc-newsletter-6th-december-2026",
+          "source": "20VC"
+        },
+        {
+          "title": "Stratechery: Encryption and AI, elliptic-curve cryptography, NSA nationalization",
+          "body": "Ben Thompson's Dec 7 take on the week's encryption disclosures and what government involvement in AI labs could mean.",
+          "url": "https://stratechery.com/",
+          "source": "Stratechery"
+        },
+        {
+          "title": "Crunchbase: the week's 10 biggest rounds",
+          "body": "Cognition and Baseten's $3B rounds lead the list; a quick read on where late-stage AI capital went last week.",
+          "url": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
+          "source": "Crunchbase News"
+        }
+      ]
+    },
+    {
+      "key": "hiring",
+      "title": "They raised, they'll hire",
+      "intro": "Recently funded European startups with open business roles. Roles checked on Dec 8.",
+      "items": [
+        {
+          "title": "Viktor",
+          "amount": "$100M (≈ €86M)",
+          "stage": "Series B",
+          "country": "Poland (Warsaw), offices in Dublin and Munich",
+          "body": "AI coworker inside Slack and Teams; raised a $100M Series B at $2B on Dec 7.",
+          "roles": "Growth Account Executive (Warsaw or Dublin), AI Performance Consultant (Warsaw), Partner Development Manager (Warsaw), Product Manager (Warsaw, Munich or remote Europe), User Operations (Warsaw), Legal Counsel (Warsaw or remote Europe), Executive Assistant, Marketing Leadership (Dublin or remote Europe), Creative Operations Manager (Warsaw)",
+          "careers": "https://viktor.com/careers",
+          "url": "https://sifted.eu/articles/viktor-ai-startup-funding-round",
+          "source": "Sifted",
+          "announced": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dotfile raises $12M to automate compliance with AI (Maddyness)",
+      "url": "https://www.maddyness.com/2026/12/08/dotfile-leve-12-millions-de-dollars-pour-automatiser-la-conformite-grace-a-lia/"
+    },
+    {
+      "title": "AI startup Viktor raises $100M Series B at $2B valuation (Sifted)",
+      "url": "https://sifted.eu/articles/viktor-ai-startup-funding-round"
+    },
+    {
+      "title": "Arondite raises $30M to expand its AI defense platform across Europe (Ventureburn)",
+      "url": "https://ventureburn.com/arondite-raises-30m-expand-ai-defence-platform-europe/"
+    },
+    {
+      "title": "Ora raises $75M to adapt the web to AI agents (MondeTech)",
+      "url": "https://mondetech.fr/ora-leve-75-m-pour-adapter-le-web-aux-agents-ia/"
+    },
+    {
+      "title": "DatologyAI raises $100M Series B at $1B valuation (PR Newswire)",
+      "url": "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html"
+    },
+    {
+      "title": "Startup Funding Watch: December 8, 2026 (The CODEW)",
+      "url": "https://www.thecodew.com/2026/12/startup-funding-watch-december-8.html"
+    },
+    {
+      "title": "€186.6M raised by French startups, week 49, 2026 (Les Pépites Tech)",
+      "url": "https://lespepitestech.com/blog/2026/12/07/1866-millions-deuros-leves-par-les-startups-francaises-semaine-49-2026"
+    },
+    {
+      "title": "Quobly extends its Series A to €140M (Maddyness)",
+      "url": "https://www.maddyness.com/2026/12/08/quantique-quobly-porte-sa-serie-a-a-140-millions-deuros-pour-industrialiser-son-pari-du-silicium/"
+    },
+    {
+      "title": "European tech weekly recap: €1.7B in deals (Tech.eu)",
+      "url": "https://tech.eu/2026/12/07/european-tech-weekly-recap-eur17b-in-deals-and-novembers-highlights"
+    },
+    {
+      "title": "Everything that happened in AI on Dec 7 (The Neuron)",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/"
+    },
+    {
+      "title": "Viktor careers",
+      "url": "https://viktor.com/careers"
+    }
+  ]
+}
