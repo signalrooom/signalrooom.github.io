@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-09",
+  "headline": "Paris-based White Circle raises $60M at a $500M valuation to police what enterprise AI does, the same day Kleiner Perkins backs AI gateway LiteLLM ($24.7M), while Ghent's Donna ($12M Series A) and Paris's Trame Labs ($4M) lead the in-thesis rounds.",
+  "summary": "The AI control layer gets priced on both sides of the Atlantic, French finance-ops AI logs another round, and AI coworkers spread from Slack into field sales. A thin morning for fresh European deals otherwise.",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "items": [
+        {
+          "title": "The AI control layer is now a funded category, with a Paris champion",
+          "body": "White Circle (Paris) raised a $60M Series A at $500M on Dec 8, less than seven months after its seed; the same day LiteLLM raised $24.7M (Kleiner Perkins) for its AI gateway, after Vuon's $10M (Dec 2), Aikido's $370M (Dec 3) and F5's ~$700M deal for Zenity (Dec 6). Buyers are paying for the layer that watches, routes and blocks what models and agents do. Worth digging: earlier European teams doing AI policy enforcement or model routing for regulated buyers (banks, insurers, public sector) ahead of EU AI Act obligations."
+        },
+        {
+          "title": "Finance ops AI: another French round in two days",
+          "body": "Trame Labs ($4M, Dec 9) builds a data layer for CFO teams, a day after Dotfile's $12M for KYB and AML agents (Dec 8), extending the SMB finance back office theme flagged on Nov 30. Both founding teams come out of French fintech (Qonto, SumUp). Worth digging: mid-market FP&A, cash forecasting and consolidation tools built on top of this data layer, and the next ex-Qonto spinouts."
+        },
+        {
+          "title": "The AI coworker moves from Slack to the field",
+          "body": "Viktor hit $2B with a $100M Series B for an AI coworker in Slack and Teams (Dec 7); on Dec 8 Concept raised an $18M seed (a16z) for agents onboarded like new hires and Ghent's Donna raised a $12M Series A for a voice assistant that briefs field reps and logs visits into the CRM. Worth digging: role-specific agents for frontline teams (field service, pharma and CPG reps, insurance brokers) in DACH and Benelux, where field sales forces are large."
+        }
+      ]
+    },
+    {
+      "key": "eu",
+      "title": "Europe rounds",
+      "intro": "A thin window: three B2B software rounds in thesis plus one larger commerce infrastructure deal.",
+      "items": [
+        {
+          "title": "Donna",
+          "amount": "$12M (≈ €10.3M)",
+          "stage": "Series A",
+          "country": "Belgium (Ghent)",
+          "investors": "Newion (lead), with Fortino Capital, Pitchdrive, Syndicate One, NewSchool VC, Frontline Ventures, Everywhere Ventures, We Love Founders and BNP Paribas Fortis",
+          "body": "Voice AI assistant for field sales reps: briefs them before visits, logs meeting notes into Salesforce, SAP or Microsoft CRMs and drafts follow-ups. Funds go to team growth and international expansion. Link: AI coworker wave (Viktor, Dec 7; Concept, Dec 8). Fit: Benelux B2B applied AI for sales productivity, Series A.",
+          "fit": true,
+          "url": "https://tech.eu/2026/12/08/donna-secures-12m-series-a-to-expand-its-ai-powered-field-sales-platform-globally/",
+          "source": "Tech.eu",
+          "announced": "2026-12-08"
+        },
+        {
+          "title": "Trame Labs",
+          "amount": "$4M (≈ €3.4M)",
+          "stage": "Seed",
+          "country": "France",
+          "investors": "Sistafund (lead), with Passion Capital, Arāya Ventures and angels including Pierre-Antoine Dusoulier (iBanFirst)",
+          "body": "Data platform for finance teams that pulls bank, accounting and sales data into one rules-based model, lets them build AI reporting, budgeting and cash forecasting, and traces every figure back to the transaction. Launched in September, about 20 customers (Indy, Typology, Sunrise). Founded by Mathilde Dujon (ex-Qonto, Regate) and Nolwenn Belliard (ex-SumUp). Link: Dotfile (Dec 8). Fit: European B2B software in data and finance productivity, early stage.",
+          "fit": true,
+          "url": "https://www.maddyness.com/2026/12/09/deux-anciennes-de-qonto-et-de-sumup-levent-4-millions-de-dollars-pour-trame-labs/",
+          "source": "Maddyness",
+          "announced": "2026-12-09"
+        },
+        {
+          "title": "White Circle",
+          "amount": "$60M (≈ €51.5M)",
+          "stage": "Series A",
+          "country": "France (Paris)",
+          "investors": "DST Global Partners (lead), with BOND, QuantumLight, Abstract, Saga VC, SV Angel and BoxGroup",
+          "body": "Control platform to test, red-team, monitor and block unsafe or unauthorized AI behavior for enterprises and AI-native companies (Lovable is a customer); $500M valuation, under seven months after its seed. Link: Aikido (Dec 3), Zenity exit (Dec 6), LiteLLM today. Fit: European B2B software in AI security, at a late-stage size.",
+          "url": "https://tech.eu/2026/12/08/white-circle-raises-60m-at-a-500m-valuation-to-build-a-control-layer-for-ai/",
+          "source": "Tech.eu",
+          "announced": "2026-12-08"
+        },
+        {
+          "title": "HiCCUP",
+          "amount": "$42M (≈ €36M)",
+          "stage": "Early stage",
+          "country": "Turkey (Istanbul)",
+          "investors": "Balderton and Bek Ventures (co-leads), with Atlantic Labs and G Squared",
+          "body": "Cross-border commerce infrastructure: one integration lets brands sell in 30+ countries, with listings, pricing, warehousing, customs and returns handled, AI across operations. About $100M annualized GMV, 30x since early 2025. Fit: weak, asset-heavy commerce operations rather than pure software, based outside the EU.",
+          "url": "https://tech.eu/2026/12/08/hiccup-raises-42m-to-help-retail-brands-scale-internationally-with-ai/",
+          "source": "Tech.eu",
+          "announced": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "key": "us",
+      "title": "Big US rounds",
+      "intro": "Kleiner Perkins led two enterprise AI rounds in one day, both about deploying AI inside customers' own environments under control: the “AI-first transformation partner” (Brain Co.) and the AI gateway (LiteLLM). Expect European clones of both, especially for sovereignty-minded buyers.",
+      "items": [
+        {
+          "title": "Brain Co.",
+          "amount": "$150M",
+          "stage": "Series B",
+          "country": "US (San Francisco)",
+          "investors": "Kleiner Perkins (lead), with Bezos Expeditions, Uncork Capital, Diffusion and Audacious Ventures",
+          "body": "Builds AI agents and workflows on institutional knowledge for insurers, banks, real estate firms and state governments (underwriting, claims, permitting, financial close); model-neutral and deployed in the customer's environment. $1B valuation.",
+          "url": "https://brain.co/blog/brain-co-raises-150-million-series-b",
+          "source": "Brain Co.",
+          "announced": "2026-12-08"
+        },
+        {
+          "title": "LiteLLM",
+          "amount": "$24.7M",
+          "stage": "Series A",
+          "country": "US (San Francisco)",
+          "investors": "Kleiner Perkins (lead)",
+          "body": "Open-source AI gateway that routes calls across model providers and lets companies control AI access and spend; reportedly above $25M ARR.",
+          "url": "https://www.prnewswire.com/news-releases/litellm-raises-24-7m-led-by-kleiner-perkins-to-become-the-control-layer-for-enterprise-ai-302960566.html",
+          "source": "PR Newswire",
+          "announced": "2026-12-08"
+        },
+        {
+          "title": "Concept",
+          "amount": "$18M",
+          "stage": "Seed",
+          "country": "US",
+          "investors": "Andreessen Horowitz (lead), with Abstract, Definition, Conviction and Ramp's co-founders",
+          "body": "Applied AI lab whose Operator agent is onboarded like a new hire, with company context and “corporate alignment” to do real work.",
+          "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+          "source": "TechCrunch",
+          "announced": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "items": [
+        {
+          "title": "SaaS without AI loses its multiple",
+          "body": "Maddyness reports (Dec 8) that valuation multiples of SaaS companies without an AI story are collapsing, echoing Dealroom's “SaaSpocalypse” tracking. For Seed to Series B software, the AI narrative is now a pricing input, not a bonus.",
+          "url": "https://www.maddyness.com/2026/12/08/saas-les-multiples-de-valorisation-des-entreprises-sans-ia-seffondrent/",
+          "source": "Maddyness"
+        },
+        {
+          "title": "IQM raises €82.5M after its Nasdaq debut",
+          "body": "Finland's IQM raised €82.5M on top of its listing (Dec 8), the same day Quobly extended its Series A to €140M: European quantum keeps pulling capital this month.",
+          "url": "https://tech.eu/2026/12/08/iqm-builds-on-nasdaq-debut-with-eur825m-capital-raise/",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "Earlybird hires a Principal for AI infrastructure and CEE",
+          "body": "Earlybird appointed Ewa Kompowska as Principal (Dec 8) to source AI infrastructure deals and overlooked founder talent in Central and Eastern Europe, after Viktor (Warsaw) hit $2B.",
+          "url": "https://tech.eu/2026/12/08/earlybird-appoints-ewa-kompowska-as-principal-eyeing-ai-infrastructure-and-untapped-founder-talent-in-cee/",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "Data rooom: no new French Tech weekly figure yet",
+          "body": "Les Pépites Tech's week 49 recap (€186.6M) is already in; week 50 should land early next week."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "AI gateways become infrastructure",
+          "body": "LiteLLM's round (Dec 8) and reported $25M+ ARR show that routing, cost control and access policy across several model providers is now a budget line. For B2B investors: multi-model is the default, so tooling that sits between the company and the models has pricing power.",
+          "url": "https://www.prnewswire.com/news-releases/litellm-raises-24-7m-led-by-kleiner-perkins-to-become-the-control-layer-for-enterprise-ai-302960566.html",
+          "source": "PR Newswire"
+        },
+        {
+          "title": "Cohere open-sources Transcribe 2 and a Nano model",
+          "body": "Cohere released downloadable speech recognition models for 14 languages under Apache 2.0 (Dec 7). Cheaper, self-hostable transcription lowers costs for voice-first B2B apps like field sales or call assistants, and narrows their technical moat.",
+          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Generative search ads to more than double in 2027",
+          "body": "WPP Media raised its 2026 global ad growth forecast to 11% and expects generative search ad revenue to grow from $9.8B in 2026 to $22.9B in 2027. A new channel for B2B marketing and a market for “AI visibility” tooling.",
+          "url": "https://www.wsj.com/cmo-today/ai-helps-spur-ad-growth-to-higher-than-expected-11-in-2026-new-forecast-says-293f3998",
+          "source": "WSJ"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "November 2026's top 10 European tech deals",
+          "body": "Tech.eu's recap: Isomorphic Labs ($5B), Fal.ai ($1.3B) and Return (€835M) top a month where funding nearly doubled to €11.9B, mostly in AI, robotics and defense.",
+          "url": "https://tech.eu/2026/12/07/november-2026s-top-10-european-tech-deals-you-need-to-know-about",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "Records broken as eight European startups raised $1B+ rounds in 2026",
+          "body": "Sifted on the year's mega-rounds: useful context for how concentrated European capital has become.",
+          "url": "https://sifted.eu/articles/records-broken-as-eight-european-startups-raised-1bn-rounds-in-2026",
+          "source": "Sifted"
+        },
+        {
+          "title": "Dealroom: the SaaSpocalypse chart",
+          "body": "Dealroom's running analysis of how AI is re-rating software valuations, a good companion to the Maddyness piece above.",
+          "url": "https://dealroom.co/charts/saaspocalypse",
+          "source": "Dealroom"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Donna secures $12M Series A (Tech.eu)",
+      "url": "https://tech.eu/2026/12/08/donna-secures-12m-series-a-to-expand-its-ai-powered-field-sales-platform-globally/"
+    },
+    {
+      "title": "Two Qonto and SumUp alumnae raise $4M for Trame Labs (Maddyness)",
+      "url": "https://www.maddyness.com/2026/12/09/deux-anciennes-de-qonto-et-de-sumup-levent-4-millions-de-dollars-pour-trame-labs/"
+    },
+    {
+      "title": "Trame Labs attracts $4M (Tech.eu)",
+      "url": "https://tech.eu/2026/12/09/trame-labs-vision-for-ai-driven-finance-teams-attracts-4m-in-funding"
+    },
+    {
+      "title": "White Circle raises $60M at a $500M valuation (Tech.eu)",
+      "url": "https://tech.eu/2026/12/08/white-circle-raises-60m-at-a-500m-valuation-to-build-a-control-layer-for-ai/"
+    },
+    {
+      "title": "HiCCUP raises $42M (Tech.eu)",
+      "url": "https://tech.eu/2026/12/08/hiccup-raises-42m-to-help-retail-brands-scale-internationally-with-ai/"
+    },
+    {
+      "title": "Brain Co. raises $150M Series B",
+      "url": "https://brain.co/blog/brain-co-raises-150-million-series-b"
+    },
+    {
+      "title": "LiteLLM raises $24.7M led by Kleiner Perkins",
+      "url": "https://www.prnewswire.com/news-releases/litellm-raises-24-7m-led-by-kleiner-perkins-to-become-the-control-layer-for-enterprise-ai-302960566.html"
+    },
+    {
+      "title": "Concept raises $18M (TechCrunch)",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+    },
+    {
+      "title": "SaaS: valuation multiples of non-AI companies collapse (Maddyness)",
+      "url": "https://www.maddyness.com/2026/12/08/saas-les-multiples-de-valorisation-des-entreprises-sans-ia-seffondrent/"
+    },
+    {
+      "title": "IQM builds on Nasdaq debut with €82.5M (Tech.eu)",
+      "url": "https://tech.eu/2026/12/08/iqm-builds-on-nasdaq-debut-with-eur825m-capital-raise/"
+    },
+    {
+      "title": "Earlybird appoints Ewa Kompowska (Tech.eu)",
+      "url": "https://tech.eu/2026/12/08/earlybird-appoints-ewa-kompowska-as-principal-eyeing-ai-infrastructure-and-untapped-founder-talent-in-cee/"
+    },
+    {
+      "title": "Cohere Transcribe 2 (TechCrunch)",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+    }
+  ]
+}
