@@ -1,0 +1,297 @@
+{
+  "date": "2026-12-10",
+  "headline": "Exa's $500M at $7B and Hercules' $41M to rebuild CRM and ERP with AI set the tone, while in Europe Paris-based Gojiberry ($4M, $5M ARR) and Stockholm's Encore (€6M) lead the in-thesis rounds and Delft's LatentWorlds lands a $31M seed for physical AI data.",
+  "summary": "A day about who owns business software in the AI era: Hercules and Trame Labs let companies build their own tools, Orisha buys legacy vendors to refactor them with AI, and Odoo's secondary values it at €10B while Nscale walks away from its $1.65B Anyscale deal.",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "items": [
+        {
+          "title": "“Build your own” business software goes after CRM and ERP",
+          "body": "Hercules raised $41M (Dec 9, General Catalyst) to let manufacturers, builders and wholesalers generate custom CRM, ERP and supply chain apps; the same day Paris-based Trame Labs ($4M) launched a platform for finance teams to build their own tools, and on Dec 10 Orisha said it now buys software vendors for their domain expertise, not their code, and will refactor them with AI. Worth digging: mid-market vertical vendors in DACH and France that could be acquired, rebuilt, or displaced, and AI-native ERP plays for industrial SMBs."
+        },
+        {
+          "title": "Agent infrastructure keeps getting priced",
+          "body": "Exa's $500M Series D at $7B (Dec 9) for search built for agents follows LiteLLM's gateway round (Dec 8), and Stockholm's Encore raised €6M (Dec 9) so AI agents can define and deploy cloud infrastructure in customers' own AWS or GCP accounts. Google also opened its Gemini business agent to Claude and OpenAI models (Dec 9), making multi-model the default. Worth digging: European agent tooling for deployment, data access and search with a sovereignty angle, at Seed and Series A."
+        },
+        {
+          "title": "Physical AI's data layer gets a big European seed",
+          "body": "Delft's LatentWorlds raised a $31M seed led by Northzone (Dec 9) to collect, store and train on robot and sensor data, after this edition flagged physical AI software (Dec 1) and Cenotian's robot financing round (Dec 2); London's NexusAM ($4.6M, Dec 9) applies the same logic to quality control in metal 3D printing. Worth digging: industrial data and inspection software in Germany and the Netherlands, where machine makers need it first."
+        },
+        {
+          "title": "Cash-generating software wins, capex-heavy AI strains",
+          "body": "Odoo's €300M secondary (Dec 9) values it at €10B, up from €7B in January, while Nscale scrapped its $1.65B all-stock Anyscale deal and pushed its IPO to 2027 after a ~$1.7B nine-month loss. Worth digging: profitable European SaaS that buyers like General Atlantic and Summit will keep paying up for, versus compute-heavy models that need constant refinancing."
+        }
+      ]
+    },
+    {
+      "key": "eu",
+      "title": "Europe rounds",
+      "intro": "A thin day for fresh in-thesis rounds; the ones below were announced Dec 9 or this morning (Dec 10), ranked by fit.",
+      "items": [
+        {
+          "title": "Gojiberry",
+          "amount": "$4M (≈ €3.4M)",
+          "stage": "Seed",
+          "country": "France (Paris)",
+          "investors": "Y Combinator, Kima Ventures, Blast, Rebel Fund, Amino Capital, TRAC and MA7 Ventures",
+          "body": "AI sales agent that finds high-intent B2B leads and runs multichannel outreach; $5M ARR (from $1M in March), 4,000+ customers, half in the US. Will open a US office. Link: second French “AI for go-to-market” round after Donna's Series A (Dec 9). Fit: French B2B SaaS with real traction at Seed; a Series A candidate.",
+          "fit": true,
+          "url": "https://www.maddyness.com/2026/12/10/passee-par-y-combinator-soutenue-par-blast-et-kima-ventures-gojiberry-leve-4-millions-de-dollars/",
+          "source": "Maddyness",
+          "announced": "2026-12-10"
+        },
+        {
+          "title": "Encore",
+          "amount": "€6M",
+          "stage": "Seed extension",
+          "country": "Sweden (Stockholm)",
+          "investors": "DIG Ventures (lead) and existing investors",
+          "body": "Open-source Cloud SDK that lets AI agents define infrastructure, deploy and validate apps in the customer's own AWS or Google Cloud; used in banking and supply chain. Total raised €10M. Link: same “agent infrastructure” wave as Exa and LiteLLM. Fit: European B2B infrastructure software at Seed, ticket in the €2M to €15M range.",
+          "fit": true,
+          "url": "https://tech.eu/2026/12/09/dig-ventures-backs-encores-eur6m-round-to-advance-ai-driven-software-development/",
+          "source": "Tech.eu",
+          "announced": "2026-12-09"
+        },
+        {
+          "title": "NexusAM",
+          "amount": "$4.6M (≈ €3.9M)",
+          "stage": "Seed",
+          "country": "UK (London)",
+          "investors": "Empirical Ventures, Future Planet Capital, Found Capital, New Wave Ventures, SyndicateRoom and Cambridge Angels, among others",
+          "body": "AI-driven real-time quality assurance for metal 3D printing. Link: industrial data layer, like LatentWorlds. Fit: digitization of industry at Seed, UK HQ.",
+          "source": "Specter",
+          "announced": "2026-12-09"
+        },
+        {
+          "title": "Burger Index",
+          "amount": "$4M (≈ €3.4M)",
+          "stage": "Seed",
+          "country": "Spain (Madrid)",
+          "investors": "Vision Ventures (lead), Sparking Capital and Optiscape",
+          "body": "AI data infrastructure that turns live and historical online food and grocery data into one queryable database (chat, dashboards, API, S3); pharma and retail next. Fit: data infrastructure at Seed, niche vertical.",
+          "url": "https://tech.eu/2026/12/09/ai-data-infrastructure-startup-burger-index-secures-4m-in-seed-funding/",
+          "source": "Tech.eu",
+          "announced": "2026-12-09"
+        },
+        {
+          "title": "LatentWorlds",
+          "amount": "$31M (≈ €26.6M)",
+          "stage": "Seed",
+          "country": "Netherlands (Delft)",
+          "investors": "Northzone (lead), with Forward One, DST Global, Creator Fund, Inception Fund and founders of Datadog, Supercell and Pigment",
+          "body": "Data infrastructure for physical AI: continuous collection from any machine or sensor, dataset creation, training and evaluation; 20+ staff, San Francisco office in 2027. Fit: Benelux data infrastructure, but a very large seed focused on robotics.",
+          "url": "https://yesdelft.com/news/latentworlds-raises-31m-seed-to-build-the-modern-data-infrastructure-stack-for-physical-ai/",
+          "source": "YES!Delft",
+          "announced": "2026-12-09"
+        },
+        {
+          "title": "MINML",
+          "amount": "$9M (≈ €7.7M)",
+          "stage": "Seed",
+          "country": "UK (London)",
+          "investors": "Not disclosed",
+          "body": "Deep learning that generates explainable, ranked drill targets for mineral exploration. Fit: weaker, mining exploration more than horizontal B2B software.",
+          "source": "Specter",
+          "announced": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "key": "us",
+      "title": "Big US rounds",
+      "intro": "Money keeps flowing to the plumbing agents use (search, data access) and to AI that replaces or rebuilds incumbent business apps; expect European copies of Hercules aimed at the Mittelstand and of Valkai in regulated industries.",
+      "items": [
+        {
+          "title": "Exa",
+          "amount": "$500M",
+          "stage": "Series D",
+          "country": "US (San Francisco)",
+          "investors": "Menlo Ventures (lead)",
+          "body": "Search API built for AI agents, now going beyond the web (2B financial documents, 37M flights, local businesses); 1M+ developers and 8,000 companies incl. Cursor and Cognition. $7B valuation, up from $2.2B in May.",
+          "url": "https://exa.ai/blog/announcing-series-d",
+          "source": "Exa",
+          "announced": "2026-12-09"
+        },
+        {
+          "title": "Hercules",
+          "amount": "$41M",
+          "stage": "Series A",
+          "country": "US",
+          "investors": "General Catalyst (lead) and Andreessen Horowitz",
+          "body": "From Fig's founder: AI platform that lets established manufacturers, builders, logistics firms and wholesalers build custom CRM, ERP and supply chain apps, with its own hosting, payments and identity stack.",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/fig-founder-raises-41-million-to-challenge-salesforce-and-sap-with-ai/",
+          "source": "PYMNTS",
+          "announced": "2026-12-09"
+        },
+        {
+          "title": "Valkai",
+          "amount": "Not disclosed",
+          "stage": "Series B",
+          "country": "US",
+          "investors": "Index Ventures (lead), with Sequoia and Andreessen Horowitz",
+          "body": "AI agents that pull siloed pharma data to design trials, document evidence and prepare regulatory filings; AbbVie and Bausch + Lomb are customers. $1.5B valuation, $250M+ raised in total.",
+          "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+          "source": "TechCrunch",
+          "announced": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "items": [
+        {
+          "title": "Odoo valued at €10B in a €300M secondary",
+          "body": "Existing investors General Atlantic and Summit Partners are buying; the valuation is up from €7B in January, closing expected in Q1 2027. A benchmark for profitable European SMB software.",
+          "url": "https://tech.eu/2026/12/09/belgian-software-scaleup-odoo-valued-at-eur10b-in-secondary-sale/",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "Nscale walks away from its $1.65B Anyscale deal",
+          "body": "The UK neocloud is conserving cash after a ~$1.7B net loss on $307M revenue over nine months, pausing hiring and delaying its IPO to 2027; the two will instead launch a joint inference service via OpenRouter.",
+          "url": "https://dealroom.co/news/180422-nscale-scraps-1-65b-anyscale-deal-amid-cash-crunch/",
+          "source": "Dealroom"
+        },
+        {
+          "title": "Orisha buys Spain's Prinex and plans ten deals a year",
+          "body": "The French vertical software group (Francisco Partners, TA Associates) expects ~€400M revenue in 2026 and €800M by 2030; Prinex (108 staff, ~770 clients) is its fourth deal this year. It wants an AI “refactoring factory” for the legacy vendors it buys. Link: the vertical SaaS consolidation flagged on Dec 6.",
+          "url": "https://www.maddyness.com/2026/12/10/le-francais-orisha-veut-racheter-dix-entreprises-par-an-pour-conquerir-leurope/",
+          "source": "Maddyness"
+        },
+        {
+          "title": "Adasa Capital raises $86M for a deal-by-deal model",
+          "body": "Founded by Salomon Aiach (ex-Goldman Sachs, Meta and Earlybird), it lets family offices pick deals one by one, offers liquidity windows between rounds, and has backed 17 companies in six months incl. $15M+ in Mistral. Targets $100M by year-end.",
+          "url": "https://tech.eu/2026/12/09/mistral-backer-adasa-capital-raises-over-80m-as-it-challenges-traditional-vc-model/",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "Data rooom: no new French Tech weekly figure yet",
+          "body": "Les Pépites Tech's week 50 recap is not out yet; week 49 (€186.6M) is already in the charts."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "Google's Gemini business agent goes global and runs Claude and OpenAI",
+          "body": "Phased rollout from Dec 9 across Workspace, web and mobile; admins can opt in to Claude models now, OpenAI next week, plus “minis” coworker agents in preview. Why it matters: suites are becoming multi-model distribution platforms, squeezing single-model wrappers and raising the bar for standalone AI coworkers.",
+          "url": "https://www.ventureatlas.org/news/2026-12-09-gemini-agent-rival-models",
+          "source": "Venture Atlas"
+        },
+        {
+          "title": "Anthropic launches Claude Explore for internal AI apps",
+          "body": "Beta (Dec 9) for Team and Enterprise: employees find and fork dashboards, docs and small apps colleagues built in Claude; Klaviyo teams made 7,000+ this year. Not in the EU or UK at launch. Why it matters: more internal tools get built by business users, the same shift Hercules and Trame Labs are betting on.",
+          "url": "https://www.aichatdaily.com/ai-tools/anthropic-launches-claude-explore-so-teams-reuse-coworkers",
+          "source": "AI Chat Daily"
+        },
+        {
+          "title": "Exa moves from web search to proprietary data for agents",
+          "body": "With its Series D, Exa added 2B financial documents, flight schedules and local business data to its API. Why it matters: data vendors now sell to agents through APIs, a channel European data companies (like Burger Index) can plug into.",
+          "url": "https://exa.ai/blog/announcing-series-d",
+          "source": "Exa"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "“Physical AI needs its own Databricks”",
+          "body": "The VC behind LatentWorlds' $31M seed on why robotics needs a dedicated data stack, and where value sits.",
+          "url": "https://tech.yahoo.com/ai/articles/physical-ai-needs-own-databricks-182921971.html",
+          "source": "Yahoo Tech"
+        },
+        {
+          "title": "Orisha's CEO on buying expertise, not code",
+          "body": "A rare look at how a PE-backed vertical software consolidator plans to use AI on the legacy vendors it buys (in French).",
+          "url": "https://www.maddyness.com/2026/12/10/le-francais-orisha-veut-racheter-dix-entreprises-par-an-pour-conquerir-leurope/",
+          "source": "Maddyness"
+        },
+        {
+          "title": "20VC Newsletter, Dec 6",
+          "body": "Harry Stebbings' weekly roundup of venture news and episodes.",
+          "url": "https://20vc.substack.com/p/20vc-newsletter-6th-december-2026",
+          "source": "20VC"
+        }
+      ]
+    },
+    {
+      "key": "hiring",
+      "title": "They raised, they'll hire",
+      "intro": "Recently funded European startups with open business roles. Roles checked on Dec 10.",
+      "items": [
+        {
+          "title": "Gojiberry",
+          "amount": "$4M (≈ €3.4M)",
+          "stage": "Seed",
+          "country": "France (Paris), remote",
+          "body": "AI sales agent for B2B prospecting ($5M ARR); raised $4M on Dec 10 and is building a US sales team.",
+          "roles": "Inbound Sales Development Representative (remote)",
+          "careers": "https://www.ycombinator.com/companies/gojiberry-ai/jobs",
+          "url": "https://www.maddyness.com/2026/12/10/passee-par-y-combinator-soutenue-par-blast-et-kima-ventures-gojiberry-leve-4-millions-de-dollars/",
+          "source": "Maddyness",
+          "announced": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Maddyness: Gojiberry raises $4M",
+      "url": "https://www.maddyness.com/2026/12/10/passee-par-y-combinator-soutenue-par-blast-et-kima-ventures-gojiberry-leve-4-millions-de-dollars/"
+    },
+    {
+      "title": "Tech Funding News: Gojiberry reaches $5M ARR",
+      "url": "https://techfundingnews.com/gojiberry-4m-seed-ai-sales-agent-us-expansion/"
+    },
+    {
+      "title": "Tech.eu: Encore's €6M round",
+      "url": "https://tech.eu/2026/12/09/dig-ventures-backs-encores-eur6m-round-to-advance-ai-driven-software-development/"
+    },
+    {
+      "title": "Tech.eu: Burger Index secures $4M",
+      "url": "https://tech.eu/2026/12/09/ai-data-infrastructure-startup-burger-index-secures-4m-in-seed-funding/"
+    },
+    {
+      "title": "YES!Delft: LatentWorlds raises $31M seed",
+      "url": "https://yesdelft.com/news/latentworlds-raises-31m-seed-to-build-the-modern-data-infrastructure-stack-for-physical-ai/"
+    },
+    {
+      "title": "Exa: Series D announcement",
+      "url": "https://exa.ai/blog/announcing-series-d"
+    },
+    {
+      "title": "PYMNTS: Hercules raises $41M",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/fig-founder-raises-41-million-to-challenge-salesforce-and-sap-with-ai/"
+    },
+    {
+      "title": "TechCrunch: Valkai hits $1.5B valuation",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+    },
+    {
+      "title": "Tech.eu: Odoo valued at €10B",
+      "url": "https://tech.eu/2026/12/09/belgian-software-scaleup-odoo-valued-at-eur10b-in-secondary-sale/"
+    },
+    {
+      "title": "Dealroom: Nscale scraps Anyscale deal",
+      "url": "https://dealroom.co/news/180422-nscale-scraps-1-65b-anyscale-deal-amid-cash-crunch/"
+    },
+    {
+      "title": "Maddyness: Orisha wants to buy ten companies a year (translated)",
+      "url": "https://www.maddyness.com/2026/12/10/le-francais-orisha-veut-racheter-dix-entreprises-par-an-pour-conquerir-leurope/"
+    },
+    {
+      "title": "Tech.eu: Adasa Capital raises over $80M",
+      "url": "https://tech.eu/2026/12/09/mistral-backer-adasa-capital-raises-over-80m-as-it-challenges-traditional-vc-model/"
+    },
+    {
+      "title": "Venture Atlas: Gemini agent opens to rival models",
+      "url": "https://www.ventureatlas.org/news/2026-12-09-gemini-agent-rival-models"
+    }
+  ]
+}
