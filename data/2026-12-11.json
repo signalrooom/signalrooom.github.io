@@ -1,0 +1,261 @@
+{
+  "date": "2026-12-11",
+  "headline": "London's Conduct raises $100M at $1.35B to rebuild SAP with AI and Runlayer gets $90M to govern agents, while Berlin's Rematiq ($23M Series A) leads the in-thesis rounds in compliance AI.",
+  "summary": "The agent control layer and AI for legacy ERP are this week's two clearest themes; in Europe, Rematiq and Antwerp's Beebop (€18.4M) are the fits, and Lemlist's $90M secondary shows profitable SaaS finding liquidity without VC.",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "items": [
+        {
+          "title": "The AI agent control layer gets priced, and starts getting bought",
+          "body": "Runlayer raised $90M at an $850M valuation (Dec 10, ICONIQ) to govern MCP servers and give agents identities and permissions, a day after Paris-based White Circle's $60M (Dec 9) and two days after LiteLLM's gateway round (Dec 8). On Dec 10 Factorial also bought Agyn, an open-source control plane for enterprise agents, and F5 agreed to buy Zenity for about $700M a week earlier. Worth digging: European Seed to Series A teams in agent identity, permissions and MCP security before US leaders open European sales; and ask B2B software companies which tools they use to govern the agents they ship."
+        },
+        {
+          "title": "AI rebuilds legacy ERP and the back office",
+          "body": "London-based Conduct raised $100M at $1.35B (Dec 10), about 4.5x its June valuation, with 25x revenue growth this year from mapping and changing SAP code for DHL, Daimler Truck and Continental. Same week: Hercules' $41M to generate custom CRM and ERP apps (Dec 9), Odoo valued at €10B in a secondary (Dec 9) and Factorial buying Berlin's Kenjo (Dec 10) to grow 25% in German industry. Worth digging: AI-native migration and implementation tools for SAP, Microsoft Dynamics and mid-market ERPs in DACH and France, where the 2027 S/4HANA deadline forces spending."
+        },
+        {
+          "title": "Compliance AI for regulated industries: a third European round in four days",
+          "body": "Berlin's Rematiq raised a $23M Series A (Dec 10) for AI product compliance in life sciences (Novartis, J&J, Siemens Healthineers), after Paris-based Dotfile's $12M for KYB and AML agents (Dec 8). Both sell an auditable, validated workflow rather than a chatbot, and both are pushing into the US. Worth digging: the same pattern in insurance, food safety, industrial certification (CE, ISO) and the EU AI Act itself."
+        },
+        {
+          "title": "Profitable SaaS finds liquidity without a primary round",
+          "body": "Lemlist sold about $90M of secondary shares to Noteus Partners at a $270M valuation (Dec 10) on $65M ARR, 50% growth and a 30% EBITDA margin, without ever raising VC. It follows Odoo's €300M secondary at €10B (Dec 9), and Crunchbase published a case (Dec 10) that a $1B exit in five years beats a $10B IPO in fifteen. Worth digging: bootstrapped or lightly funded French and German SaaS companies with €10M+ ARR, where a minority growth ticket could replace a secondary."
+        }
+      ]
+    },
+    {
+      "key": "eu",
+      "title": "Europe rounds",
+      "intro": "A thin window for in-thesis rounds; three B2B software rounds announced Dec 10, ranked by fit. Nothing fresh yet in France this morning.",
+      "items": [
+        {
+          "title": "Rematiq",
+          "amount": "$23M (≈ €19.7M)",
+          "stage": "Series A",
+          "country": "Germany (Berlin), US (New York)",
+          "investors": "Acton Capital and Karma Ventures (co-leads), with Project A, Amino Collective and HelloWorld",
+          "body": "AI-native product compliance platform for life sciences (agents, knowledge graph, GxP-validated) that automates regulatory documentation for Novartis, J&J, B. Braun, Philips and Siemens Healthineers; will expand in the US and into quality and post-market. Link: follows Dotfile (Dec 8) in compliance AI. Fit: European B2B software, Seed to Series B: DACH compliance software at Series A.",
+          "fit": true,
+          "url": "https://techfundingnews.com/rematiq-raises-23m-series-a-led-by-acton-and-karma-to-automate-life-sciences-compliance-with-ai/",
+          "source": "Tech Funding News",
+          "announced": "2026-12-10"
+        },
+        {
+          "title": "Beebop",
+          "amount": "€18.4M",
+          "stage": "Series A",
+          "country": "Belgium (Antwerp)",
+          "investors": "Left Lane Capital (lead), with Acclimate Ventures, Susquehanna Sustainable Investments, Angular Ventures and Contrarian Ventures",
+          "body": "Software that orchestrates batteries, EVs and solar at homes and industrial sites into one tradable grid resource; 1.8GW connected, customers include Engie, Exelon and Axpo. Link: extends last week's energy software cluster for buildings and trades. Fit: Benelux B2B software at Series A, digitization of energy.",
+          "fit": true,
+          "url": "https://www.eu-startups.com/2026/12/antwerp-based-beebop-raises-e18-4-million-to-ease-power-grid-constraints-and-meet-ai-driven-energy-demand",
+          "source": "EU-Startups",
+          "announced": "2026-12-10"
+        },
+        {
+          "title": "Conduct",
+          "amount": "$100M (≈ €86M)",
+          "stage": "Series B",
+          "country": "UK (London)",
+          "investors": "ICONIQ (lead), with Index Ventures and Creandum",
+          "body": "AI platform built by ex-Palantir engineers that maps custom SAP code, writes and tests changes with agents and speeds S/4HANA migrations; clients include DHL, Daimler Truck and Continental, revenue up 25x this year, valuation $1.35B. Link: same ERP rebuild theme as Hercules (Dec 9). Fit: enterprise software at a late-stage price; a benchmark for SAP-adjacent startups.",
+          "url": "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/",
+          "source": "SiliconANGLE",
+          "announced": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "key": "us",
+      "title": "Big US rounds",
+      "intro": "Vertical AI for finance and the agent governance layer are where US growth money went: Rogo prices $100M ARR at 37x, and Runlayer lands its third round in a year. Both themes have early European counterparts.",
+      "items": [
+        {
+          "title": "Rogo",
+          "amount": "$400M (≈ €343M)",
+          "stage": "Series E",
+          "country": "US (New York)",
+          "investors": "Bessemer Venture Partners and General Catalyst (co-leads), with Sapphire, Pershing Square, Hedosophia, Sequoia and Khosla",
+          "body": "AI analyst platform for investment banks and investors (Rothschild, Jefferies, Lazard, Nomura); $100M+ contracted ARR, up about 6x since January; valued at $3.75B, from $2B in April.",
+          "url": "https://www.thebrief.news/en/standard/article/52515/rogo-raises-400m-series-e-at-375b-valuation-as-ai-finance-tools-scale",
+          "source": "The Brief",
+          "announced": "2026-12-10"
+        },
+        {
+          "title": "Runlayer",
+          "amount": "$90M (≈ €77M)",
+          "stage": "Series B",
+          "country": "US",
+          "investors": "ICONIQ (lead), with angels Satya Nadella, Mustafa Suleyman and Jeff Weiner",
+          "body": "Security and governance for MCP servers and AI agents: agent identities, scoped permissions, audit logs, shadow agent discovery and a catalog of 18,000+ connectors; customers include Gusto, Klaviyo, PagerDuty and Hertz; $850M valuation.",
+          "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+          "source": "TechCrunch",
+          "announced": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "items": [
+        {
+          "title": "Lemlist: $90M secondary at $270M, no VC ever",
+          "body": "Noteus Partners takes a minority stake; Expedition Growth Capital, the co-founder (still at about 47%) and employees (about $10M) sell shares. $65M ARR, 50% growth, 30% EBITDA margin, $100M ARR targeted in 2027 (Dec 10).",
+          "url": "https://www.maddyness.com/2026/12/10/lemlist-sans-levee-de-fonds-atteint-une-valorisation-de-270-millions-de-dollars/",
+          "source": "Maddyness"
+        },
+        {
+          "title": "Factorial buys Kenjo and Agyn, launches an AI lab",
+          "body": "Barcelona's HR software unicorn adds Kenjo (about 1,100 customers in logistics and manufacturing, Berlin and Madrid), lifting its German revenue by about 25%, and folds agent infrastructure startup Agyn into a new Factorial AI Lab (Dec 10). Terms not disclosed.",
+          "url": "https://www.prnewswire.com/news-releases/factorial-acquires-kenjo-and-agyn-to-bring-ai-to-german-industry-and-launches-the-factorial-ai-lab-302962441.html",
+          "source": "PR Newswire"
+        },
+        {
+          "title": "Black Forest Labs buys Zurich robotics startup Mimic",
+          "body": "The Freiburg lab behind FLUX pays a nine-figure sum for the ETH spinout (dexterous robot hands and control AI) and will sell full robot systems for assembly and packaging; Zurich becomes its third hub (Dec 10).",
+          "url": "https://thenextweb.com/news/black-forest-labs-mimic-robotics-acquisition-nine-figure",
+          "source": "The Next Web"
+        },
+        {
+          "title": "Bullhound Capital closes a €320M Fund VII",
+          "body": "Its largest fund, focused on AI, quantum and robotics (Dec 10). PitchBook puts European VC fundraising at €18.2B so far this year, up 27%, but across fewer funds (153, about 22% below 2025).",
+          "url": "https://wisevoter.com/world/2026/12/10/bullhound-capital-seventh-fund-320-million",
+          "source": "Wisevoter"
+        },
+        {
+          "title": "Data rooom: no new French Tech weekly figure yet",
+          "body": "Les Pépites Tech has not published its week 50 recap; the chart still ends with week 49 (€186.6M)."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "UK regulator opens a case on Meta blocking rival AI agents on WhatsApp",
+          "body": "The CMA (Dec 9) is examining whether Meta abuses a dominant position by restricting third-party AI assistants on WhatsApp, and is minded to impose interim measures restoring access. Why it matters: messaging is becoming a distribution channel for B2B agents (customer service, sales); access rules will decide who can build there.",
+          "url": "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk",
+          "source": "CMA"
+        },
+        {
+          "title": "Claude gets async tools for long-running work",
+          "body": "Anthropic made async tools generally available in its API (Dec 9): an agent can keep working while a slow tool call (a test suite, a data job) runs. Why it matters: long, multi-step agent workflows get cheaper to build, which helps vertical agent startups and raises the bar for orchestration layers.",
+          "url": "https://claude.com/resources/articles/async-tools",
+          "source": "Anthropic"
+        },
+        {
+          "title": "Governance is now a buying criterion for agents",
+          "body": "Runlayer says ICONIQ picked it after hands-on evaluations against large security vendors, and its customers are mid-size software companies, not just banks. Why it matters: for B2B investors, “how do you govern your agents” is becoming a standard question in enterprise sales cycles, and a diligence point.",
+          "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+          "source": "TechCrunch"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "“The Single Point of Failure: 3 Venture Predictions for 2027” (Crunchbase News)",
+          "body": "Mighty Capital's SC Moatti argues a $1B sale beats a $10B IPO, that AI founders should raise smaller “discovery” rounds, and that LPs will stop paying for concentration; with data on 576 AI companies (Dec 10).",
+          "url": "https://news.crunchbase.com/venture/funding-concentration-liquidity-bigger-deals-bets-2027-forecast",
+          "source": "Crunchbase News"
+        },
+        {
+          "title": "“Conduct raises $100M at $1.35B valuation to speed up ERP upgrades” (SiliconANGLE)",
+          "body": "A clear walkthrough of how an AI-native SAP change platform works, from code mapping to agent-written, sandbox-tested changes; useful context for any ERP or IT services deal.",
+          "url": "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/",
+          "source": "SiliconANGLE"
+        }
+      ]
+    },
+    {
+      "key": "hiring",
+      "title": "They raised, they'll hire",
+      "intro": "Recently funded European startups with open business roles. Roles checked on Dec 10 to 11.",
+      "items": [
+        {
+          "title": "Conduct",
+          "amount": "$100M (≈ €86M)",
+          "stage": "Series B",
+          "country": "UK (London)",
+          "body": "AI platform that maps and changes SAP and ERP code for large enterprises; raised $100M on Dec 10 and says the money goes to headcount.",
+          "roles": "Graduate Deployment Strategist (London), Deployment Strategist (London), Enterprise Account Executive (London), Regional Director Enterprise (London), Deal Lead, Analyst Relations, Content Strategist, Executive Assistant (London), Talent Operations (London)",
+          "careers": "https://builtinlondon.uk/company/conduct-conductai/jobs",
+          "url": "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/",
+          "source": "SiliconANGLE",
+          "announced": "2026-12-10"
+        },
+        {
+          "title": "Donna",
+          "amount": "$12M (≈ €10.3M)",
+          "stage": "Series A",
+          "country": "Belgium (Ghent)",
+          "body": "Voice AI assistant for field sales reps that preps visits and logs notes into Salesforce, SAP or Microsoft CRMs; raised a $12M Series A on Dec 8.",
+          "roles": "Office and Operations Manager (Ghent)",
+          "careers": "https://join.com/companies/donna/13808366-office-and-operations-manager",
+          "source": "Tech.eu",
+          "announced": "2026-12-08",
+          "url": "https://tech.eu/2026/12/08/donna-secures-12m-series-a-to-expand-its-ai-powered-field-sales-platform-globally/"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tech Funding News: Rematiq raises $23M Series A",
+      "url": "https://techfundingnews.com/rematiq-raises-23m-series-a-led-by-acton-and-karma-to-automate-life-sciences-compliance-with-ai/"
+    },
+    {
+      "title": "EU-Startups: Beebop raises €18.4M",
+      "url": "https://www.eu-startups.com/2026/12/antwerp-based-beebop-raises-e18-4-million-to-ease-power-grid-constraints-and-meet-ai-driven-energy-demand"
+    },
+    {
+      "title": "SiliconANGLE: Conduct raises $100M at $1.35B",
+      "url": "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/"
+    },
+    {
+      "title": "The Brief: Rogo raises $400M Series E",
+      "url": "https://www.thebrief.news/en/standard/article/52515/rogo-raises-400m-series-e-at-375b-valuation-as-ai-finance-tools-scale"
+    },
+    {
+      "title": "TechCrunch: Runlayer raises $90M",
+      "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+    },
+    {
+      "title": "Maddyness: Lemlist reaches a $270M valuation without raising",
+      "url": "https://www.maddyness.com/2026/12/10/lemlist-sans-levee-de-fonds-atteint-une-valorisation-de-270-millions-de-dollars/"
+    },
+    {
+      "title": "PR Newswire: Factorial acquires Kenjo and Agyn",
+      "url": "https://www.prnewswire.com/news-releases/factorial-acquires-kenjo-and-agyn-to-bring-ai-to-german-industry-and-launches-the-factorial-ai-lab-302962441.html"
+    },
+    {
+      "title": "The Next Web: Black Forest Labs buys Mimic",
+      "url": "https://thenextweb.com/news/black-forest-labs-mimic-robotics-acquisition-nine-figure"
+    },
+    {
+      "title": "Wisevoter: Bullhound Capital closes €320M Fund VII",
+      "url": "https://wisevoter.com/world/2026/12/10/bullhound-capital-seventh-fund-320-million"
+    },
+    {
+      "title": "CMA: Meta and third-party AI agents on WhatsApp",
+      "url": "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk"
+    },
+    {
+      "title": "Anthropic: async tools",
+      "url": "https://claude.com/resources/articles/async-tools"
+    },
+    {
+      "title": "Crunchbase News: 3 venture predictions for 2027",
+      "url": "https://news.crunchbase.com/venture/funding-concentration-liquidity-bigger-deals-bets-2027-forecast"
+    },
+    {
+      "title": "Built In London: Conduct jobs",
+      "url": "https://builtinlondon.uk/company/conduct-conductai/jobs"
+    }
+  ]
+}

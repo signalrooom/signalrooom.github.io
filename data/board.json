@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "companies": [
+  {
+   "name": "Conduct",
+   "website": "https://www.conduct.ai",
+   "what": "AI platform that maps, changes and migrates SAP and ERP systems for large enterprises",
+   "amount": "$100M (≈ €86M)",
+   "stage": "Series B",
+   "date": "Dec 2026",
+   "sector": "B2B software",
+   "country": "UK (London)",
+   "careers": "https://builtinlondon.uk/company/conduct-conductai/jobs",
+   "verified": true,
+   "roles": "Graduate Deployment Strategist (London), Deployment Strategist (London), Enterprise Account Executive (London), Regional Director Enterprise (London), Deal Lead, Analyst Relations, Content Strategist, Executive Assistant (London), Talent Operations (London)"
+  },
+  {
+   "name": "Rematiq",
+   "website": "https://rematiq.com",
+   "what": "AI-native product compliance platform for life sciences and medtech",
+   "amount": "$23M (≈ €19.7M)",
+   "stage": "Series A",
+   "date": "Dec 2026",
+   "sector": "B2B software",
+   "country": "Germany (Berlin), US (New York)",
+   "careers": "https://www.welcometothejungle.com/en/jobs?query=Rematiq",
+   "verified": false,
+   "roles": ""
+  },
+  {
+   "name": "Beebop",
+   "website": "https://www.beebop.ai",
+   "what": "Software that orchestrates batteries, EVs and solar into one tradable grid resource",
+   "amount": "€18.4M",
+   "stage": "Series A",
+   "date": "Dec 2026",
+   "sector": "B2B software",
+   "country": "Belgium (Antwerp)",
+   "careers": "https://www.welcometothejungle.com/en/jobs?query=Beebop",
+   "verified": false,
+   "roles": ""
+  },
   {
    "name": "Gojiberry",
    "website": "https://www.gojiberry.ai",
@@ -74,9 +113,9 @@
    "date": "Dec 2026",
    "sector": "B2B software",
    "country": "Belgium (Ghent)",
-   "careers": "https://www.welcometothejungle.com/fr/jobs?query=Donna%20AI",
-   "verified": false,
-   "roles": ""
+   "careers": "https://join.com/companies/donna/13808366-office-and-operations-manager",
+   "verified": true,
+   "roles": "Office and Operations Manager (Ghent)"
   },
   {
    "name": "Trame Labs",
