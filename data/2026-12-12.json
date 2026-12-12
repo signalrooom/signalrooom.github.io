@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-12",
+  "headline": "Salesforce is reportedly in talks to buy agent-security startup Noma for up to $1.7B and ICONIQ lands a $5.66B fund after leading this week's biggest agent and ERP rounds, while in Paris Blynt raises €5.5M led by Daphni so companies can own their voice AI models.",
+  "summary": "A quiet Saturday for fresh rounds: Blynt is the only new European B2B software deal. The week's story is the agent control layer moving from funding to M&A, AI rebuilding the back office, and compliance AI for regulated industries.",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "items": [
+        {
+          "title": "Agent security moves from funding rounds to buyouts",
+          "body": "Salesforce is reportedly negotiating to buy Noma Security for $1.6B to $1.7B (CTech, Dec 10), a week after F5 agreed to buy Zenity for about $700M (Dec 6). In the same week Runlayer raised $90M (Dec 10), Paris-based White Circle $60M (Dec 9) and LiteLLM $24.7M (Dec 8). With two strategic exits in a week, agent security now has visible exit routes, not just rich rounds. Worth digging: European Seed and Series A teams in agent identity, permissions and MCP security, and which CRM, ITSM and ERP vendors still lack an agent-security layer."
+        },
+        {
+          "title": "ICONIQ is betting on the agent era from both ends",
+          "body": "ICONIQ led Conduct's $100M (Dec 10) to rebuild SAP with AI and Runlayer's $90M (Dec 10) to govern agents, then reportedly secured $5.66B for its next flagship fund (Bloomberg, Dec 11). A growth fund backing both AI that replaces legacy software and the controls that make agents safe is a sign of where late-stage money will go in 2027. Worth digging: European Series A companies in these two categories that will need a growth lead within 18 months."
+        },
+        {
+          "title": "AI rebuilds the back office, one function at a time",
+          "body": "This week: Conduct for SAP changes ($100M, Dec 10), Hercules to rebuild CRM and ERP ($41M, Dec 9), Rogo for finance research ($400M, Dec 10), Paris-based Trame Labs for FP&A reporting ($4M, Dec 9), and Factorial buying Berlin's Kenjo to take on Personio (Dec 10). The pattern runs from the system of record up to each finance and HR workflow. Worth digging: AI-native tools for procurement, treasury and payroll in France and DACH, the back-office functions with no funded AI challenger yet."
+        },
+        {
+          "title": "Owning the model becomes a product: voice first",
+          "body": "Paris-based Blynt raised €5.5M (Dec 11) so companies can post-train and run their own voice models on open weights, after Cohere open-sourced Transcribe 2 (Dec 9) and Ghent's Donna raised $12M for voice AI in field sales (Dec 8). As open speech models improve, the value moves to tuning, evaluation and hosting on customer data. Worth digging: B2B software companies with large proprietary audio (call centers, healthcare, field services) that could become Blynt-type customers, and the same 'own your model' play in documents and vision."
+        }
+      ]
+    },
+    {
+      "key": "eu",
+      "title": "Europe rounds",
+      "intro": "A quiet Friday to Saturday: one fresh European B2B software round in the window. Maddyness's weekly French count (Dec 11) is €54M across nine rounds.",
+      "items": [
+        {
+          "title": "Blynt",
+          "amount": "€5.5M",
+          "stage": "Pre-seed",
+          "country": "France (Paris)",
+          "investors": "Daphni (lead), Ovni Capital, Drysdale Ventures, Irregular Expressions, Heartcore, Oprtrs Club, Kima Ventures and Station F, with angels including Arthur Mensch (Mistral AI), Romain Niccoli (Pigment) and Charles Gorintin (Alan)",
+          "body": "Lets companies post-train and deploy their own voice AI models on open weights, then run them on Blynt's GPUs, their own cloud or on-premises; ex-Sonos Voice Control founders; first customer Mallow reports 50% fewer critical errors than the best of nine closed APIs. Link: Donna's $12M voice AI round (Dec 8) and Cohere's open-source Transcribe 2 (Dec 9). Fit: European B2B software, applied AI infrastructure in Paris; pre-seed, so one to track for the Series A.",
+          "fit": true,
+          "url": "https://www.eu-startups.com/2026/12/blynt-raises-e5-54-million-with-backing-from-arthur-mensch-to-help-companies-build-their-own-voice-ai-models/",
+          "source": "EU-Startups",
+          "announced": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "key": "us",
+      "title": "Big US rounds",
+      "intro": "Few US software rounds since Thursday morning; the large check went to AI infrastructure hardware. Capital keeps flowing into the physical layer of AI (cooling, power, data centers), as with Giga Energy and Exa earlier this week.",
+      "items": [
+        {
+          "title": "Karman Industries",
+          "amount": "$320M",
+          "stage": "Series B",
+          "country": "US (Los Angeles)",
+          "investors": "Interlagos and Riot Ventures (co-leads), with Jane Street",
+          "body": "SpaceX-inspired heat pumps that cool data centers with less power and no water; valued at $1.6B. Not software, but a sign of where AI infrastructure money goes.",
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "source": "TechCrunch",
+          "announced": "2026-12-11"
+        },
+        {
+          "title": "Prime Minute",
+          "amount": "$9.5M",
+          "stage": "Seed",
+          "country": "US (Palo Alto)",
+          "investors": "Not disclosed",
+          "body": "SaaS to detect wildfires and coordinate disaster response for public agencies and critical infrastructure operators; $24.5M raised in total.",
+          "source": "Specter",
+          "announced": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "items": [
+        {
+          "title": "Salesforce in talks to buy Noma Security for up to $1.7B",
+          "body": "Noma (Israel, founded 2023) secures AI systems and agents across their lifecycle, raised $132M (Evolution Equity, Ballistic) and says ARR grew 1,300% in a year. No deal is signed yet. It would be the second big agent-security exit in a week after F5–Zenity.",
+          "url": "https://www.calcalistech.com/ctechnews/article/ankmtuatz",
+          "source": "CTech"
+        },
+        {
+          "title": "ICONIQ reportedly secures $5.66B for its next flagship fund",
+          "body": "The amount is not final. ICONIQ led both Conduct's and Runlayer's rounds this week, so expect it to be active in European AI growth rounds in 2027.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-12/iconiq-raises-5-66-billion-for-its-next-flagship-venture-fund",
+          "source": "Bloomberg"
+        },
+        {
+          "title": "French Tech: €54M raised this week across nine rounds",
+          "body": "Quobly's €25M Series A extension is almost half of it; Dotfile (€11.1M), Blynt (€5.5M), Gojiberry and Trame Labs (€3.7M each) make AI and B2B software the core of the rest.",
+          "url": "https://www.maddyness.com/2026/12/11/les-startups-francaises-ont-leve-54-millions-deuros-cette-semaine/",
+          "source": "Maddyness"
+        },
+        {
+          "title": "Sovereign quantum computer: Alice & Bob, Quandela and Quobly move to the next phase",
+          "body": "Each gets €36M in the next phase of the French Armed Forces Ministry's Proqcima program (Dec 11); Pasqal and C12 were not selected.",
+          "url": "https://www.maddyness.com/2026/12/11/ordinateur-quantique-souverain-alice-bob-quandela-et-quobly-retenus-pour-la-prochaine-phase-pasqal-et-c12-recales/",
+          "source": "Maddyness"
+        },
+        {
+          "title": "Data rooom: no new French Tech weekly figure yet",
+          "body": "Les Pépites Tech has not published its week 50 recap yet; the charts stay on week 49 (€186.6M)."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "OpenAI ships GPT-6.3 Astra, ranked second on Artificial Analysis",
+          "body": "Released Dec 11 at the same API prices as the previous model, with native audio and video perception and a 24-hour persistent mode; OpenAI says it meets its Critical cybersecurity threshold. Artificial Analysis puts it one point behind Claude Fable 5.2 at a lower cost per task. Why it matters: long-running agents get cheaper, and model-level cyber capability keeps raising the bar for the security stack.",
+          "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+          "source": "VentureBeat"
+        },
+        {
+          "title": "Anthropic updates its Risk Report: misalignment risk still low, but rising",
+          "body": "Published Dec 11 alongside a study on accelerating AI capabilities. Why it matters: enterprise buyers increasingly ask vendors for evidence of agent oversight, which supports the governance and security category.",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "source": "Anthropic"
+        },
+        {
+          "title": "Google puts TensorFlow into maintenance mode",
+          "body": "Version 2.22 is the end of active development; Google points users to Keras 3, JAX or TorchTPU. Why it matters: a reminder that ML tooling consolidates fast, and that software built on a single framework carries migration risk.",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937",
+          "source": "The Register"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "“12 Days of Siftmas: looking back on Sifted's 2026 track record” (Sifted)",
+          "body": "A weekend look back at the year's European calls, useful context before 2027 outlook season.",
+          "url": "https://sifted.eu/articles/12-days-of-siftmas-2026",
+          "source": "Sifted"
+        },
+        {
+          "title": "“The Week's 10 Biggest Funding Rounds: AI, Space and Defense Tech Lead the Lineup” (Crunchbase News)",
+          "body": "Blue Origin, Amca, Exa, Rogo and Karman: the week's capital concentration in one list.",
+          "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/",
+          "source": "Crunchbase News"
+        },
+        {
+          "title": "“The Netherlands is shrinking the state with AI. France has no time to think about it” (Maddyness op-ed)",
+          "body": "The Dutch plan to cut 25,000 central government jobs by 2035 with AI; a useful lens on public-sector AI as a B2G market in Europe.",
+          "url": "https://www.maddyness.com/2026/12/11/ia-services-publics-reforme-pays-bas-france/",
+          "source": "Maddyness"
+        }
+      ]
+    },
+    {
+      "key": "hiring",
+      "title": "They raised, they'll hire",
+      "intro": "Recently funded European startups with open business roles. Roles checked on Dec 11 to 12.",
+      "items": [
+        {
+          "title": "Rematiq",
+          "amount": "$23M (≈ €19.7M)",
+          "stage": "Series A",
+          "country": "Germany (Berlin), US (New York)",
+          "body": "AI-native product compliance platform for life sciences and medtech (Novartis, J&J, Siemens Healthineers); raised a $23M Series A co-led by Acton Capital and Karma Ventures on Dec 10.",
+          "roles": "Growth & Partnerships (Berlin), Enterprise Business Development Representative (Berlin, New York), Enterprise Account Executive (Berlin, New York), Content Marketing Manager (Berlin), Events & Field Marketing Manager (Berlin), AI Deployment Strategist (Berlin), Senior AI Product Manager (Berlin), Head of Product (Berlin), People & Talent Lead (Berlin), Talent Acquisition Manager Sales & Marketing (Berlin)",
+          "careers": "https://builtin.com/company/rematiq-gmbh/jobs",
+          "url": "https://techfundingnews.com/rematiq-raises-23m-series-a-led-by-acton-and-karma-to-automate-life-sciences-compliance-with-ai/",
+          "source": "Tech Funding News",
+          "announced": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Blynt raises €5.54M with backing from Arthur Mensch (EU-Startups)",
+      "url": "https://www.eu-startups.com/2026/12/blynt-raises-e5-54-million-with-backing-from-arthur-mensch-to-help-companies-build-their-own-voice-ai-models/"
+    },
+    {
+      "title": "French startups raised €54M this week (Maddyness)",
+      "url": "https://www.maddyness.com/2026/12/11/les-startups-francaises-ont-leve-54-millions-deuros-cette-semaine/"
+    },
+    {
+      "title": "Salesforce in talks to acquire Noma Security (CTech)",
+      "url": "https://www.calcalistech.com/ctechnews/article/ankmtuatz"
+    },
+    {
+      "title": "Iconiq raises $5.66 billion for its next flagship venture fund (Bloomberg)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/iconiq-raises-5-66-billion-for-its-next-flagship-venture-fund"
+    },
+    {
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers (TechCrunch)",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
+    },
+    {
+      "title": "GPT-6.3 Astra launch (VentureBeat)",
+      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+    },
+    {
+      "title": "GPT-6.3 Astra is the new number two (Artificial Analysis)",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+    },
+    {
+      "title": "Risk Report updates (Anthropic)",
+      "url": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    {
+      "title": "Sovereign quantum computer: Alice & Bob, Quandela and Quobly selected (Maddyness)",
+      "url": "https://www.maddyness.com/2026/12/11/ordinateur-quantique-souverain-alice-bob-quandela-et-quobly-retenus-pour-la-prochaine-phase-pasqal-et-c12-recales/"
+    },
+    {
+      "title": "The Week's 10 Biggest Funding Rounds (Crunchbase News)",
+      "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/"
+    },
+    {
+      "title": "Rematiq jobs (Built In)",
+      "url": "https://builtin.com/company/rematiq-gmbh/jobs"
+    }
+  ]
+}

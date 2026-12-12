@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "companies": [
+  {
+   "name": "Blynt",
+   "website": "https://www.blynt.ai",
+   "what": "Platform to post-train and deploy your own voice AI models on open weights",
+   "amount": "€5.5M",
+   "stage": "Pre-seed",
+   "date": "Dec 2026",
+   "sector": "B2B software",
+   "country": "France (Paris)",
+   "careers": "https://www.linkedin.com/company/blynt-ai/jobs/",
+   "verified": false,
+   "roles": ""
+  },
   {
    "name": "Conduct",
    "website": "https://www.conduct.ai",
@@ -23,9 +36,9 @@
    "date": "Dec 2026",
    "sector": "B2B software",
    "country": "Germany (Berlin), US (New York)",
-   "careers": "https://www.welcometothejungle.com/en/jobs?query=Rematiq",
-   "verified": false,
-   "roles": ""
+   "careers": "https://builtin.com/company/rematiq-gmbh/jobs",
+   "verified": true,
+   "roles": "Growth & Partnerships (Berlin), Enterprise Business Development Representative (Berlin, New York), Enterprise Account Executive (Berlin, New York), Content Marketing Manager (Berlin), Events & Field Marketing Manager (Berlin), AI Deployment Strategist (Berlin), Senior AI Product Manager (Berlin), Head of Product (Berlin)"
   },
   {
    "name": "Beebop",
