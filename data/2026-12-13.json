@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-13",
+  "headline": "A quiet Sunday with no fresh European B2B round: the week's story is the AI agent control layer moving from funding rounds to buyouts, as AI rebuilds the back office and compliance AI keeps raising.",
+  "summary": "Week in review: four patterns from the last seven briefs and what to watch next week, plus Cisco's and Chainalysis's agent-related acquisitions and the push to regulate frontier AI in California. No European or US round announced in the window, so those sections are omitted.",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "items": [
+        {
+          "title": "Week in review 1: the AI agent control layer went from funding to buyouts",
+          "body": "In one week, Paris's White Circle raised $60M to police enterprise AI (Dec 9 brief), Runlayer got $90M to govern agents (Dec 11 brief), Cisco bought AI security startup Crimson Ray for Splunk (Dec 10) and Salesforce was reported in talks to buy Noma for up to $1.7B (Dec 12 brief). That follows F5's ~$700M Zenity deal the week before. Worth digging: European Seed and Series A teams in agent identity, permissions and audit, before strategics price them out."
+        },
+        {
+          "title": "Week in review 2: AI rebuilds ERP and the back office",
+          "body": "Hercules raised $41M to rebuild CRM and ERP with AI (Dec 10 brief), London's Conduct raised $100M at $1.35B to replace SAP workflows (Dec 10), and Paris's Trame Labs ($4M, Dec 9 brief) lets finance teams build their own tools. Worth digging: mid-market ERP modules in France and DACH (procurement, AP, inventory for industry) where an AI-native challenger could land first."
+        },
+        {
+          "title": "Week in review 3: compliance AI for regulated industries is Europe's most consistent cluster",
+          "body": "Paris's Dotfile ($12M Series A on KYB and AML, Dec 8 brief), Berlin's Rematiq ($23M Series A on medtech regulatory work, Dec 11 brief) and White Circle all raised in the same week, at Series A sizes in the €10M to €25M range. Worth digging: adjacent verticals still served by consultants, like insurance, food safety and industrial certification (CSRD, NIS2, AI Act)."
+        },
+        {
+          "title": "What to watch next week",
+          "body": "The weekend brought no fresh European B2B round, and Maddyness counted only €54M across nine French deals this week (Dec 11), with AI at about 44% of the total. Worth digging: whether year-end announcements on Monday and Tuesday confirm the agent-security and back-office themes, and whether the French Tech weekly figure for week 50 lands in the Data rooom."
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "items": [
+        {
+          "title": "Cisco buys Crimson Ray to add AI agents to Splunk",
+          "body": "Cisco registered the acquisition on Dec 10 (reported Dec 12): Crimson Ray turns security investigations into reusable AI agents. Price not disclosed. Another incumbent buying, rather than building, agentic security.",
+          "url": "https://www.neoteo.com/en/cisco-acquires-crimson-ray-to-strengthen-splunks-ai-work",
+          "source": "NeoTeo"
+        },
+        {
+          "title": "Chainalysis buys Gen Labs to monitor payments made by AI agents",
+          "body": "Tel Aviv-based Gen Labs builds payment rails for AI agents; the reported all-stock price is about $100M (announced around Dec 7). It shows compliance vendors moving early on machine-initiated payments.",
+          "url": "https://ffnews.com/news/chainalysis-buys-gen-labs-to-police-payments-made-by-ai-agents",
+          "source": "FF News"
+        },
+        {
+          "title": "Zeta Global closes its $525M Tealium deal",
+          "body": "The deal closed on Dec 10, another independent customer data platform absorbed by a larger marketing stack. Data infrastructure point solutions keep consolidating.",
+          "url": "https://www.hpcwire.com/bigdatawire/2026/12/10/zeta-closes-525m-tealium-deal-as-independent-cdps-keep-disappearing/",
+          "source": "BigDATAwire"
+        },
+        {
+          "title": "Data rooom: no new French Tech weekly figure yet",
+          "body": "Les Pépites Tech has not yet published its week 50 recap; the latest figure in the Data rooom remains week 49 (€186.6M)."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "Ex-OpenAI and Anthropic safety staff lobby for California's SB 27",
+          "body": "Two former safety researchers joined the nonprofit Encode to back a bill that would let California cap compute for frontier AI research (TechCrunch, Dec 12). Why it matters: regulation risk is moving to the model layer, which could slow capability releases that B2B apps count on.",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Public investors sour on AI exposure while VCs keep writing checks",
+          "body": "SiliconANGLE (Dec 11) notes a widening gap between public markets discounting AI-exposed stocks and private rounds still pricing AI at a premium. Why it matters: exit multiples for AI software could compress before entry prices do.",
+          "url": "https://siliconangle.com/2026/12/11/investors-grow-warier-of-stocks-exposed-to-ai-while-vcs-keep-investing-in-ai-startups",
+          "source": "SiliconANGLE"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "“20VC Newsletter, Dec 6” (20VC)",
+          "body": "Harry Stebbings on how AI reshapes venture: agents churn fast when a tool underperforms, so cheap, reliable best-of-breed tools win, and ownership targets should reset lower.",
+          "url": "https://20vc.substack.com/p/20vc-newsletter-6th-december-2026",
+          "source": "20VC"
+        },
+        {
+          "title": "“From guilds to GPUs, Ghent is getting its glow-up” (Tech.eu)",
+          "body": "A profile of Ghent's tech scene, timely after Donna's $12M Series A this week.",
+          "url": "https://tech.eu/2026/12/11/from-guilds-to-gpus-ghent-is-getting-its-glow-up/",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "“ChainCraft raises €158M, Black Forest Labs buys Mimic Robotics…” (Tech.eu weekly recap)",
+          "body": "Tech.eu counted 75+ European deals worth over €1.6B this week, plus 10+ exits and M&A deals.",
+          "url": "https://tech.eu/2026/12/11/chaincraft-raises-158m-black-forest-labs-buys-mimic-robotics-and-challenging-an-industry-built-on-greenwashing/",
+          "source": "Tech.eu"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cisco buys Crimson Ray to add AI agents to Splunk",
+      "url": "https://www.neoteo.com/en/cisco-acquires-crimson-ray-to-strengthen-splunks-ai-work"
+    },
+    {
+      "title": "Chainalysis buys Gen Labs to monitor payments made by AI agents",
+      "url": "https://ffnews.com/news/chainalysis-buys-gen-labs-to-police-payments-made-by-ai-agents"
+    },
+    {
+      "title": "Zeta Global closes its $525M Tealium deal",
+      "url": "https://www.hpcwire.com/bigdatawire/2026/12/10/zeta-closes-525m-tealium-deal-as-independent-cdps-keep-disappearing/"
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety staff lobby for California's SB 27",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers"
+    },
+    {
+      "title": "Public investors sour on AI exposure while VCs keep writing checks",
+      "url": "https://siliconangle.com/2026/12/11/investors-grow-warier-of-stocks-exposed-to-ai-while-vcs-keep-investing-in-ai-startups"
+    },
+    {
+      "title": "“20VC Newsletter, Dec 6” (20VC)",
+      "url": "https://20vc.substack.com/p/20vc-newsletter-6th-december-2026"
+    },
+    {
+      "title": "“From guilds to GPUs, Ghent is getting its glow-up” (Tech.eu)",
+      "url": "https://tech.eu/2026/12/11/from-guilds-to-gpus-ghent-is-getting-its-glow-up/"
+    },
+    {
+      "title": "“ChainCraft raises €158M, Black Forest Labs buys Mimic Robotics…” (Tech.eu weekly recap)",
+      "url": "https://tech.eu/2026/12/11/chaincraft-raises-158m-black-forest-labs-buys-mimic-robotics-and-challenging-an-industry-built-on-greenwashing/"
+    },
+    {
+      "title": "French startups raised €54M this week (Maddyness)",
+      "url": "https://www.maddyness.com/2026/12/11/les-startups-francaises-ont-leve-54-millions-deuros-cette-semaine/"
+    }
+  ]
+}
