@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-14",
+  "headline": "A quiet Monday morning for rounds, but a loud signal: Dawn Capital's scrapped fund shows the squeeze on mid-stage B2B software now reaching the VCs themselves.",
+  "summary": "No fresh European B2B round since Sunday morning; the edition steps back on last week's cluster of AI finance and compliance rounds, the mid-stage SaaS squeeze and what to watch before the holidays.",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "items": [
+        {
+          "title": "The mid-stage B2B software squeeze reaches the VCs themselves",
+          "body": "Sifted reported on Dec 4 that London's Dawn Capital, a B2B software specialist since 2007, scrapped plans for its next fund, and a Dec 14 Sifted analysis asks whether it is a warning for every mid-stage VC. It fits the week's data: Maddyness (Dec 8) showed valuation multiples of SaaS without AI collapsing, while profitable players found liquidity through secondaries instead of primaries (Lemlist, $90M at $270M, Dec 10; Odoo, €300M at €10B, Dec 10). Worth digging: profitable European SaaS at €5M to €30M ARR that needs a Series B but no longer fits generalist mid-stage funds; less competition for disciplined Seed to Series B investors, and a question to ask every Series A company about its Series B plan."
+        },
+        {
+          "title": "Seed and Series A money last week went to AI that runs finance and compliance work",
+          "body": "The in-thesis European rounds of the past week cluster on one theme: Dotfile ($12M Series A, KYB and AML agents, Dec 8), Trame Labs ($4M, finance team data, Dec 9), Donna ($12M Series A, Dec 9), Rematiq ($23M Series A, compliance AI for medtech, Dec 11) and Conduct ($100M, AI to rebuild SAP, Dec 10). Early-stage capital keeps flowing to AI-native back-office software even as mid-stage SaaS struggles. Worth digging: adjacent regulated workflows not yet funded in France and DACH, such as tax compliance, insurance claims and audit preparation."
+        },
+        {
+          "title": "What to watch this week",
+          "body": "Three things to track before the holiday slowdown: the Les Pépites Tech figure for week 50 (Maddyness counted €54M across nine French rounds on Dec 11, the weakest week in a month), whether Salesforce confirms its reported up-to-$1.7B Noma Security deal (reported Dec 12), and the usual pre-Christmas rush of rounds announced on Monday and Tuesday. Worth digging: any late-2026 Series A in agent security or compliance AI, the two categories that saw exits and rounds this month."
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "items": [
+        {
+          "title": "Dawn Capital: a SaaSpocalypse victim, or a warning for mid-stage VCs?",
+          "body": "Sifted's Dec 14 analysis follows its Dec 4 scoop that the London B2B software investor dropped plans for its next fund, with some investors expected to leave. A sign that LPs are punishing mid-stage software strategies built for the pre-AI SaaS era.",
+          "url": "https://sifted.eu/articles/dawn-capital-saaspocalyse-mid-size/",
+          "source": "Sifted"
+        },
+        {
+          "title": "“European investors' generosity should start at home”",
+          "body": "Sifted View (Dec 14) argues European investors should compete harder with US funds for stakes in the region's best startups, the same debate behind pension fund reforms.",
+          "url": "https://sifted.eu/articles/europe-investing-startups-pension-funds/",
+          "source": "Sifted"
+        },
+        {
+          "title": "Data rooom: no new French Tech weekly figure yet",
+          "body": "Les Pépites Tech has not yet published its week 50 recap; the Data rooom will update when it does. Maddyness counted €54M across nine French rounds for the week (Dec 11).",
+          "url": "https://www.maddyness.com/2026/12/11/les-startups-francaises-ont-leve-54-millions-deuros-cette-semaine/",
+          "source": "Maddyness"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "“Dawn Capital: a SaaSpocalypse victim, or a warning for mid-stage VCs?” (Sifted)",
+          "body": "The clearest read this morning on how the AI shift is reshaping who funds B2B software after Series A.",
+          "url": "https://sifted.eu/articles/dawn-capital-saaspocalyse-mid-size/",
+          "source": "Sifted"
+        },
+        {
+          "title": "“AI opens the door to custom business software for SMBs” (Maddyness)",
+          "body": "Dec 10 piece on how AI lets small companies build their own vertical tools, the European side of the “build your own CRM and ERP” trend.",
+          "url": "https://www.maddyness.com/2026/12/10/lia-ouvre-aux-pme-les-portes-du-logiciel-metier-sur-mesure/",
+          "source": "Maddyness"
+        },
+        {
+          "title": "“Humanoid startups to watch, according to investors” (Sifted)",
+          "body": "Dec 14 investor survey on Europe's next humanoid robotics names, useful context for industrial automation software.",
+          "url": "https://sifted.eu/articles/humanoid-startups-to-watch-according-to-investors/",
+          "source": "Sifted"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Dawn Capital: a SaaSpocalypse victim, or a warning for mid-stage VCs? (Sifted)",
+      "url": "https://sifted.eu/articles/dawn-capital-saaspocalyse-mid-size/"
+    },
+    {
+      "title": "Exclusive: Dawn Capital scraps next fund (Sifted)",
+      "url": "https://sifted.eu/articles/dawn-capital-scraps-next-fund-departures/"
+    },
+    {
+      "title": "European investors' generosity should start at home (Sifted)",
+      "url": "https://sifted.eu/articles/europe-investing-startups-pension-funds/"
+    },
+    {
+      "title": "French startups raised €54M this week (Maddyness)",
+      "url": "https://www.maddyness.com/2026/12/11/les-startups-francaises-ont-leve-54-millions-deuros-cette-semaine/"
+    },
+    {
+      "title": "SaaS: valuation multiples of companies without AI collapse (Maddyness)",
+      "url": "https://www.maddyness.com/2026/12/08/saas-les-multiples-de-valorisation-des-entreprises-sans-ia-seffondrent/"
+    },
+    {
+      "title": "Tech.eu",
+      "url": "https://tech.eu/"
+    }
+  ]
+}
