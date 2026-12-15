@@ -1,19 +1,14 @@
 {
- "source": "Les Pépites Tech weekly recaps of French startup funding, 10 weeks (Sep 28 to Dec 6, 2026)",
- "period": "Sep 28 to Dec 6, 2026",
+ "source": "Les Pépites Tech weekly recaps of French startup funding, 10 weeks (Oct 5 to Dec 13, 2026)",
+ "period": "Oct 5 to Dec 13, 2026",
  "kpis": {
-  "total": 1718.5,
-  "deals": 108,
-  "median": 4.8,
-  "ai_share": 33,
+  "total": 1777.6,
+  "deals": 106,
+  "median": 5.0,
+  "ai_share": 30,
   "weeks": 10
  },
  "weeks": [
-  {
-   "week": "Week of Sep 28",
-   "total": 55,
-   "deals": 12
-  },
   {
    "week": "Week of Oct 5",
    "total": 267.1,
@@ -58,24 +53,29 @@
    "week": "Week of Nov 30",
    "total": 186.6,
    "deals": 12
+  },
+  {
+   "week": "Week of Dec 7",
+   "total": 114.1,
+   "deals": 10
   }
  ],
  "stages": [
   {
    "label": "Pre-seed",
-   "value": 10
+   "value": 12
   },
   {
    "label": "Seed",
-   "value": 55
+   "value": 52
   },
   {
    "label": "Series A",
-   "value": 23
+   "value": 24
   },
   {
    "label": "Series B",
-   "value": 5
+   "value": 3
   },
   {
    "label": "Series C+",
@@ -89,60 +89,72 @@
  "sectors": [
   {
    "label": "AI & software",
-   "deals": 36,
-   "amount": 441.4
+   "deals": 32,
+   "amount": 427.7
+  },
+  {
+   "label": "Health & bio",
+   "deals": 20,
+   "amount": 195.4
   },
   {
    "label": "Hardware & robotics",
    "deals": 19,
-   "amount": 773.0
+   "amount": 787.0
   },
   {
    "label": "Climate & energy",
-   "deals": 18,
-   "amount": 146.8
-  },
-  {
-   "label": "Health & bio",
-   "deals": 18,
-   "amount": 190.1
-  },
-  {
-   "label": "Consumer",
-   "deals": 7,
-   "amount": 29.3
+   "deals": 14,
+   "amount": 127.7
   },
   {
    "label": "Data & fintech",
-   "deals": 7,
-   "amount": 112.8
+   "deals": 9,
+   "amount": 127.6
+  },
+  {
+   "label": "Consumer",
+   "deals": 8,
+   "amount": 31.8
   },
   {
    "label": "Cybersecurity",
-   "deals": 3,
-   "amount": 17.0
+   "deals": 4,
+   "amount": 72.3
   }
  ],
  "investors": [
   {
    "label": "Bpifrance",
-   "value": 25
+   "value": 26
   },
   {
    "label": "Kima Ventures",
-   "value": 11
+   "value": 12
   },
   {
    "label": "Business Angels",
-   "value": 7
-  },
-  {
-   "label": "Paris Business Angels",
-   "value": 5
+   "value": 10
   },
   {
    "label": "UI Investissement",
    "value": 5
+  },
+  {
+   "label": "Serena",
+   "value": 4
+  },
+  {
+   "label": "Daphni",
+   "value": 4
+  },
+  {
+   "label": "Paris Business Angels",
+   "value": 4
+  },
+  {
+   "label": "Drysdale Ventures",
+   "value": 4
   },
   {
    "label": "Speedinvest",
@@ -150,18 +162,6 @@
   },
   {
    "label": "Omnes Capital",
-   "value": 3
-  },
-  {
-   "label": "Varsity",
-   "value": 3
-  },
-  {
-   "label": "Serena",
-   "value": 3
-  },
-  {
-   "label": "Aquiti Gestion",
    "value": 3
   }
  ],
@@ -192,6 +192,11 @@
    "stage": "Series B"
   },
   {
+   "label": "White Circle",
+   "value": 55.3,
+   "stage": "Series A"
+  },
+  {
    "label": "Resilience Care",
    "value": 48,
    "stage": "Other"
@@ -199,11 +204,6 @@
   {
    "label": "Wiremind",
    "value": 35,
-   "stage": "Other"
-  },
-  {
-   "label": "Vates",
-   "value": 30,
    "stage": "Other"
   }
  ]

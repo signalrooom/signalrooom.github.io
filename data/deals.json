@@ -48,6 +48,10 @@
     {
       "start": "2026-11-30",
       "total": 186.6
+    },
+    {
+      "start": "2026-12-07",
+      "total": 114.1
     }
   ],
   "deals": [
@@ -1547,6 +1551,145 @@
         "Bpifrance",
         "Région Normandie",
         "Business Angels"
+      ]
+    },
+    {
+      "week": "2026-12-07",
+      "name": "White Circle",
+      "amount": 55.3,
+      "stage": "Series A",
+      "sector": "Cybersecurity",
+      "investors": [
+        "DST Global",
+        "BOND",
+        "QuantumLight",
+        "Abstract Ventures",
+        "Saga VC",
+        "SV Angel",
+        "BoxGroup"
+      ]
+    },
+    {
+      "week": "2026-12-07",
+      "name": "Quobly",
+      "amount": 25,
+      "stage": "Series A",
+      "sector": "Hardware & robotics",
+      "investors": [
+        "ISALT",
+        "ALC Capital",
+        "Fonds Innovation Défense"
+      ]
+    },
+    {
+      "week": "2026-12-07",
+      "name": "Dotfile",
+      "amount": 11.1,
+      "stage": "Series A",
+      "sector": "Data & fintech",
+      "investors": [
+        "Proofpoint Capital",
+        "Companyon Ventures",
+        "Seaya Ventures",
+        "Serena",
+        "Hexa"
+      ]
+    },
+    {
+      "week": "2026-12-07",
+      "name": "Blynt",
+      "amount": 5.5,
+      "stage": "Pre-seed",
+      "sector": "AI & software",
+      "investors": [
+        "Daphni",
+        "Ovni Capital",
+        "Drysdale Ventures",
+        "Irregular Expressions",
+        "Heartcore Capital",
+        "Oprtrs Club",
+        "Kima Ventures",
+        "Batch Ventures"
+      ]
+    },
+    {
+      "week": "2026-12-07",
+      "name": "Scialytics",
+      "amount": 5,
+      "stage": "Seed",
+      "sector": "Health & bio",
+      "investors": [
+        "Cosmo Pharmaceuticals",
+        "Vento",
+        "Sharpstone Capital",
+        "Bpifrance",
+        "Business Angels"
+      ]
+    },
+    {
+      "week": "2026-12-07",
+      "name": "Gojiberry",
+      "amount": 3.7,
+      "stage": "Seed",
+      "sector": "AI & software",
+      "investors": [
+        "Y Combinator",
+        "Rebel Fund",
+        "Kima Ventures",
+        "Blast.Club",
+        "Amino Capital",
+        "TRAC",
+        "MA7 Ventures"
+      ]
+    },
+    {
+      "week": "2026-12-07",
+      "name": "Trame Labs",
+      "amount": 3.7,
+      "stage": "Pre-seed",
+      "sector": "Data & fintech",
+      "investors": [
+        "Sistafund",
+        "Passion Capital",
+        "Arāya Ventures",
+        "Business Angels"
+      ]
+    },
+    {
+      "week": "2026-12-07",
+      "name": "Valused",
+      "amount": 2.5,
+      "stage": "Other",
+      "sector": "Consumer",
+      "investors": [
+        "Go Capital",
+        "Arkéa Capital",
+        "NCI"
+      ]
+    },
+    {
+      "week": "2026-12-07",
+      "name": "Runes Studio",
+      "amount": 2,
+      "stage": "Series A",
+      "sector": "Consumer",
+      "investors": [
+        "Bpifrance",
+        "ForsVC",
+        "Pix Capital",
+        "Leeroy Jenkins Kapital",
+        "Business Angels"
+      ]
+    },
+    {
+      "week": "2026-12-07",
+      "name": "Mieux",
+      "amount": 0.3,
+      "stage": "Seed",
+      "sector": "Health & bio",
+      "investors": [
+        "InsurAngels",
+        "Vessoa"
       ]
     }
   ]

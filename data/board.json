@@ -1,6 +1,84 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-15",
  "companies": [
+  {
+   "name": "assemblean",
+   "website": "https://www.assemblean.com",
+   "what": "AI-powered Production-as-a-Service, from product data to finished parts",
+   "amount": "€17.5M",
+   "stage": "Series A",
+   "date": "Dec 2026",
+   "sector": "B2B software",
+   "country": "Germany (Paderborn)",
+   "careers": "https://www.linkedin.com/company/assemblean/jobs/",
+   "verified": false,
+   "roles": ""
+  },
+  {
+   "name": "Gain",
+   "website": "https://www.gain.ai",
+   "what": "Private market intelligence combining AI and human research",
+   "amount": "$150M (≈ €129M)",
+   "stage": "Growth",
+   "date": "Dec 2026",
+   "sector": "B2B software",
+   "country": "Netherlands (Amsterdam)",
+   "careers": "https://www.linkedin.com/company/gain-ai-super-app/jobs/",
+   "verified": false,
+   "roles": ""
+  },
+  {
+   "name": "Volis",
+   "website": "https://www.volis.ai",
+   "what": "Custom AI systems and agents for business operations",
+   "amount": "€2.6M",
+   "stage": "Not disclosed",
+   "date": "Dec 2026",
+   "sector": "AI",
+   "country": "Portugal (Porto)",
+   "careers": "https://www.linkedin.com/company/volis-technology/jobs/",
+   "verified": false,
+   "roles": ""
+  },
+  {
+   "name": "Intelligent Legal Solutions",
+   "website": "https://www.ilsprovision.com",
+   "what": "Side letter and MFN automation for private funds",
+   "amount": "$11M (≈ €9.5M)",
+   "stage": "Series A",
+   "date": "Nov 2026",
+   "sector": "B2B software",
+   "country": "UK (London)",
+   "careers": "https://www.linkedin.com/company/intelligent-legal-solutions-limited/jobs/",
+   "verified": false,
+   "roles": ""
+  },
+  {
+   "name": "Daisytuner",
+   "website": "https://www.daisytuner.com",
+   "what": "Optimizes software and ML models to run efficiently on any processor",
+   "amount": "$6.6M (≈ €5.7M)",
+   "stage": "Seed",
+   "date": "Nov 2026",
+   "sector": "AI",
+   "country": "Germany (Darmstadt)",
+   "careers": "https://www.linkedin.com/company/daisytuner/jobs/",
+   "verified": false,
+   "roles": ""
+  },
+  {
+   "name": "Indurex",
+   "website": "https://www.indurex.io",
+   "what": "Unifies safety, process and cybersecurity data for industrial sites",
+   "amount": "$7.9M (≈ €6.8M)",
+   "stage": "Seed",
+   "date": "Oct 2026",
+   "sector": "B2B software",
+   "country": "Netherlands (Amsterdam)",
+   "careers": "https://www.linkedin.com/company/indurex/jobs/",
+   "verified": false,
+   "roles": ""
+  },
   {
    "name": "Blynt",
    "website": "https://www.blynt.ai",
@@ -178,9 +256,9 @@
    "date": "Dec 2026",
    "sector": "B2B software",
    "country": "France (Paris)",
-   "careers": "https://www.welcometothejungle.com/fr/jobs?query=Dotfile",
-   "verified": false,
-   "roles": ""
+   "careers": "https://www.dotfile.com/careers",
+   "verified": true,
+   "roles": "Account Executive (Paris), Account Executive (London), Sales Development Representative (Paris), Growth Lead (Paris), Solutions Consultant (Paris), Product Director (Paris), Sales Director EMEA (Paris)"
   },
   {
    "name": "Arondite",
@@ -258,7 +336,7 @@
    "country": "Belgium (Ghent)",
    "careers": "https://aikidosecurity.recruitee.com/",
    "verified": true,
-   "roles": "Sales Manager SMB (Ghent), Account Executive AI Pentest (Ghent), Product Marketer Noon (Ghent), Marketing Operations Specialist (Ghent/Brussels), Account Executive Enterprise France (remote), Account Executive London (London)"
+   "roles": "Business Development Representative (Ghent), Account Executive Enterprise France (Paris), Account Executive DACH (Munich), Account Executive London (London), Account Manager (Ghent), Marketing Operations Specialist (Ghent), Product Marketer Noon (Ghent), People Operations Specialist (Ghent)"
   },
   {
    "name": "Pliant",

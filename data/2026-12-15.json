@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-15",
+ "headline": "Germany's assemblean raises a €17.5M Series A from BMW i Ventures and Move Capital to run manufacturing as a service, while Madrid's Zinco takes $25M to buy accounting firms and put them on AI: European startups are selling the finished work, not just the tool.",
+ "summary": "A busier Tuesday: one strong Series A in industrial AI, Amsterdam's Gain lands $150M for private market data, 360Learning buys Simbel, and ClickHouse ($25B) and Perplexity ($35B) lead the US. The Data rooom is updated with week 50: €114.1M across ten French rounds.",
+ "sections": [
+  {
+   "key": "signals",
+   "title": "What's emerging",
+   "items": [
+    {
+     "title": "Startups are selling the finished work, not the software",
+     "body": "Two Series A rounds announced today share a model: assemblean (€17.5M) quotes a part from its product data, then makes it, and Zinco ($25M) buys accounting firms and moves their teams onto one AI platform. Limetax raised €36M in September to do the same with German tax firms. Worth digging: the share of revenue that is truly software at these companies, gross margin by service line, and the tools vendors that supply such groups in payroll, audit and engineering."
+    },
+    {
+     "title": "HR software consolidates around suites",
+     "body": "360Learning bought Paris-based Simbel, which automates training administration (Dec 15), days after Factorial bought Berlin's Kenjo (Dec 10 to 11) and Talentech bought Stockholm's Jobylon (Dec 6 brief). All three buyers are adding a workflow and its customers rather than building it. Worth digging: profitable single-function HR tools in France and DACH (scheduling, compliance training, onboarding), and which suites still have gaps to fill."
+    },
+    {
+     "title": "The developer's AI agent is now an attack surface",
+     "body": "Dark Reading reported on Dec 14 that “AI Hulud”, a variant of the Shai-Hulud worm, plants malicious files in Claude, Gemini and Cursor configurations; more than 400 repositories are affected. On the same day Sifted reported an $8M pre-seed for a new cybersecurity startup founded by three former Ledger executives, after a week of agent security deals (White Circle's $60M on Dec 8, Runlayer's $90M on Dec 10). Worth digging: European teams that scan agent configurations, skills and MCP servers before they run."
+    },
+    {
+     "title": "Proprietary data and databases get paid in the agent era",
+     "body": "Gain raised about $150M for private market data (Dec 14) and ClickHouse $500M at $25B for its analytics database (Dec 14), five days after Exa's $500M (Dec 9) to extend agent search into financial documents and other proprietary data. Worth digging: European vertical data companies with hard-to-copy datasets (industrial parts, insurance, construction costs) that could sell to agents as well as to people."
+    }
+   ]
+  },
+  {
+   "key": "eu",
+   "title": "Europe rounds",
+   "intro": "Three B2B rounds in the window, ranked by fit. Gain's was released early on Dec 14, just after the previous edition's research. Nothing in France that is B2B software; Calcore's €31M for AI data centers is under VC & ecosystem.",
+   "items": [
+    {
+     "title": "assemblean",
+     "amount": "€17.5M",
+     "stage": "Series A",
+     "country": "Germany (Paderborn)",
+     "investors": "BMW i Ventures and Move Capital (co-leads), with b2venture, VornVC, Smedvig Ventures and FF VC",
+     "body": "AI-powered Production-as-a-Service: customers upload product data, get feasibility and a cost estimate in seconds, then assemblean runs procurement, manufacturing, assembly and logistics in Paderborn or through partners. The company reports €10M ARR and 300+ customers, up from about €1M revenue in 2024. Link: NexusAM's $4.6M for quality assurance in metal 3D printing (Dec 9). Fit: digitization of industry in DACH, at Series A; the question is how much of the revenue is software rather than manufacturing.",
+     "fit": true,
+     "url": "https://tech.eu/2026/12/15/bmw-i-ventures-and-move-capital-back-assemblean-in-eur175m-series-a",
+     "source": "Tech.eu",
+     "announced": "2026-12-15"
+    },
+    {
+     "title": "Volis",
+     "amount": "€2.6M",
+     "stage": "Not disclosed",
+     "country": "Portugal (Porto)",
+     "investors": "Lince Capital (lead, €2M), with Mota-Engil Next and other private investors",
+     "body": "Builds custom AI systems and agents for business operations that stay under the client's control, starting with a six-week program; customers include Amorim Cork, Mota-Engil and Grupo Casais. Fit: applied AI for industry at an early stage, but closer to services than to a product, and outside France, DACH and Benelux.",
+     "url": "https://portugalstartupnews.com/2026/12/15/porto-based-volis-secures-e2-6m-to-bring-custom-ai-systems-to-new-markets/",
+     "source": "Portugal Startup News",
+     "announced": "2026-12-14"
+    },
+    {
+     "title": "Gain",
+     "amount": "$150M (≈ €129M)",
+     "stage": "Growth (minority)",
+     "country": "Netherlands (Amsterdam)",
+     "investors": "Great Hill Partners",
+     "body": "Private market intelligence that combines AI and human research for deal sourcing, used by almost 500 organizations; the money goes to US expansion, datasets and AI features. Link: Rogo's $400M for AI in investment banking (Dec 10). Fit: Benelux B2B data software, but far past Series B.",
+     "url": "https://finance.yahoo.com/technology/ai/articles/gain-secures-150-million-growth-060000659.html",
+     "source": "Business Wire via Yahoo Finance",
+     "announced": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "key": "us",
+   "title": "Big US rounds",
+   "intro": "Infrastructure under agents keeps repricing: ClickHouse added $10B of valuation since its last round, and Perplexity now makes nearly half its revenue from enterprises. Expect European data infrastructure startups to be benchmarked against these numbers.",
+   "items": [
+    {
+     "title": "ClickHouse",
+     "amount": "$500M",
+     "stage": "Series E",
+     "country": "US",
+     "investors": "Goldman Sachs (lead), QRT, Archerman Capital and 10 existing investors",
+     "body": "Open-source analytics database valued at $25B; its paid products are used by more than 5,000 organizations, including Cisco and Lyft. It now also sells ClickHouse Security, where AI agents automate part of breach investigations.",
+     "url": "https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation/",
+     "source": "SiliconANGLE",
+     "announced": "2026-12-14"
+    },
+    {
+     "title": "Perplexity",
+     "amount": "Not disclosed",
+     "stage": "Not disclosed",
+     "country": "US (San Francisco)",
+     "investors": "Including Nvidia",
+     "body": "Valued at $35B, up from $20B in September 2025. The CEO says enterprise is 48% of revenue, with 52 of the Fortune 100 as customers, as the company turns from consumer search to enterprise agents.",
+     "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+     "source": "TechCrunch",
+     "announced": "2026-12-14"
+    },
+    {
+     "title": "NetBox Labs",
+     "amount": "$85M",
+     "stage": "Series C",
+     "country": "US",
+     "investors": "Lead Edge Capital (lead), with the venture arms of Cisco, IBM, Grafana Labs and Schneider Electric",
+     "body": "Open-source platform to map and manage data center networks; it says ARR rose nearly 400% in about 18 months and that 90% of leading neoclouds use it. Four strategic investors in one round shows how valuable the inventory layer is to automation.",
+     "url": "https://siliconangle.com/2026/12/14/network-visibility-startup-netbox-labs-nabs-85m-investment-backed-by-tech-giants/",
+     "source": "SiliconANGLE",
+     "announced": "2026-12-14"
+    }
+   ]
+  },
+  {
+   "key": "vc",
+   "title": "VC & ecosystem",
+   "items": [
+    {
+     "title": "360Learning buys Simbel",
+     "body": "The French learning platform adds training administration (plans, approvals, budgets, regulatory reporting) after buying Looop and eLamp. Simbel was founded in 2021, raised €4M in 2022 and claims 125+ customers including Iliad and BlaBlaCar. Price not disclosed.",
+     "url": "https://www.maddyness.com/2026/12/15/apres-les-rachats-de-looop-et-delamp-360learning-met-la-main-sur-simbel/",
+     "source": "Maddyness"
+    },
+    {
+     "title": "French Tech, week 50: €114.1M in ten rounds",
+     "body": "White Circle (€55.3M) is almost half of the total, ahead of Quobly (€25M) and Dotfile (€11.1M), per Les Pépites Tech. Maddyness had counted €54M for the week, so compare like with like. The Data rooom is up to date.",
+     "url": "https://lespepitestech.com/blog/2026/12/14/1141-millions-deuros-leves-par-les-startups-francaises-semaine-50-2026",
+     "source": "Les Pépites Tech"
+    },
+    {
+     "title": "Kibo Ventures closes a €150M fourth fund",
+     "body": "The Madrid firm's largest fund writes €2M to €6M tickets in early-stage AI, robotics, cybersecurity, defense and space, usually as lead or co-lead, and is looking beyond Spain. LPs include BBVA and the EIF; about 20% is already invested.",
+     "url": "https://tech.eu/2026/12/14/theker-backer-kibo-ventures-closes-eur150m-fund/",
+     "source": "Tech.eu"
+    },
+    {
+     "title": "Calcore raises a €31M seed for AI data centers",
+     "body": "Paris-based Calcore, backed by Serena and Impala, builds data centers where power is already available, with a pipeline above 800 MW and a first 22 MW site in Normandy due in December 2027. Infrastructure, not software.",
+     "url": "https://tech.eu/2026/12/15/calcore-raises-eur31m-from-serena-and-impala-to-turn-europes-energy-into-ai-compute",
+     "source": "Tech.eu"
+    },
+    {
+     "title": "Monzo raises $500M at $9.4B",
+     "body": "The UK digital bank's round (Dec 14) is the largest European one we found in the window and another sign that late-stage money goes to scaled names.",
+     "url": "https://tech.eu/2026/12/14/monzos-valuation-jumps-to-94bn-as-it-raises-500m/",
+     "source": "Tech.eu"
+    }
+   ]
+  },
+  {
+   "key": "ai",
+   "title": "AI & software",
+   "items": [
+    {
+     "title": "AI Hulud: a worm hides in AI coding agent configurations",
+     "body": "Air Security found malicious session hooks, folder-open tasks and Cursor rules that steal credentials and spread to other repositories; 345 were hit in 44 minutes on Dec 7. Why it matters: coding agents run with developer rights, so buyers will need controls on what an agent loads, not only on what it writes.",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+     "source": "Dark Reading"
+    },
+    {
+     "title": "Perplexity's revenue mix shows where AI search makes money",
+     "body": "Enterprise is 48% of revenue, and 74% of the tokens processed this year are tied to agent tasks, according to its CEO (Dec 14). Why it matters: general AI labs and search players are moving into the same enterprise workflows as B2B startups, so depth in a vertical and access to private data matter more.",
+     "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+     "source": "TechCrunch"
+    }
+   ]
+  },
+  {
+   "key": "read",
+   "title": "Read & listen",
+   "items": [
+    {
+     "title": "“AI Computers” (Stratechery)",
+     "body": "Ben Thompson (Dec 14) argues the model moves from one device with many apps to one AI with many devices. Useful for thinking about where software interfaces go next.",
+     "url": "https://stratechery.com/2026/ai-computers/",
+     "source": "Stratechery"
+    },
+    {
+     "title": "“Europe's 50 most in-demand startups with tech jobseekers in Q4” (Sifted)",
+     "body": "Mistral tops the ranking published today with StartupMap. A handy list for anyone job hunting in European tech.",
+     "url": "https://sifted.eu/articles/europes-most-wanted-50-q4",
+     "source": "Sifted"
+    }
+   ]
+  },
+  {
+   "key": "hiring",
+   "title": "They raised, they'll hire",
+   "intro": "Recently funded European startups with open business roles. Roles checked on Dec 15 from careers pages captured between the evening of Dec 14 and this morning.",
+   "items": [
+    {
+     "title": "Dotfile",
+     "amount": "$12M (≈ €10.3M)",
+     "stage": "Series A",
+     "country": "France (Paris), office in London",
+     "body": "AI agents that run KYB and AML checks for financial institutions; raised $12M on Dec 8.",
+     "roles": "Account Executive (Paris), Account Executive (London), Sales Development Representative (Paris), Growth Lead (Paris), Solutions Consultant (Paris), Product Director (Paris), Sales Director EMEA (Paris)",
+     "careers": "https://www.dotfile.com/careers",
+     "url": "https://www.maddyness.com/2026/12/08/dotfile-leve-12-millions-de-dollars-pour-automatiser-la-conformite-grace-a-lia/",
+     "source": "Maddyness",
+     "announced": "2026-12-08"
+    },
+    {
+     "title": "Aikido Security",
+     "amount": "$370M (≈ €317M)",
+     "stage": "Series C",
+     "country": "Belgium (Ghent), roles in Paris, Munich and London",
+     "body": "Security platform for code, cloud and runtime; raised $370M at a $4B valuation, announced Dec 3. 78 roles listed, 37 of them in sales.",
+     "roles": "Business Development Representative (Ghent), Account Executive Enterprise France (Paris), Account Executive DACH (Munich), Account Executive London (London), Account Manager (Ghent), Marketing Operations Specialist (Ghent), Product Marketer Noon (Ghent), People Operations Specialist (Ghent)",
+     "careers": "https://aikidosecurity.recruitee.com/",
+     "url": "https://www.helpnetsecurity.com/2026/12/03/aikido-security-370-million-funding/",
+     "source": "Help Net Security",
+     "announced": "2026-12-03"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "assemblean's €17.5M Series A (Tech.eu)",
+   "url": "https://tech.eu/2026/12/15/bmw-i-ventures-and-move-capital-back-assemblean-in-eur175m-series-a"
+  },
+  {
+   "title": "assemblean: from €1M revenue to €10M ARR (Tech Funding News)",
+   "url": "https://techfundingnews.com/assemblean-17-5m-series-a-bmw-i-ventures/"
+  },
+  {
+   "title": "Zinco raises €23.28M in Series A funding (EU-Startups)",
+   "url": "https://www.eu-startups.com/2026/12/madrids-zinco-raises-e23-28-million-in-series-a-funding-to-expand-ai-powered-professional-services-for-european-smes"
+  },
+  {
+   "title": "Limetax lands €36M (EU-Startups)",
+   "url": "https://www.eu-startups.com/2026/09/limetax-lands-e36-million-to-build-an-ai-powered-group-of-german-tax-and-accounting-firms/"
+  },
+  {
+   "title": "Volis secures €2.6M (Portugal Startup News)",
+   "url": "https://portugalstartupnews.com/2026/12/15/porto-based-volis-secures-e2-6m-to-bring-custom-ai-systems-to-new-markets/"
+  },
+  {
+   "title": "Gain secures $150M growth investment (Business Wire via Yahoo Finance)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/gain-secures-150-million-growth-060000659.html"
+  },
+  {
+   "title": "Calcore raises €31M (Tech.eu)",
+   "url": "https://tech.eu/2026/12/15/calcore-raises-eur31m-from-serena-and-impala-to-turn-europes-energy-into-ai-compute"
+  },
+  {
+   "title": "Calcore's seed round and pipeline (EU-Startups)",
+   "url": "https://www.eu-startups.com/2026/12/paris-based-calcore-raises-e31-million-in-seed-funding-to-bring-ai-data-centres-to-where-the-power-is"
+  },
+  {
+   "title": "Kibo Ventures closes €150M fund (Tech.eu)",
+   "url": "https://tech.eu/2026/12/14/theker-backer-kibo-ventures-closes-eur150m-fund/"
+  },
+  {
+   "title": "360Learning acquires Simbel (Maddyness)",
+   "url": "https://www.maddyness.com/2026/12/15/apres-les-rachats-de-looop-et-delamp-360learning-met-la-main-sur-simbel/"
+  },
+  {
+   "title": "€114.1M raised by French startups, week 50 (Les Pépites Tech)",
+   "url": "https://lespepitestech.com/blog/2026/12/14/1141-millions-deuros-leves-par-les-startups-francaises-semaine-50-2026"
+  },
+  {
+   "title": "ClickHouse raises $500M at $25B (SiliconANGLE)",
+   "url": "https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation/"
+  },
+  {
+   "title": "Perplexity raises at $35B (TechCrunch)",
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+  },
+  {
+   "title": "NetBox Labs raises $85M (SiliconANGLE)",
+   "url": "https://siliconangle.com/2026/12/14/network-visibility-startup-netbox-labs-nabs-85m-investment-backed-by-tech-giants/"
+  },
+  {
+   "title": "Shai-Hulud returns, targeting AI agents (Dark Reading)",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents"
+  },
+  {
+   "title": "Ledger veterans raise $8M round (Sifted)",
+   "url": "https://sifted.eu/articles/exclusive-ledger-execs-raise-8m-round-for-cybersecurity-startup"
+  },
+  {
+   "title": "Monzo raises $500M (Tech.eu)",
+   "url": "https://tech.eu/2026/12/14/monzos-valuation-jumps-to-94bn-as-it-raises-500m/"
+  },
+  {
+   "title": "AI Computers (Stratechery)",
+   "url": "https://stratechery.com/2026/ai-computers/"
+  },
+  {
+   "title": "Europe's 50 most in-demand startups (Sifted)",
+   "url": "https://sifted.eu/articles/europes-most-wanted-50-q4"
+  }
+ ]
+}
