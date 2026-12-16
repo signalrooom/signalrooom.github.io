@@ -1,0 +1,319 @@
+{
+ "date": "2026-12-16",
+ "headline": "AI security raises $405M in a single day across Irregular, Doppel and Aurascape, while in Europe Milan's Sibill takes a €25.6M Series B to run SMB accounting and Rome's GraceX raises €7M+ to keep company data out of AI models.",
+ "summary": "Investors are paying for control over AI, from testing models to masking the data agents see. In Europe, Italy leads the day with Sibill, GraceX and a new B2B software fund, while Mistral takes €229M in state-backed debt.",
+ "sections": [
+  {
+   "key": "signals",
+   "title": "What's emerging",
+   "items": [
+    {
+     "title": "AI security raises $405M in a single day",
+     "body": "On Dec 15, Irregular raised $200M at $1.5B to stress-test frontier models, Doppel $150M at $1.25B against social engineering, and Aurascape $55M to control how employees and agents use AI. It follows Paris-based White Circle's $60M (Dec 8) and Runlayer's $90M (Dec 10), and F5's roughly $700M deal for Zenity (Dec 4). Worth digging: European specialists that a platform would rather buy than build, such as agent testing, access control for agents and audit evidence for regulated buyers."
+    },
+    {
+     "title": "The data layer between companies and their AI agents",
+     "body": "Two European rounds announced on Dec 15 tackle the same problem from different ends: GraceX (€7M+, Rome) gives staff and agents a shared company memory that masks sensitive values, and Mentiora (€12M seed) gives agents policy-controlled access to customer records. Worth digging: teams in France and DACH doing this for one regulated function (claims, patient files, HR). Key question: what stops model providers or data warehouses from bundling it?"
+    },
+    {
+     "title": "SMB accounting software now sells to the accountant too",
+     "body": "Milan's Sibill (€25.6M Series B, Dec 15) started on the SMB side and since September also sells software to accounting firms. It joins Copenhagen's Sumary ($25M seed, Nov 10), Zurich's nextesy ($10.4M, Nov 26) and Madrid's Zinco, which buys the firms outright ($25M, Dec 15). Worth digging: who owns the accountant channel in France and Germany, and adjacent workflows such as payroll, tax filing and audit prep."
+    },
+    {
+     "title": "Italy's state-backed investor is building a B2B software pipeline",
+     "body": "CDP Venture Capital appears three times on Dec 15: co-lead of Sibill's Series B, co-lead of GraceX's pre-seed, and anchor LP of Proximity Capital, whose new B2B software fund also backed GraceX. Worth digging: Italian Seed and Series A companies from these portfolios that will need an international lead for their next round."
+    }
+   ]
+  },
+  {
+   "key": "eu",
+   "title": "Europe rounds",
+   "intro": "Three B2B software rounds in the window, ranked by fit. None is confirmed in France, DACH or Benelux. Munich's BEO (€44M, batteries as a service) is under VC & ecosystem because it owns and operates hardware.",
+   "items": [
+    {
+     "title": "Sibill",
+     "amount": "€25.6M",
+     "stage": "Series B",
+     "country": "Italy (Milan)",
+     "investors": "CDP Venture Capital and Kfund (co-leads), with Creandum and Keen Venture Partners",
+     "body": "Accounting, cash management, invoicing and payments for SMBs, plus software for accounting firms that the company says automates up to 95% of bookkeeping entries. Customers grew from 2,600 to more than 6,000 since the Series A 18 months ago, and ARR more than doubled in a year. Link: Sumary (Nov 10) and Zinco (Dec 15) in the same market. Fit: European B2B software at Series B in SMB productivity, with clear customer growth.",
+     "fit": true,
+     "url": "https://www.trendingtopics.eu/sibill-series-b-25-6-million/",
+     "source": "Trending Topics",
+     "announced": "2026-12-15"
+    },
+    {
+     "title": "Mentiora",
+     "amount": "€12M",
+     "stage": "Seed",
+     "country": "Not disclosed",
+     "investors": "OneTarget (lead)",
+     "body": "Customer data layer that gives AI agents secure, policy-governed access to customer information, starting with customer service; Holland & Barrett is a customer. The company claims up to 90% of requests resolved automatically. Link: GraceX, announced the same day. Fit: applied AI and data for enterprises at Seed; the article does not state a headquarters, so check that first.",
+     "url": "https://tech.eu/2026/12/15/mentiora-raises-eur12m-to-build-the-customer-data-layer-for-enterprise-ai",
+     "source": "Tech.eu",
+     "announced": "2026-12-15"
+    },
+    {
+     "title": "GraceX",
+     "amount": "€7M+",
+     "stage": "Pre-seed",
+     "country": "Italy (Rome)",
+     "investors": "United Ventures (lead), Primo Capital and CDP Venture Capital (co-leads), with Founders Future, Proximity Capital and Vento",
+     "body": "Shared memory of company data for employees and AI agents that keeps source permissions and masks names and IDs before outside models see them. Two of the founders previously built Keyless; it works with design partners and names no paying customer yet. Link: the AI control layer theme (White Circle, Dec 8). Fit: European B2B software in data and cybersecurity, at a very early stage.",
+     "url": "https://www.unite.ai/gracex-raises-over-7m-pre-seed-to-expand-its-private-ai-platform/",
+     "source": "Unite.AI",
+     "announced": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "key": "us",
+   "title": "Big US rounds",
+   "intro": "Security and control of AI took most of the large rounds: testing models, reading them from the inside, and policing how companies use them. Irregular is Israeli but is listed here because its customers are the US labs. Expect the same enterprise buying criteria to reach Europe.",
+   "items": [
+    {
+     "title": "Goodfire",
+     "amount": "$200M",
+     "stage": "Series C",
+     "country": "US (San Francisco)",
+     "investors": "NEA (lead), with Juniper Ventures, Battery Ventures and Sound Ventures",
+     "body": "AI interpretability: shows what happens inside a model so developers can monitor, debug and design it. Works with labs including OpenAI. The valuation is reported at $2.1B.",
+     "url": "https://fortune.com/press-releases/goodfire-raises-200m-series-c-ai-interpretability-2026-12-15/",
+     "source": "Fortune (press release)",
+     "announced": "2026-12-15"
+    },
+    {
+     "title": "Irregular",
+     "amount": "$200M",
+     "stage": "Series B",
+     "country": "Israel",
+     "investors": "Greenoaks (lead), with Thrive Capital, Redpoint, Sequoia and Swish Ventures",
+     "body": "Tests advanced AI models in realistic cyberattack scenarios before release, for OpenAI, Anthropic, Google DeepMind and Meta. Valued at $1.5B, more than triple its previous price, with just over 60 employees.",
+     "url": "https://www.calcalistech.com/ctechnews/article/peki3qp7w",
+     "source": "CTech",
+     "announced": "2026-12-15"
+    },
+    {
+     "title": "All Purpose",
+     "amount": "$180M",
+     "stage": "Series A",
+     "country": "US",
+     "investors": "NEA (lead), with Mozilla Ventures, Ion Stoica and Nikesh Arora",
+     "body": "Out of stealth with $180M raised over three rounds, at a valuation above $1B, to help organizations build swarms of AI agents. Worth noting: its CEO is a partner at NEA, the lead investor.",
+     "url": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/",
+     "source": "SiliconANGLE",
+     "announced": "2026-12-15"
+    },
+    {
+     "title": "Doppel",
+     "amount": "$150M",
+     "stage": "Series D",
+     "country": "US",
+     "investors": "9Yards Capital (lead), with Bessemer Venture Partners, Andreessen Horowitz and Sony Innovation Fund",
+     "body": "Detects and takes down impersonation attacks, protects inboxes and trains employees. Valued at $1.25B, with 300+ employees including a London team.",
+     "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+     "source": "SecurityWeek",
+     "announced": "2026-12-15"
+    },
+    {
+     "title": "Aurascape",
+     "amount": "$55M",
+     "stage": "Series B",
+     "country": "US",
+     "investors": "Seligman Ventures and Mayfield (co-leads), with Menlo Ventures, Celesta and CrossPoint Capital",
+     "body": "Inventories the AI tools employees use, scores their risk, strips sensitive data from prompts and can stop risky agent workflows.",
+     "url": "https://siliconangle.com/2026/12/15/aurascape-nabs-55m-to-secure-enterprise-ai-applications/",
+     "source": "SiliconANGLE",
+     "announced": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "key": "vc",
+   "title": "VC & ecosystem",
+   "items": [
+    {
+     "title": "Proximity Capital: €40M first close for B2B software",
+     "body": "The Italian firm targets €60M for pre-seed and Seed B2B software in Italy and Europe, focusing on proprietary data, deep customer integration and domain expertise as protection against AI disruption. CDP Venture Capital is the anchor LP.",
+     "url": "https://www.eu-startups.com/2026/12/italys-proximity-capital-secures-e40-million-to-back-b2b-software-startups-built-to-withstand-ai-disruption",
+     "source": "EU-Startups"
+    },
+    {
+     "title": "Mistral takes €229M in bank debt with a state guarantee",
+     "body": "Bpifrance Assurance Export guarantees €114.5M, the first use of its strategic projects scheme for an AI project. The money expands compute at a 10 MW site in Les Ulis, near Paris. Debt is becoming a way to fund AI capacity without dilution.",
+     "url": "https://www.maddyness.com/2026/12/15/mistral-leve-229-millions-deuros-en-dette-avec-bpifrance-en-garantie/",
+     "source": "Maddyness"
+    },
+    {
+     "title": "BEO raises a €44M Series A for industrial batteries",
+     "body": "The Munich company installs, owns and operates batteries at industrial sites and runs them with AI as a virtual power plant; customers include ABB and REHAU. QED Investors led, with Cherry Ventures (Dec 16). It says it cuts electricity costs by 22% on average.",
+     "url": "https://tech.eu/2026/12/16/beo-powers-up-with-eur44m-to-cut-europes-industrial-electricity-costs",
+     "source": "Tech.eu"
+    },
+    {
+     "title": "European startups get a permanent lobby in Brussels",
+     "body": "Startups for Europe launched with backing from Atomico, EQT and Eurazeo and more than 40 startup associations. Priorities: cross-border rules, access to capital, talent mobility, and keeping the EU Inc company status from splitting into 27 versions.",
+     "url": "https://tech.eu/2026/12/15/atomico-and-eqt-back-new-brussels-lobbying-group-for-european-startups/",
+     "source": "Tech.eu"
+    },
+    {
+     "title": "58 corporates made their first European tech bet in 2026",
+     "body": "Sifted data published today counts 58 corporate investors appearing for the first time, including Dassault Aviation, which led Harmattan AI's $200M Series B in January.",
+     "url": "https://sifted.eu/articles/the-corporates-that-made-their-first-bets-on-european-tech-in-2026/",
+     "source": "Sifted"
+    }
+   ]
+  },
+  {
+   "key": "ai",
+   "title": "AI & software",
+   "items": [
+    {
+     "title": "OpenAI: agents now produce 76% of enterprise output tokens",
+     "body": "Up from 38% six months earlier, according to its Dec 15 report. The top 10% of firms generate 8.1 times as many output tokens per active user as typical ones, up from 4.9 times in May. Why it matters: usage is concentrating in a few advanced customers, so ask startups how adoption spreads beyond their best accounts. This is OpenAI's own customer data.",
+     "url": "https://openai.com/index/enterprise-ai-in-2027",
+     "source": "OpenAI"
+    },
+    {
+     "title": "Anthropic ran about 43,000 agents at once in October",
+     "body": "That is roughly eight per employee, and agents wrote more than 90% of accepted code changes, per its own research. Why it matters: managing, permissioning and paying for fleets of agents becomes a software category of its own.",
+     "url": "https://techstartups.com/2026/12/15/ai-news-today-openai-claims-math-breakthrough-anthropic-says-the-singularity-has-begun-google-launches-lyria-4/",
+     "source": "Tech Startups"
+    },
+    {
+     "title": "DeepSeek ships V4.1 Flash under an MIT license",
+     "body": "Released Dec 14 with better coding and computer use, at $0.30 per million input tokens and $1.20 for output at peak. Why it matters: cheaper open models help application margins and make a thin wrapper easier to copy.",
+     "url": "https://techstartups.com/2026/12/15/ai-news-today-openai-claims-math-breakthrough-anthropic-says-the-singularity-has-begun-google-launches-lyria-4/",
+     "source": "Tech Startups"
+    }
+   ]
+  },
+  {
+   "key": "read",
+   "title": "Read & listen",
+   "items": [
+    {
+     "title": "“Why investors are looking harder at cyber risk before they fund” (Maddyness)",
+     "body": "Published today. Theodo says about half the flaws it flags in these audits concern access control, and one investor dropped a deal after two and a half weeks of audit. A useful checklist for due diligence; note that Theodo sells these audits.",
+     "url": "https://www.maddyness.com/2026/12/16/levees-de-fonds-pourquoi-les-investisseurs-scrutent-de-plus-pres-le-risque-cyber/",
+     "source": "Maddyness"
+    },
+    {
+     "title": "“The AI-native back office mapped: 134 companies billing the hours” (Sifted)",
+     "body": "A Dec 11 market map that pairs well with today's Sibill round and yesterday's Zinco news.",
+     "url": "https://sifted.eu/articles/the-ai-native-back-office-mapped-134-companies-billing-the-hours/",
+     "source": "Sifted"
+    }
+   ]
+  },
+  {
+   "key": "hiring",
+   "title": "They raised, they'll hire",
+   "intro": "Recently funded European startups with open business roles. Roles checked on Dec 16 on the companies' own careers pages.",
+   "items": [
+    {
+     "title": "White Circle",
+     "amount": "$60M (≈ €51.5M)",
+     "stage": "Series A",
+     "country": "France (Paris), roles in London, New York and remote",
+     "body": "Control layer that tests, monitors and blocks unsafe AI behavior for enterprises; raised $60M on Dec 8.",
+     "roles": "Office & Operations Manager (Paris, hybrid), Founding GTM Engineer (London or remote), Finance Ops (New York, San Francisco or remote), VP of Business Development (New York or remote)",
+     "careers": "https://whitecircle.com/careers",
+     "url": "https://tech.eu/2026/12/08/white-circle-raises-60m-at-a-500m-valuation-to-build-a-control-layer-for-ai/",
+     "source": "Tech.eu",
+     "announced": "2026-12-08"
+    },
+    {
+     "title": "Reonic",
+     "amount": "€40M+",
+     "stage": "Series B",
+     "country": "Germany (Berlin), also Augsburg and São Paulo",
+     "body": "AI operating system for solar and heat pump installers; raised €40M+ on Dec 1. 31 roles listed, including internships and French-market jobs.",
+     "roles": "Founders Associate Marketing (Berlin), Venture Development Intern (Berlin), Go-to-Market AI & Data Intern (Berlin), GTM Academy (Berlin), Sales Development Representative France (Berlin), Technical Account Manager France (Berlin), Business Development Representative Germany (Berlin), Growth & Account Manager DACH (Berlin), Marketing Manager DACH (Berlin)",
+     "careers": "https://reonic.com/en-gb/about/jobs/",
+     "url": "https://tech.eu/2026/12/01/ai-operating-system-for-installers-reonic-raises-40m/",
+     "source": "Tech.eu",
+     "announced": "2026-12-01"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Sibill raises €25.6M Series B (Trending Topics)",
+   "url": "https://www.trendingtopics.eu/sibill-series-b-25-6-million/"
+  },
+  {
+   "title": "Mentiora raises €12M (Tech.eu)",
+   "url": "https://tech.eu/2026/12/15/mentiora-raises-eur12m-to-build-the-customer-data-layer-for-enterprise-ai"
+  },
+  {
+   "title": "GraceX raises over €7M pre-seed (Unite.AI)",
+   "url": "https://www.unite.ai/gracex-raises-over-7m-pre-seed-to-expand-its-private-ai-platform/"
+  },
+  {
+   "title": "BEO raises €44M (Tech.eu)",
+   "url": "https://tech.eu/2026/12/16/beo-powers-up-with-eur44m-to-cut-europes-industrial-electricity-costs"
+  },
+  {
+   "title": "Goodfire raises $200M Series C (Fortune)",
+   "url": "https://fortune.com/press-releases/goodfire-raises-200m-series-c-ai-interpretability-2026-12-15/"
+  },
+  {
+   "title": "Irregular raises $200M at $1.5B (CTech)",
+   "url": "https://www.calcalistech.com/ctechnews/article/peki3qp7w"
+  },
+  {
+   "title": "All Purpose raises $180M (SiliconANGLE)",
+   "url": "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors/"
+  },
+  {
+   "title": "Doppel raises $150M at $1.25B (SecurityWeek)",
+   "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/"
+  },
+  {
+   "title": "Aurascape raises $55M (SiliconANGLE)",
+   "url": "https://siliconangle.com/2026/12/15/aurascape-nabs-55m-to-secure-enterprise-ai-applications/"
+  },
+  {
+   "title": "Proximity Capital secures €40M (EU-Startups)",
+   "url": "https://www.eu-startups.com/2026/12/italys-proximity-capital-secures-e40-million-to-back-b2b-software-startups-built-to-withstand-ai-disruption"
+  },
+  {
+   "title": "Mistral takes €229M in debt (Maddyness)",
+   "url": "https://www.maddyness.com/2026/12/15/mistral-leve-229-millions-deuros-en-dette-avec-bpifrance-en-garantie/"
+  },
+  {
+   "title": "New Brussels lobbying group for startups (Tech.eu)",
+   "url": "https://tech.eu/2026/12/15/atomico-and-eqt-back-new-brussels-lobbying-group-for-european-startups/"
+  },
+  {
+   "title": "Corporates' first bets on European tech (Sifted)",
+   "url": "https://sifted.eu/articles/the-corporates-that-made-their-first-bets-on-european-tech-in-2026/"
+  },
+  {
+   "title": "Enterprise AI in 2027 (OpenAI)",
+   "url": "https://openai.com/index/enterprise-ai-in-2027"
+  },
+  {
+   "title": "AI news, Dec 15 (Tech Startups)",
+   "url": "https://techstartups.com/2026/12/15/ai-news-today-openai-claims-math-breakthrough-anthropic-says-the-singularity-has-begun-google-launches-lyria-4/"
+  },
+  {
+   "title": "Investors and cyber risk (Maddyness)",
+   "url": "https://www.maddyness.com/2026/12/16/levees-de-fonds-pourquoi-les-investisseurs-scrutent-de-plus-pres-le-risque-cyber/"
+  },
+  {
+   "title": "The AI-native back office mapped (Sifted)",
+   "url": "https://sifted.eu/articles/the-ai-native-back-office-mapped-134-companies-billing-the-hours/"
+  },
+  {
+   "title": "White Circle raises $60M (Tech.eu)",
+   "url": "https://tech.eu/2026/12/08/white-circle-raises-60m-at-a-500m-valuation-to-build-a-control-layer-for-ai/"
+  },
+  {
+   "title": "Reonic raises €40M+ (Tech.eu)",
+   "url": "https://tech.eu/2026/12/01/ai-operating-system-for-installers-reonic-raises-40m/"
+  }
+ ]
+}

@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "companies": [
+  {
+   "name": "Sibill",
+   "website": "https://www.sibill.com",
+   "what": "Accounting, cash management, invoicing and payments for SMBs and accounting firms",
+   "amount": "€25.6M",
+   "stage": "Series B",
+   "date": "Dec 2026",
+   "sector": "Fintech",
+   "country": "Italy (Milan)",
+   "careers": "https://www.linkedin.com/company/sibill/jobs/",
+   "verified": false,
+   "roles": ""
+  },
+  {
+   "name": "BEO",
+   "website": "https://www.beo.energy",
+   "what": "Battery storage as a service for industrial sites, run by an AI optimization platform",
+   "amount": "€44M",
+   "stage": "Series A",
+   "date": "Dec 2026",
+   "sector": "Climate tech",
+   "country": "Germany (Munich)",
+   "careers": "https://www.linkedin.com/company/batteryenergyorganization/jobs/",
+   "verified": false,
+   "roles": ""
+  },
   {
    "name": "assemblean",
    "website": "https://www.assemblean.com",
@@ -230,9 +256,9 @@
    "date": "Dec 2026",
    "sector": "B2B software",
    "country": "France (Paris)",
-   "careers": "https://www.linkedin.com/company/whitecircle/jobs/",
-   "verified": false,
-   "roles": ""
+   "careers": "https://whitecircle.com/careers",
+   "verified": true,
+   "roles": "Office & Operations Manager (Paris, hybrid), Founding GTM Engineer (London or remote), Finance Ops (New York, San Francisco or remote), VP of Business Development (New York or remote)"
   },
   {
    "name": "Viktor",
@@ -436,9 +462,9 @@
    "date": "Dec 2026",
    "sector": "B2B software",
    "country": "Germany (Berlin)",
-   "careers": "https://builtin.com/company/reonic/jobs",
+   "careers": "https://reonic.com/en-gb/about/jobs/",
    "verified": true,
-   "roles": "Sales Development Representative Germany, Account Executive UK, Account Executive Netherlands, Growth & Account Manager DACH, Product Specialist France, Founders Associate Marketing, Performance Marketing Specialist, Go-to-Market AI & Data Intern, Venture Development Intern"
+   "roles": "Founders Associate Marketing (Berlin), Venture Development Intern (Berlin), Go-to-Market AI & Data Intern (Berlin), GTM Academy (Berlin), Sales Development Representative France (Berlin), Technical Account Manager France (Berlin), Business Development Representative Germany (Berlin), Growth & Account Manager DACH (Berlin), Marketing Manager DACH (Berlin)"
   },
   {
    "name": "Miyon",
