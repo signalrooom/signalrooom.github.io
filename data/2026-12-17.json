@@ -1,0 +1,322 @@
+{
+ "date": "2026-12-17",
+ "headline": "AppLovin offers $1.5B in cash for French ad tech pioneer Criteo, while in Europe's software rounds Amsterdam's GoDutch raises €12M+ to run SMB finances.",
+ "summary": "A light day for European B2B rounds, with one clear theme: AI for healthcare paperwork, with One100, Doctario and San Francisco's SuperDial all announced on Dec 16. Paris-based Matys raises $3M to rethink analytics, and Physical Intelligence reportedly takes $1.5B+ at $20.6B.",
+ "sections": [
+  {
+   "key": "signals",
+   "title": "What's emerging",
+   "items": [
+    {
+     "title": "AI takes over the healthcare back office, one phone call and one invoice at a time",
+     "body": "Three announcements on Dec 16 target the same paperwork: Austria's One100 (€2M) answers patient calls and books appointments for about 120 practices and hospitals, Munich's Doctario (€915K) turns hospital records into private bills, and San Francisco's SuperDial ($38.5M in equity and debt) calls US insurers on behalf of providers. Worth digging: vertical AI for other paper-heavy local professions in France and DACH, such as pharmacies, dental chains, labs and care homes. Key question: who owns the integration with the practice or hospital system?"
+    },
+    {
+     "title": "The business account and the accounting tool are converging",
+     "body": "Amsterdam's GoDutch raised €12M+ (Dec 16) to add invoicing, expenses and AI agents on top of a business account; a day earlier Milan's Sibill raised €25.6M for accounting software that also handles payments. Both want to be the one place where an SMB runs its finances. Worth digging: SMB finance tools in Germany and Spain, the two markets GoDutch names next, and the software suppliers (reconciliation, compliance, e-invoicing) that sell to all of these players."
+    },
+    {
+     "title": "AI coding companies are buying security",
+     "body": "Cognition, maker of the Devin coding agent, bought security firm Zellic on Dec 16, less than two months after Corridor Security, which secures code written by agents. It joins F5 with Zenity (Dec 4) and Cisco with Crimson Ray (Dec 10) on the list of buyers. Worth digging: European code and application security startups, which now have a new type of acquirer. Ask them how they differ from a security feature built into the coding agent."
+    },
+    {
+     "title": "Paris founders go after the BI stack",
+     "body": "Matys raised a $3M pre-seed (Dec 16) for an AI data analyst that connects to a company's tools and recommends actions, a week after Trame Labs raised $4M (Dec 9) for a finance team data platform. Matys says some early customers have already replaced their analytics stack. Worth digging: the layer these agents depend on, such as metric definitions, data quality and access rights, and whether mid-market buyers pay for it separately."
+    }
+   ]
+  },
+  {
+   "key": "eu",
+   "title": "Europe rounds",
+   "intro": "Four small B2B rounds, all in France, DACH or Benelux, ranked by fit. Only GoDutch is at Series A. We found no new round dated this morning when we checked. Poland's AI Clearing ($32M Series B, construction monitoring) is left out because it was first reported on Dec 15, before this edition's window.",
+   "items": [
+    {
+     "title": "GoDutch",
+     "amount": "€12M+",
+     "stage": "Series A",
+     "country": "Netherlands (Amsterdam)",
+     "investors": "FJ Labs and Swan Capital (new), Luxembourg Finance House and Quantum Leap Capital (existing), plus about 1,700 crowdfunding investors",
+     "body": "Business account with expense management, invoicing, team cards and AI agents that the company says cut admin work by 70%. Founded in 2024, it reports about 30,000 users and €3.5B+ in yearly payments, and plans to enter Germany and Spain. Over €5M came from crowdfunding, which Specter dates to November. Link: Sibill (Dec 15). Fit: European B2B, Series A and SMB productivity, though closer to fintech than pure software, with its Dutch central bank license still pending.",
+     "fit": true,
+     "url": "https://www.eu-startups.com/2026/12/amsterdams-godutch-raises-over-e12-million-in-series-a-including-over-e5-million-crowdfunded-in-24-hours/",
+     "source": "EU-Startups",
+     "announced": "2026-12-16"
+    },
+    {
+     "title": "Matys",
+     "amount": "$3M (≈ €2.6M)",
+     "stage": "Pre-seed",
+     "country": "France (Paris)",
+     "investors": "Global Founders Capital, Drysdale Ventures, Origins, Kima Ventures and OPRTRS CLUB",
+     "body": "AI data analyst that connects to a company's tools and databases, investigates performance and recommends actions; in private beta with early customers. Founded by Amine Mezzour, who sold Lalilo to Renaissance Learning, and Adil Baaj, former Head of Data at Theodo. Link: Trame Labs (Dec 9). Fit: data and applied AI for businesses with a repeat founder, at a very early stage.",
+     "url": "https://www.vestbee.com/insights/articles/matys-lands-3-m",
+     "source": "Vestbee",
+     "announced": "2026-12-16"
+    },
+    {
+     "title": "One100",
+     "amount": "€2M",
+     "stage": "Pre-seed",
+     "country": "Austria (Weyregg)",
+     "investors": "Hansmann Family Office, the founders of PlanRadar and refurbed, and Biogena founder Albert Schmidbauer",
+     "body": "AI phone assistant for medical practices and hospitals, from the founders of hokify. It reports about 120 customers, 250,000+ calls handled this year and revenue doubling every three months. Link: Vienna's fonio.ai raised €14.6M in June for AI phone agents across industries. Fit: vertical B2B SaaS in DACH with early traction, at a very early stage.",
+     "url": "https://brutkasten.com/artikel/one100-hokify-gruender-holen-2-mio-euro-von-scaleup-gruendern-und-hansmann-fuer-ki-startup",
+     "source": "Brutkasten",
+     "announced": "2026-12-16"
+    },
+    {
+     "title": "Doctario",
+     "amount": "€915K",
+     "stage": "Pre-seed",
+     "country": "Germany (Munich)",
+     "investors": "altitude, Maximilian Greschke (Recare founder) and Carla Naumann",
+     "body": "AI that reads hospital records and proposes private billing codes linked to the source passage, then handles invoicing and reminders. It works with 10 hospitals; Oberberg Kliniken reports about 60% less processing time per case. Fees are charged only on payments received. Link: One100, announced the same day. Fit: compliance-heavy vertical AI in DACH, very early.",
+     "url": "https://tech.eu/2026/12/16/doctario-lands-eur915000-pre-seed-to-automate-private-hospital-billing/",
+     "source": "Tech.eu",
+     "announced": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "key": "us",
+   "title": "Big US rounds",
+   "intro": "One giant robotics round, then two applied AI companies that sell a finished task rather than a tool. Healthcare voice agents are the theme with the most direct European echo today.",
+   "items": [
+    {
+     "title": "Physical Intelligence",
+     "amount": "$1.5B+",
+     "stage": "Not disclosed",
+     "country": "US (San Francisco)",
+     "investors": "Avenir and Lux Capital (leads), both existing investors",
+     "body": "Foundation models that let robots carry out long sequences of physical tasks; it released its new model, π1, alongside the news. The valuation is reported at $20.6B, up from $11.5B earlier this year. The round comes from a source cited by Forbes and Reuters, not from the company.",
+     "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/",
+     "source": "Forbes",
+     "announced": "2026-12-16"
+    },
+    {
+     "title": "Launchpoint",
+     "amount": "$45M",
+     "stage": "Series A",
+     "country": "US (New York)",
+     "investors": "Goodwater Capital and GV (co-leads), with Lerer Hippeau",
+     "body": "AI platform for creator marketing: finds creators, then handles outreach, contracts, payments and content review. Customers include Uber and Higgsfield.",
+     "url": "https://finance.yahoo.com/technology/ai/articles/launchpoint-announces-45m-series-funding-150000252.html",
+     "source": "Business Wire (press release)",
+     "announced": "2026-12-16"
+    },
+    {
+     "title": "SuperDial",
+     "amount": "$38.5M (equity and debt)",
+     "stage": "Series B",
+     "country": "US (San Francisco)",
+     "investors": "N47 (lead) and SignalFire, with venture debt from Customers Bank",
+     "body": "AI agents that contact health insurers to verify coverage, chase claims and follow up on denials, calling only when digital channels fail. More than 10 million calls made so far. Link: One100 and Doctario in Europe the same day.",
+     "url": "https://thenextweb.com/news/superdial-38-5m-series-b-ai-healthcare-revenue-cycle",
+     "source": "The Next Web",
+     "announced": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "key": "vc",
+   "title": "VC & ecosystem",
+   "items": [
+    {
+     "title": "AppLovin makes a $1.5B binding offer for Criteo",
+     "body": "The US ad platform offers $27.50 per share in cash (Dec 16), about 55% above the average price before takeover reports in July. The deal is not signed: Criteo holds a put option and must first consult its French works council and finish moving its legal home to the US. Closing is expected in mid-2027. Why it matters: one of French Tech's first listed stars could be sold for its advertiser relationships.",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001576427/000119312526498526/d169843dex991.htm",
+     "source": "Criteo (SEC filing)"
+    },
+    {
+     "title": "European tech raised just over €100B in 2026, up 27%",
+     "body": "That is Sifted's own count, published today. EU-Startups' list of the year's ten largest rounds adds up to about €16.6B, so roughly one euro in six went to ten companies if the two sources are comparable.",
+     "url": "https://sifted.eu/articles/podcast-2026-highs-and-lows",
+     "source": "Sifted"
+    },
+    {
+     "title": "The UK takes five of Europe's ten biggest rounds of 2026",
+     "body": "UK companies also took nearly two-thirds of that capital, led by Isomorphic Labs (about €6.3B over two rounds). France has two names on the list: Mistral AI (€3B) and Advanced Machine Intelligence (about €890M seed).",
+     "url": "https://www.eu-startups.com/2026/12/top-10-europes-biggest-funding-rounds-of-2026/",
+     "source": "EU-Startups"
+    },
+    {
+     "title": "Cognition buys Zellic, its second security deal in two months",
+     "body": "Terms were not disclosed. The deal includes V12, an autonomous application security agent, and follows the purchase of Corridor Security.",
+     "url": "https://finance.yahoo.com/technology/ai/articles/cognition-acquires-zellic-second-cyber-180000859.html",
+     "source": "TechCrunch via Yahoo Finance"
+    },
+    {
+     "title": "QphoX raises a €25M Series A to connect quantum computers",
+     "body": "The Dutch company builds quantum networking hardware, so it sits outside the B2B software ranking. It follows Quandela and Quobly in a busy month for European quantum.",
+     "url": "https://tech.eu/2026/12/16/qphox-powers-up-quantum-connectivity-with-eur25m-series-a/",
+     "source": "Tech.eu"
+    }
+   ]
+  },
+  {
+   "key": "ai",
+   "title": "AI & software",
+   "items": [
+    {
+     "title": "Anthropic: productivity is growing faster where AI is used most",
+     "body": "Its Dec 15 report finds the most exposed quarter of US industries gained about 6 points more productivity growth per year than others. The authors credit AI with only 0.3 to 1 point a year for the economy and see no visible effect on jobs or wages. Why it matters: a useful benchmark when a startup promises large ROI. Anthropic sells AI, so read it with that in mind.",
+     "url": "https://anthropic.com/research/economic-index-december-2026-report",
+     "source": "Anthropic"
+    },
+    {
+     "title": "OpenAI launches Skydive, voice control for the Mac",
+     "body": "Launched Dec 14: users speak and ChatGPT operates the desktop from a live video feed, up to 26 times faster than before according to OpenAI. Pro users in the EU, UK and Switzerland don't have access yet; Business Premium has it worldwide. Why it matters: agents that use any screen weaken the moat of simple automation and integration tools.",
+     "url": "https://www.theneuron.ai/news/openai-skydive-real-time-computer-control/",
+     "source": "The Neuron"
+    },
+    {
+     "title": "OpenAI warns that AI can adapt an attack while it runs",
+     "body": "Its research shows GPT-6 Cyber adjusting an exploit live against a vulnerable web server. Why it matters: the time to patch shrinks, which supports budgets for runtime protection and automated fixes.",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/",
+     "source": "The Neuron"
+    },
+    {
+     "title": "Google prices a routing model with no output fee",
+     "body": "Gemini Decision 2 handles routing and classification across text, images, audio, video and documents at $0.10 per million input tokens. Why it matters: choosing which model does what is becoming cheap, which puts pressure on startups selling only that layer.",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/",
+     "source": "The Neuron"
+    }
+   ]
+  },
+  {
+   "key": "read",
+   "title": "Read & listen",
+   "items": [
+    {
+     "title": "“Was 2026 a good year for European tech?” (Sifted podcast)",
+     "body": "Out today: Sifted's reporters look back at the highs and lows of a year marked by new AI labs, robotics and world models.",
+     "url": "https://sifted.eu/articles/podcast-2026-highs-and-lows",
+     "source": "Sifted"
+    },
+    {
+     "title": "“66% of employees who use AI say they have trusted it without checking” (Maddyness op-ed)",
+     "body": "Out today. The argument: adoption rates don't show whether people use AI reliably. A good question to ask any startup that reports usage as proof of value.",
+     "url": "https://www.maddyness.com/2026/12/17/competence-ia-entreprise-adoption-fiabilite/",
+     "source": "Maddyness"
+    }
+   ]
+  },
+  {
+   "key": "hiring",
+   "title": "They raised, they'll hire",
+   "intro": "Recently funded European startups with open business roles. Roles checked on Dec 17 on the companies' own job pages.",
+   "items": [
+    {
+     "title": "GoDutch",
+     "amount": "€12M+",
+     "stage": "Series A",
+     "country": "Netherlands (Amsterdam)",
+     "body": "Business account and finance tools for SMBs; announced a €12M+ Series A on Dec 16. More than 20 roles listed, including two internships.",
+     "roles": "Founder's Associate Intern (Amsterdam), Operations Intern (Amsterdam), Growth Associate (Amsterdam), FP&A Associate (Amsterdam), Product Marketing Manager (Amsterdam), Customer Success Manager (Amsterdam), Sales Lead NL (Amsterdam), Partnerships Lead NL (Amsterdam), Product Manager (Amsterdam)",
+     "careers": "https://godutch.teamtailor.com/jobs",
+     "url": "https://www.eu-startups.com/2026/12/amsterdams-godutch-raises-over-e12-million-in-series-a-including-over-e5-million-crowdfunded-in-24-hours/",
+     "source": "EU-Startups",
+     "announced": "2026-12-16"
+    },
+    {
+     "title": "BEO",
+     "amount": "€44M",
+     "stage": "Series A",
+     "country": "Germany (Munich)",
+     "body": "Installs and runs batteries at industrial sites to cut power costs; raised €44M on Dec 16.",
+     "roles": "Entrepreneur in Residence, Intern (Munich), Business Development Representative (Munich), Brand & Marketing Lead (Munich), Technical Operations Manager (Munich)",
+     "careers": "https://jobs.ashbyhq.com/beo-energy",
+     "url": "https://tech.eu/2026/12/16/beo-powers-up-with-eur44m-to-cut-europes-industrial-electricity-costs",
+     "source": "Tech.eu",
+     "announced": "2026-12-16"
+    },
+    {
+     "title": "Sibill",
+     "amount": "€25.6M",
+     "stage": "Series B",
+     "country": "Italy (Milan)",
+     "body": "Accounting, invoicing and payments software for SMBs; raised €25.6M on Dec 15.",
+     "roles": "Business Development Representative (Milan), Sales & Partnership Developer (Milan), Account Executive Inbound (Milan), Revenue Operations Specialist (Milan), Product Marketing Manager (Milan), BDR Team Leader (Milan), Office Manager & Executive Assistant (Milan), Senior Product Manager (Italy, remote)",
+     "careers": "https://jobs.ashbyhq.com/sibill",
+     "url": "https://www.trendingtopics.eu/sibill-series-b-25-6-million/",
+     "source": "Trending Topics",
+     "announced": "2026-12-15"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "GoDutch raises over €12M (EU-Startups)",
+   "url": "https://www.eu-startups.com/2026/12/amsterdams-godutch-raises-over-e12-million-in-series-a-including-over-e5-million-crowdfunded-in-24-hours/"
+  },
+  {
+   "title": "Matys raises $3M (Vestbee)",
+   "url": "https://www.vestbee.com/insights/articles/matys-lands-3-m"
+  },
+  {
+   "title": "One100 raises €2M (Brutkasten)",
+   "url": "https://brutkasten.com/artikel/one100-hokify-gruender-holen-2-mio-euro-von-scaleup-gruendern-und-hansmann-fuer-ki-startup"
+  },
+  {
+   "title": "Doctario raises €915K (Tech.eu)",
+   "url": "https://tech.eu/2026/12/16/doctario-lands-eur915000-pre-seed-to-automate-private-hospital-billing/"
+  },
+  {
+   "title": "Physical Intelligence raises $1.5B (Forbes)",
+   "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/"
+  },
+  {
+   "title": "Launchpoint raises $45M (Business Wire)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/launchpoint-announces-45m-series-funding-150000252.html"
+  },
+  {
+   "title": "SuperDial raises $38.5M (The Next Web)",
+   "url": "https://thenextweb.com/news/superdial-38-5m-series-b-ai-healthcare-revenue-cycle"
+  },
+  {
+   "title": "AppLovin's offer for Criteo (SEC filing)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001576427/000119312526498526/d169843dex991.htm"
+  },
+  {
+   "title": "Cognition buys Zellic (TechCrunch via Yahoo Finance)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/cognition-acquires-zellic-second-cyber-180000859.html"
+  },
+  {
+   "title": "Europe's ten biggest rounds of 2026 (EU-Startups)",
+   "url": "https://www.eu-startups.com/2026/12/top-10-europes-biggest-funding-rounds-of-2026/"
+  },
+  {
+   "title": "QphoX raises €25M (Tech.eu)",
+   "url": "https://tech.eu/2026/12/16/qphox-powers-up-quantum-connectivity-with-eur25m-series-a/"
+  },
+  {
+   "title": "European tech's highs and lows in 2026 (Sifted)",
+   "url": "https://sifted.eu/articles/podcast-2026-highs-and-lows"
+  },
+  {
+   "title": "Anthropic Economic Index, December 2026",
+   "url": "https://anthropic.com/research/economic-index-december-2026-report"
+  },
+  {
+   "title": "OpenAI launches Skydive (The Neuron)",
+   "url": "https://www.theneuron.ai/news/openai-skydive-real-time-computer-control/"
+  },
+  {
+   "title": "AI news, Dec 16 (The Neuron)",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"
+  },
+  {
+   "title": "AI adoption and reliability (Maddyness)",
+   "url": "https://www.maddyness.com/2026/12/17/competence-ia-entreprise-adoption-fiabilite/"
+  },
+  {
+   "title": "Sibill raises €25.6M (Trending Topics)",
+   "url": "https://www.trendingtopics.eu/sibill-series-b-25-6-million/"
+  },
+  {
+   "title": "BEO raises €44M (Tech.eu)",
+   "url": "https://tech.eu/2026/12/16/beo-powers-up-with-eur44m-to-cut-europes-industrial-electricity-costs"
+  }
+ ]
+}

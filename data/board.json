@@ -1,6 +1,71 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "companies": [
+  {
+   "name": "GoDutch",
+   "website": "https://www.godutch.com",
+   "what": "Business account with invoicing, expenses and AI agents for SMBs",
+   "amount": "€12M+",
+   "stage": "Series A",
+   "date": "Dec 2026",
+   "sector": "Fintech",
+   "country": "Netherlands (Amsterdam)",
+   "careers": "https://godutch.teamtailor.com/jobs",
+   "verified": true,
+   "roles": "Founder's Associate Intern (Amsterdam), Operations Intern (Amsterdam), Growth Associate (Amsterdam), FP&A Associate (Amsterdam), Product Marketing Manager (Amsterdam), Customer Success Manager (Amsterdam), Sales Lead NL (Amsterdam), Partnerships Lead NL (Amsterdam), Product Manager (Amsterdam)"
+  },
+  {
+   "name": "AI Clearing",
+   "website": "https://www.aiclearing.com",
+   "what": "AI that tracks progress and quality on large construction sites",
+   "amount": "$32M (≈ €27.5M)",
+   "stage": "Series B",
+   "date": "Dec 2026",
+   "sector": "AI & software",
+   "country": "Poland (Warsaw), US (Austin)",
+   "careers": "https://www.linkedin.com/company/ai-clearing/jobs/",
+   "verified": false,
+   "roles": ""
+  },
+  {
+   "name": "Matys",
+   "website": "https://www.matys.ai",
+   "what": "AI data analyst that connects to company tools and recommends actions",
+   "amount": "$3M (≈ €2.6M)",
+   "stage": "Pre-seed",
+   "date": "Dec 2026",
+   "sector": "AI & software",
+   "country": "France (Paris)",
+   "careers": "https://www.linkedin.com/company/matys-ai/jobs/",
+   "verified": false,
+   "roles": ""
+  },
+  {
+   "name": "One100",
+   "website": "https://www.one100.ai",
+   "what": "AI phone assistant for medical practices and hospitals",
+   "amount": "€2M",
+   "stage": "Pre-seed",
+   "date": "Dec 2026",
+   "sector": "Health tech",
+   "country": "Austria (Weyregg)",
+   "careers": "https://www.linkedin.com/company/one100ai/jobs/",
+   "verified": false,
+   "roles": ""
+  },
+  {
+   "name": "Doctario",
+   "website": "https://www.doctario.de",
+   "what": "AI billing for private patients in hospitals and practices",
+   "amount": "€915K",
+   "stage": "Pre-seed",
+   "date": "Dec 2026",
+   "sector": "Health tech",
+   "country": "Germany (Munich)",
+   "careers": "https://www.linkedin.com/company/doctario/jobs/",
+   "verified": false,
+   "roles": ""
+  },
   {
    "name": "Sibill",
    "website": "https://www.sibill.com",
@@ -10,9 +75,9 @@
    "date": "Dec 2026",
    "sector": "Fintech",
    "country": "Italy (Milan)",
-   "careers": "https://www.linkedin.com/company/sibill/jobs/",
-   "verified": false,
-   "roles": ""
+   "careers": "https://jobs.ashbyhq.com/sibill",
+   "verified": true,
+   "roles": "Business Development Representative (Milan), Sales & Partnership Developer (Milan), Account Executive Inbound (Milan), Revenue Operations Specialist (Milan), Product Marketing Manager (Milan), BDR Team Leader (Milan), Office Manager & Executive Assistant (Milan), Senior Product Manager (Italy, remote)"
   },
   {
    "name": "BEO",
@@ -23,9 +88,9 @@
    "date": "Dec 2026",
    "sector": "Climate tech",
    "country": "Germany (Munich)",
-   "careers": "https://www.linkedin.com/company/batteryenergyorganization/jobs/",
-   "verified": false,
-   "roles": ""
+   "careers": "https://jobs.ashbyhq.com/beo-energy",
+   "verified": true,
+   "roles": "Entrepreneur in Residence, Intern (Munich), Business Development Representative (Munich), Brand & Marketing Lead (Munich), Technical Operations Manager (Munich)"
   },
   {
    "name": "assemblean",
