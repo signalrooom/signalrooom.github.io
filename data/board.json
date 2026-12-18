@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "companies": [
+  {
+   "name": "enmacc",
+   "website": "https://www.enmacc.com",
+   "what": "Digital OTC marketplace for European power, gas and certificates",
+   "amount": "€75M",
+   "stage": "Series C",
+   "date": "Dec 2026",
+   "sector": "Energy software",
+   "country": "Germany (Munich)",
+   "careers": "https://job-boards.eu.greenhouse.io/enmacc",
+   "verified": true,
+   "roles": "Junior Account Manager DACH (Munich), Senior International Account Manager (London), Account Manager Italy (Italy), Digital Growth Marketer (Munich), Finance Director (Munich), Head of Trading (Munich or London), Legal Counsel (Munich)"
+  },
+  {
+   "name": "KIME",
+   "website": "https://www.kime.ai",
+   "what": "Helps brands show up in AI assistant answers (ChatGPT, Claude, Gemini)",
+   "amount": "€5.8M",
+   "stage": "Seed",
+   "date": "Dec 2026",
+   "sector": "Marketing AI",
+   "country": "Denmark (Copenhagen)",
+   "careers": "https://www.thehub.io/startups/kime",
+   "verified": true,
+   "roles": "Business Development Representative (Stockholm), Account Executive (Copenhagen or Stockholm), RevOps Lead (Copenhagen or Stockholm), Marketing Lead (Copenhagen), Performance Marketer / AI Ads Strategist (Copenhagen), GEO Specialist / AI Strategist (Copenhagen)"
+  },
   {
    "name": "GoDutch",
    "website": "https://www.godutch.com",

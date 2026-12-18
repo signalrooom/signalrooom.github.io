@@ -1,0 +1,314 @@
+{
+ "date": "2026-12-18",
+ "headline": "Munich's enmacc raises €75M from Sixth Street to digitize Europe's energy trading, while London's Vertical ($15M seed) and Copenhagen's KIME (€5.8M seed) lead the in-thesis rounds.",
+ "summary": "Energy market software had a big day, with enmacc in Munich and Crux ($100M) in the US both announced on Dec 17. Ellipsis Health's $70M round shows AI for the healthcare back office is still raising. KIME's seed is a bet that brands now have to market to AI assistants.",
+ "sections": [
+  {
+   "key": "signals",
+   "title": "What's emerging",
+   "items": [
+    {
+     "title": "Software that runs energy markets is getting funded",
+     "body": "On Dec 17, Munich's enmacc raised €75M (Sixth Street) for its digital OTC marketplace for power, gas and certificates, and San Francisco's Crux raised a $100M Series C for AI software that finances energy projects. A day earlier, BEO took €44M (Dec 16) to cut industrial power bills. The AI power crunch is pulling money toward the software that prices, trades and finances energy, not only toward power plants. Worth digging: European software for energy procurement, PPAs, flexibility trading and the CFO's energy budget, especially in France and DACH where industrial buyers are many and still work by phone and Excel."
+    },
+    {
+     "title": "AI for the healthcare back office: second day in a row",
+     "body": "Ellipsis Health raised a $70M Series B (Dec 17), co-led by CVS Health Ventures and Salesforce, for an AI care manager that calls and texts patients. It follows One100, Doctario and SuperDial, all announced on Dec 16. Strategic investors (an insurer and a CRM vendor) are now writing the checks. Worth digging: who sells the same AI agents to European insurers, mutuelles and hospital groups, and whether they integrate with local EHRs such as Doctolib or Dedalus."
+    },
+    {
+     "title": "Brands now have to market to AI assistants",
+     "body": "Copenhagen's KIME raised €5.8M (Dec 17) to measure and improve how ChatGPT, Claude and Gemini recommend brands, with 400+ marketing teams already on it. The same day, OpenAI said website blocking of its ChatGPT agents fell by more than half across the top 1,000 sites in November. If agents browse and buy, being visible to them becomes a marketing budget line. Worth digging: “generative engine optimization” startups in France and DACH, and the agencies and SEO tools racing to add the feature."
+    },
+    {
+     "title": "Capital piles up at the top while mid-stage gets squeezed",
+     "body": "Late on Dec 16, Databricks ($4B at $236B), Ramp ($3B at $78B) and Cyera ($1B at about $20B) raised $8B between them. In Europe, Dawn Capital scrapped a fund (Dec 14), and Yield Lab Europe said on Dec 17 that follow-on money is scarce and that AI has weakened software's defensibility. Worth digging: Series A and B B2B companies whose insiders cannot follow on, which may come to market at sensible prices in early 2027."
+    }
+   ]
+  },
+  {
+   "key": "eu",
+   "title": "Europe rounds",
+   "intro": "Three B2B software rounds announced on Dec 17, ranked by fit. We found no new European software round dated this morning when we checked. Hardware and deeptech rounds (ORCA Computing, SOLAR MATERIALS) are left out.",
+   "items": [
+    {
+     "title": "Vertical",
+     "amount": "$15M (≈ €12.8M)",
+     "stage": "Seed",
+     "country": "UK (London)",
+     "investors": "Founders Fund and Creandum (leads), with Gigascale Capital, Hedosophia, House Capital, Liquid 2 Ventures and Seven Stars",
+     "body": "Autonomous engineering platform that runs simulation work end to end, from setup to analysis and design changes, and checks results against physics. Customers are deep-tech firms in aerospace, defense, space and fusion. Link: applied AI for industrial engineering, after assemblean (Dec 15) sold manufacturing as a service. Fit: applied AI for the digitization of industry, ticket-sized seed; UK and a US lead make it a harder deal to access.",
+     "fit": true,
+     "url": "https://www.finsmes.com/2026/12/vertical-raises-15m-in-seed-funding.html",
+     "source": "FinSMEs",
+     "announced": "2026-12-17"
+    },
+    {
+     "title": "KIME",
+     "amount": "€5.8M",
+     "stage": "Seed",
+     "country": "Denmark (Copenhagen), with an office in Stockholm",
+     "investors": "Seed Capital (lead), with PSV Tech and Nordic Makers, plus angels Riccardo Zacconi (King), Martin Hegelund (Shine) and Mads Fosselius (Dixa)",
+     "body": "SaaS that analyzes how AI assistants recommend brands, finds the sources behind their answers and runs agents to fix visibility gaps; 400+ marketing teams in 25+ countries. Fit: B2B SaaS with applied AI at a ticket-sized seed; Nordic HQ and a marketing buyer put it outside the core regions and sectors.",
+     "fit": true,
+     "url": "https://www.unite.ai/kime-raises-5-8m-seed-round-to-scale-ai-search-platform/",
+     "source": "Unite.AI",
+     "announced": "2026-12-17"
+    },
+    {
+     "title": "enmacc",
+     "amount": "€75M",
+     "stage": "Series C",
+     "country": "Germany (Munich)",
+     "investors": "Sixth Street (lead), with Illuminate Financial; Sixth Street also buys out several existing investors",
+     "body": "Europe's largest digital platform for OTC trading of power, gas and certificates, used by 740+ utilities, industrials and traders; revenue up 35% a year since 2023, close to profitable, 130 staff. Plans pan-European expansion and an AI trading agent. Link: Crux ($100M, US) raised the same day for energy finance software. Fit: DACH B2B software digitizing an industry, but a Series C with secondaries is past the Seed to Series B window.",
+     "url": "https://dealroom.co/news/182785-enmacc-raises-75m-series-c-led-by-sixth-street/",
+     "source": "Dealroom",
+     "announced": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "key": "us",
+   "title": "Big US rounds",
+   "intro": "After Tuesday's mega-rounds, Dec 17 was about vertical AI: energy finance, healthcare care management, K-12 schools, freight and insurance. Agents that do analyst work inside one industry are the pattern most likely to cross to Europe.",
+   "items": [
+    {
+     "title": "Crux",
+     "amount": "$100M",
+     "stage": "Series C",
+     "country": "US (San Francisco)",
+     "investors": "G2 Venture Partners and CalSTRS (leads), with Andreessen Horowitz, Lowercarbon Capital, Acrew Capital, MassMutual Ventures and others",
+     "body": "AI-native platform that connects energy project developers with lenders and investors, starting with transferable tax credits; claims deals close about 30% faster.",
+     "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+     "source": "TechCrunch",
+     "announced": "2026-12-17"
+    },
+    {
+     "title": "Ellipsis Health",
+     "amount": "$70M",
+     "stage": "Series B",
+     "country": "US (San Francisco)",
+     "investors": "CVS Health Ventures and Salesforce (co-leads), with Khosla Ventures, Mitsui, AME Cloud Ventures and others",
+     "body": "Clinical AI system whose agent, Sage, calls and texts patients to close care gaps; customers include CVS Aetna and Duke Health.",
+     "url": "https://www.finsmes.com/2026/12/ellipsis-health-raises-70m-in-series-b-funding.html",
+     "source": "FinSMEs",
+     "announced": "2026-12-17"
+    },
+    {
+     "title": "Kira",
+     "amount": "$35M",
+     "stage": "Series B",
+     "country": "US (Palo Alto)",
+     "investors": "Not disclosed (7 investors)",
+     "body": "AI learning platform that combines curriculum, assessment and intervention for K-12 schools; 500+ districts and 1M students.",
+     "source": "Specter",
+     "announced": "2026-12-17"
+    },
+    {
+     "title": "Freight Company",
+     "amount": "$20M",
+     "stage": "Seed",
+     "country": "US (San Francisco)",
+     "investors": "Not disclosed",
+     "body": "Platform that connects shippers directly with carriers, cutting out the broker.",
+     "url": "https://www.finsmes.com/2026/12/freight-company-raises-20m-in-seed-funding.html",
+     "source": "FinSMEs",
+     "announced": "2026-12-17"
+    },
+    {
+     "title": "Effective AI",
+     "amount": "$10M",
+     "stage": "Seed",
+     "country": "US (San Francisco)",
+     "investors": "Not disclosed (6 investors)",
+     "body": "AI analyst for insurance P&L teams.",
+     "source": "Specter",
+     "announced": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "key": "vc",
+   "title": "VC & ecosystem",
+   "items": [
+    {
+     "title": "$8B in one evening: Databricks, Ramp and Cyera",
+     "body": "Announced late on Dec 16: Databricks raised $4B at $236B led by TPG (run-rate above $8B, growth above 70%), Ramp $3B at $78B led by Coatue (third round of 2026), and Cyera $1B at about $20B led by Cyberstarts. Data, finance automation and AI security are where late-stage capital is concentrating.",
+     "url": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/",
+     "source": "SiliconANGLE"
+    },
+    {
+     "title": "Interact buys Hamburg's Haiilo",
+     "body": "Manchester intranet platform Interact (majority-owned by Castik Capital) agreed on Dec 17 to buy Haiilo, adding 600+ customers and a DACH base; the group will serve 2,000+ customers. Price undisclosed, closing expected in Q1 2027. Another PE-backed roll-up in employee software, after the HR suite deals of last week.",
+     "url": "https://dealroom.co/news/182826-manchester-s-interact-software-buys-germany-s-haiilo-in-employee-platfor/",
+     "source": "Dealroom"
+    },
+    {
+     "title": "Europe minted 55 unicorns in 2026",
+     "body": "Sifted counts 55 new European unicorns this year, almost double 2025 and the most since 2021.",
+     "url": "https://sifted.eu/articles/the-european-startups-which-became-unicorns-in-2026/",
+     "source": "Sifted"
+    },
+    {
+     "title": "Yield Lab Europe: €50M first close, and a warning on software",
+     "body": "The Dublin agrifood VC closed €50M of a €100M second fund (Dec 17). It plans bigger follow-on reserves because later-stage money is scarce, and now favors deep IP and proprietary data because AI has weakened software's defensibility.",
+     "url": "https://dealroom.co/news/182740-the-yield-lab-europe-reaches-53m-first-close-toward-107m-fund-two/",
+     "source": "Dealroom"
+    },
+    {
+     "title": "ORCA Computing raises €38M",
+     "body": "London's ORCA (photonic quantum accelerators for data centers) raised €38.2M (Dec 17), a day after Delft's QphoX took €25M: European quantum keeps closing rounds into year end.",
+     "url": "https://www.eu-startups.com/2026/12/london-based-orca-computing-raises-e38-22-million-to-bring-quantum-accelerators-to-more-data-centres/",
+     "source": "EU-Startups"
+    },
+    {
+     "title": "Data rooom: no new French Tech weekly figure yet",
+     "body": "The latest Les Pépites Tech recap (week 50, €114.1M) is already in the charts; week 51 will be published after the weekend."
+    }
+   ]
+  },
+  {
+   "key": "ai",
+   "title": "AI & software",
+   "items": [
+    {
+     "title": "Google launches Gemini Titanium, a cyber-defense model",
+     "body": "Google's Chrome team says it found 140 unknown vulnerabilities with it; in a Wiz test it found a cloud access path in 15 minutes. Access is limited to vetted partners. Why it matters: frontier labs are moving straight into vulnerability research, which raises the bar for European AppSec startups and makes partnering with a lab a competitive asset.",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "source": "Google"
+    },
+    {
+     "title": "Anthropic: productivity up 20%+ in AI-exposed industries, no clear job losses yet",
+     "body": "Anthropic's December Economic Index finds no clear effect of AI on overall unemployment or pay, productivity up more than 20% since late 2022 in highly exposed industries versus 3% elsewhere, and weaker signals for junior hiring. Why it matters: useful data for pricing “AI that replaces junior work” business plans, and a caution on entry-level roles.",
+     "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+     "source": "Anthropic"
+    },
+    {
+     "title": "Websites stop blocking ChatGPT agents",
+     "body": "OpenAI says blocking of its agents fell by more than half across the top 1,000 sites in November, and it is working with Shopify on checkout approvals; Amazon, eBay and United still block. Why it matters: agentic commerce needs identity, payments and visibility layers, a fresh category for B2B startups.",
+     "url": "https://thenextweb.com/news/openai-chatgpt-agents-website-bot-blocking-halved",
+     "source": "The Next Web"
+    },
+    {
+     "title": "Four US states sue OpenAI and Anthropic",
+     "body": "The suit seeks independent safety checks and a halt to training or releasing high-risk systems until they are shown to be safe. Why it matters: regulatory risk on frontier models is moving from Brussels to US states, which strengthens the case for compliance and AI governance tooling.",
+     "url": "https://www.bbc.com/news/articles/c3pw4glkp202o",
+     "source": "BBC"
+    }
+   ]
+  },
+  {
+   "key": "read",
+   "title": "Read & listen",
+   "items": [
+    {
+     "title": "How AI agent startup Viktor went from near-collapse to a $2B unicorn",
+     "body": "Sifted interview with the CEO of one of Europe's fastest-rising agent companies, on why it could not have been built in San Francisco.",
+     "url": "https://sifted.eu/articles/ai-agent-viktor-startup-saas-funding-round-interview/",
+     "source": "Sifted"
+    },
+    {
+     "title": "Podcast: Was 2026 a good year for European tech?",
+     "body": "Sifted's reporters on the year's highs and lows: neolabs, robotics and world models. A good way to frame year-end takeaways for the team.",
+     "url": "https://sifted.eu/articles/podcast-2026-highs-and-lows/",
+     "source": "Sifted"
+    },
+    {
+     "title": "Europe's most active deeptech investors of 2026",
+     "body": "Ranking of the firms that closed the most deeptech deals in the past 12 months: a handy co-investor map.",
+     "url": "https://sifted.eu/articles/europes-most-active-deeptech-investors-of-2026/",
+     "source": "Sifted"
+    }
+   ]
+  },
+  {
+   "key": "hiring",
+   "title": "They raised, they'll hire",
+   "intro": "Recently funded European startups with open business roles. Roles checked on Dec 18.",
+   "items": [
+    {
+     "title": "enmacc",
+     "amount": "€75M",
+     "stage": "Series C",
+     "country": "Germany (Munich), with roles in London and Italy",
+     "body": "Digital OTC marketplace for power, gas and certificates used by 740+ companies; raised €75M led by Sixth Street on Dec 17.",
+     "roles": "Junior Account Manager DACH (Munich), Senior International Account Manager (London), Account Manager Italy (Italy), Digital Growth Marketer (Munich), Finance Director (Munich), Head of Trading (Munich or London), Legal Counsel (Munich)",
+     "careers": "https://job-boards.eu.greenhouse.io/enmacc",
+     "url": "https://dealroom.co/news/182785-enmacc-raises-75m-series-c-led-by-sixth-street/",
+     "source": "Dealroom",
+     "announced": "2026-12-17"
+    },
+    {
+     "title": "KIME",
+     "amount": "€5.8M",
+     "stage": "Seed",
+     "country": "Denmark (Copenhagen), with an office in Stockholm",
+     "body": "Helps brands show up in ChatGPT, Claude and Gemini answers; raised €5.8M led by Seed Capital on Dec 17.",
+     "roles": "Business Development Representative (Stockholm), Account Executive (Copenhagen or Stockholm), RevOps Lead (Copenhagen or Stockholm), Marketing Lead (Copenhagen), Performance Marketer / AI Ads Strategist (Copenhagen), GEO Specialist / AI Strategist (Copenhagen)",
+     "careers": "https://www.thehub.io/startups/kime",
+     "url": "https://www.unite.ai/kime-raises-5-8m-seed-round-to-scale-ai-search-platform/",
+     "source": "Unite.AI",
+     "announced": "2026-12-17"
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Enmacc raises €75M Series C led by Sixth Street",
+   "url": "https://dealroom.co/news/182785-enmacc-raises-75m-series-c-led-by-sixth-street/"
+  },
+  {
+   "title": "Vertical raises $15M in seed funding",
+   "url": "https://www.finsmes.com/2026/12/vertical-raises-15m-in-seed-funding.html"
+  },
+  {
+   "title": "KIME raises €5.8M seed round to scale AI search platform",
+   "url": "https://www.unite.ai/kime-raises-5-8m-seed-round-to-scale-ai-search-platform/"
+  },
+  {
+   "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
+   "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/"
+  },
+  {
+   "title": "Ellipsis Health raises $70M in Series B funding",
+   "url": "https://www.finsmes.com/2026/12/ellipsis-health-raises-70m-in-series-b-funding.html"
+  },
+  {
+   "title": "Databricks raises $4B following latest revenue growth milestone",
+   "url": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/"
+  },
+  {
+   "title": "Ramp raises $3B at $78B as it opens up its in-house AI tools",
+   "url": "https://thenextweb.com/news/ramp-3b-78b-valuation-coatue-ai-tools"
+  },
+  {
+   "title": "Cyera raises $1 billion to keep AI agents in line",
+   "url": "https://cryptobriefing.com/cyera-raises-1-billion-ai-agent-security/"
+  },
+  {
+   "title": "Interact Software buys Germany's Haiilo",
+   "url": "https://dealroom.co/news/182826-manchester-s-interact-software-buys-germany-s-haiilo-in-employee-platfor/"
+  },
+  {
+   "title": "The European startups which became unicorns in 2026",
+   "url": "https://sifted.eu/articles/the-european-startups-which-became-unicorns-in-2026/"
+  },
+  {
+   "title": "The Yield Lab Europe reaches $53M first close",
+   "url": "https://dealroom.co/news/182740-the-yield-lab-europe-reaches-53m-first-close-toward-107m-fund-two/"
+  },
+  {
+   "title": "Everything that happened in AI today, Dec 17",
+   "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/"
+  },
+  {
+   "title": "enmacc open jobs",
+   "url": "https://job-boards.eu.greenhouse.io/enmacc"
+  },
+  {
+   "title": "KIME on The Hub",
+   "url": "https://www.thehub.io/startups/kime"
+  }
+ ]
+}
