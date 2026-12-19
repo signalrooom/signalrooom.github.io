@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "companies": [
+  {
+   "name": "simpleclub",
+   "website": "https://www.simpleclub.com",
+   "what": "AI training platform for corporate learning and apprenticeships",
+   "amount": "€10M",
+   "stage": "Growth",
+   "date": "Dec 2026",
+   "sector": "B2B software",
+   "country": "Germany (Munich)",
+   "careers": "https://www.linkedin.com/company/simpleclub/jobs/",
+   "verified": false,
+   "roles": ""
+  },
+  {
+   "name": "Sablefell",
+   "website": "",
+   "what": "Custom AI models for cyber defense of critical infrastructure",
+   "amount": "$7M (≈ €6M)",
+   "stage": "Pre-seed",
+   "date": "Dec 2026",
+   "sector": "Cybersecurity",
+   "country": "UK (London)",
+   "careers": "https://www.welcometothejungle.com/en/jobs?query=Sablefell",
+   "verified": false,
+   "roles": ""
+  },
   {
    "name": "enmacc",
    "website": "https://www.enmacc.com",
@@ -140,9 +166,9 @@
    "date": "Dec 2026",
    "sector": "B2B software",
    "country": "Netherlands (Amsterdam)",
-   "careers": "https://www.linkedin.com/company/gain-ai-super-app/jobs/",
-   "verified": false,
-   "roles": ""
+   "careers": "https://gain.recruitee.com/o/private-equity-intelligence-analyst-benelux-part-time-internship",
+   "verified": true,
+   "roles": "Private Equity Intelligence Analyst, Benelux (part-time or internship, Amsterdam or remote), RevOps Analyst (Amsterdam, hybrid)"
   },
   {
    "name": "Volis",

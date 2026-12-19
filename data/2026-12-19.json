@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-19",
+  "headline": "A quiet Saturday for rounds: London's Sablefell raises a $7M pre-seed led by Balderton to build sovereign AI for cyber defense, capping a week in which AI security pulled in well over $1B on both sides of the Atlantic.",
+  "summary": "Only three fresh European rounds since Friday morning (Sablefell, Turnleaf Analytics, simpleclub), so this edition steps back on the week: AI security, AI for the SMB finance back office, software for energy and industry, and capital piling up at the top.",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "intro": "Weekend edition: the patterns of the week, built on rounds dated Dec 14 to 18.",
+      "items": [
+        {
+          "title": "AI security: the US writes the big checks, Europe starts to talk sovereignty",
+          "body": "In the US, Irregular ($200M), Doppel ($150M) and Aurascape ($55M) raised on Dec 16, and Cyera took $1B at a $20B valuation this week. In Europe, Rome's GraceX raised €7M+ (Dec 16) to keep company data out of AI models, and on Dec 18 Balderton led Sablefell's $7M pre-seed, pitched explicitly as a European alternative to US cyber AI. Worth digging: European AI-native security sold to buyers that regulation pushes toward local vendors (NIS2 and DORA scope, energy, defense, public sector), at Seed and Series A."
+        },
+        {
+          "title": "AI is taking over the SMB finance back office",
+          "body": "Madrid's Zinco raised $25M (Dec 15) to buy accounting firms and run them on AI, Milan's Sibill took a €25.6M Series B (Dec 16) for SMB accounting and cash management, and Amsterdam's GoDutch raised €12M+ (Dec 16) for an AI-run business account. Three countries, one thesis in a single week. Worth digging: the adjacent jobs still done by hand in SMBs, payroll, tax filing and accounts receivable, especially in France and DACH where no local winner has emerged yet."
+        },
+        {
+          "title": "Software that runs energy and industry keeps raising",
+          "body": "Munich's enmacc took €75M from Sixth Street (Dec 18) for energy trading, Munich's BEO raised €44M (Dec 16) for AI-optimized industrial batteries, Paderborn's assemblean €17.5M (Dec 15) for production as a service, and Warsaw's AI Clearing $32M (Dec 17) for construction site monitoring. Worth digging: the software layer behind these, scheduling, procurement and quality data for mid-size industrial companies in DACH and France."
+        },
+        {
+          "title": "Capital piles up at the top while mid-stage gets squeezed",
+          "body": "Ramp ($3B at $78B), Cyera ($1B) and Databricks made this one of the year's heaviest weeks for megarounds, while on Dec 14 Dawn Capital scrapped its fundraise and on Dec 17 Yield Lab Europe warned on software valuations. Worth digging: B2B software companies with real revenue that are being skipped by generalist funds, where Series A and B pricing should be more attractive in early 2027."
+        }
+      ]
+    },
+    {
+      "key": "eu",
+      "title": "Europe rounds",
+      "intro": "Weekend: only three new European software rounds since Friday morning.",
+      "items": [
+        {
+          "title": "Sablefell",
+          "amount": "$7M (≈ €6M)",
+          "stage": "Pre-seed",
+          "country": "UK (London)",
+          "investors": "Balderton (lead), Revent, Seedcamp, Entrepreneurs First and angels",
+          "body": "Research lab training custom AI models for cyber defense of critical infrastructure, positioned as a sovereign European alternative to US cyber AI. Link: same week as GraceX (€7M+, Dec 16) and the US AI security megarounds. Fit: cybersecurity and applied AI in European B2B software, but very early stage and UK based.",
+          "fit": true,
+          "url": "https://techfundingnews.com/sablefell-7m-pre-seed-balderton-ai-cyber-defence/",
+          "source": "Tech Funding News",
+          "announced": "2026-12-18"
+        },
+        {
+          "title": "Turnleaf Analytics",
+          "amount": "$5.2M (≈ €4.4M)",
+          "stage": "Seed",
+          "country": "UK (London)",
+          "investors": "Not disclosed",
+          "body": "AI-powered macroeconomic and inflation forecasts sold to traders and asset managers, with 100+ inflation models in production. Link: data for capital markets, like Gain's $150M (Dec 15). Fit: B2B data and AI, but a niche finance audience and a small team.",
+          "source": "Specter",
+          "announced": "2026-12-18"
+        },
+        {
+          "title": "simpleclub",
+          "amount": "€10M",
+          "stage": "Growth (PE majority)",
+          "country": "Germany (Munich)",
+          "investors": "Mayfair Equity Partners",
+          "body": "AI training platform for corporate learning and apprenticeships, used by 1,000+ companies and schools including Bosch, Deutsche Bahn and Siemens; the money funds US expansion and makes Mayfair the majority shareholder. Fit: B2B software in DACH, but a PE majority deal in edtech rather than a venture round.",
+          "url": "https://www.eu-startups.com/2026/12/with-over-1000-corporate-customers-simpleclub-secures-e10-million-to-accelerate-us-expansion/",
+          "source": "EU-Startups",
+          "announced": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "key": "us",
+      "title": "Big US rounds",
+      "intro": "No large new US software round since Friday's edition. The week in review: the money went to AI security and AI-native finance at ever higher valuations, a pattern European funds will feel in 2027 pricing.",
+      "items": [
+        {
+          "title": "Week in review: Ramp, Cyera, Irregular, Doppel",
+          "amount": "$3B, $1B, $200M, $150M",
+          "stage": "Late stage",
+          "country": "US",
+          "investors": "Coatue, Thrive, Founders Fund (Ramp); Cyberstarts, Accel, Blackstone (Cyera); Greenoaks (Irregular); 9Yards Capital (Doppel)",
+          "body": "Ramp raised $3B at a $78B valuation, Cyera $1B at $20B, Irregular $200M at $1.5B and Doppel $150M at $1.25B: fintech.global counted over $5B across 18 fintech deals alone this week.",
+          "url": "https://fintech.global/2026/12/18/over-5bn-was-raised-across-18-fintech-deals-this-week/",
+          "source": "FinTech Global",
+          "announced": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "items": [
+        {
+          "title": "Australia's EOS buys Munich defense startup ATS for €50M",
+          "body": "Another European defense tech exit to a foreign acquirer (Dec 18), as defense startup funding tripled in 2026 according to Crunchbase.",
+          "url": "https://www.eu-startups.com/",
+          "source": "EU-Startups"
+        },
+        {
+          "title": "Over $5B raised across 18 fintech deals this week",
+          "body": "Led by Ramp's $3B and Monzo's ~$500M; Europe's share came from Monzo, Yonder (£38.6M), Sibill and GoDutch.",
+          "url": "https://fintech.global/2026/12/18/over-5bn-was-raised-across-18-fintech-deals-this-week/",
+          "source": "FinTech Global"
+        },
+        {
+          "title": "Sifted: European tech raised just over €100B in 2026, up 27%",
+          "body": "Sifted's reporters look back on the year's highs and lows; the year-end figure confirms a recovery driven by AI and defense megarounds.",
+          "url": "https://sifted.eu/articles/podcast-2026-highs-and-lows",
+          "source": "Sifted"
+        },
+        {
+          "title": "Data rooom: no new French Tech weekly figure yet",
+          "body": "Les Pépites Tech has not yet published its week 51 recap; the charts still run through week 50 (€114.1M)."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "Mistral closes the year with two open models built with Nvidia",
+          "body": "Mistral 5 Nano and Flash (preview) are small open-weight models (Dec 18). Why it matters: a credible European option for on-prem and edge AI, the deployment model regulated B2B buyers keep asking for.",
+          "url": "https://www.maddyness.com/2026/12/18/mistral-boucle-lannee-en-degainant-deux-nouveaux-modeles-dia-developpes-avec-nvidia/",
+          "source": "Maddyness"
+        },
+        {
+          "title": "Anthropic adds zero data retention for companies building on Claude",
+          "body": "Enterprise Frontier Safeguards (public beta) pair zero data retention with automated misuse monitoring. Why it matters: it removes a common procurement blocker for vertical AI startups selling into banks, insurers and healthcare.",
+          "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+          "source": "Anthropic"
+        },
+        {
+          "title": "Perplexity moves into engineering agents",
+          "body": "Perplexity for Engineering switches coding models mid-task and runs persistent agents on local or remote machines. Why it matters: one more horizontal player in coding agents, which squeezes thin wrappers and raises the bar for European devtools.",
+          "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+          "source": "Perplexity"
+        },
+        {
+          "title": "United Airlines says it can cancel bookings made by AI agents",
+          "body": "Its revised contract treats booking software as an AI agent. Why it matters: platforms are starting to set terms for agents, a sign that agent identity, permissions and payments infrastructure will become a category in its own right.",
+          "url": "https://www.ai-news-brief.info/an-ai-agent-can-have-your-permission-and-still-get-the-booking-cancelled/",
+          "source": "AI News Brief"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "Martin Casado on why we shouldn't fear an AI security apocalypse",
+          "body": "The a16z partner pushes back on the doom narrative in a week when AI security raised more than $1B: useful to frame which security startups solve real problems.",
+          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Sifted podcast: was 2026 a good year for European tech?",
+          "body": "Sifted's reporters on the year's highs and lows, with €100B+ raised in Europe.",
+          "url": "https://sifted.eu/articles/podcast-2026-highs-and-lows",
+          "source": "Sifted"
+        },
+        {
+          "title": "Five startups to watch in 2027 for tech sovereignty",
+          "body": "Maddyness and Sopra Steria Ventures pick French startups on the sovereignty theme (in French), a good list to cross with the week's cyber signal.",
+          "url": "https://www.maddyness.com/2026/12/18/souverainete-technologique-startups-2027/",
+          "source": "Maddyness"
+        }
+      ]
+    },
+    {
+      "key": "hiring",
+      "title": "They raised, they'll hire",
+      "intro": "Recently funded European startups with open business roles. Roles checked on Dec 19. A thin weekend: only one company with verified business roles today.",
+      "items": [
+        {
+          "title": "Gain",
+          "amount": "$150M (≈ €129M)",
+          "stage": "Growth",
+          "country": "Netherlands (Amsterdam), offices in London, Frankfurt, Warsaw and New York",
+          "body": "Private market intelligence combining AI and human research; took a $150M minority investment from Great Hill Partners announced on Dec 15.",
+          "roles": "Private Equity Intelligence Analyst, Benelux (part-time or internship, Amsterdam or remote), RevOps Analyst (Amsterdam, hybrid)",
+          "careers": "https://gain.recruitee.com/o/private-equity-intelligence-analyst-benelux-part-time-internship",
+          "url": "https://fintech.global/2026/12/18/over-5bn-was-raised-across-18-fintech-deals-this-week/",
+          "source": "FinTech Global",
+          "announced": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sablefell raises $7M pre-seed led by Balderton for AI cyber defense",
+      "url": "https://techfundingnews.com/sablefell-7m-pre-seed-balderton-ai-cyber-defence/"
+    },
+    {
+      "title": "With over 1,000 corporate customers, simpleclub secures €10M to accelerate US expansion",
+      "url": "https://www.eu-startups.com/2026/12/with-over-1000-corporate-customers-simpleclub-secures-e10-million-to-accelerate-us-expansion/"
+    },
+    {
+      "title": "Over $5B was raised across 18 fintech deals this week",
+      "url": "https://fintech.global/2026/12/18/over-5bn-was-raised-across-18-fintech-deals-this-week/"
+    },
+    {
+      "title": "Mistral closes the year with two new AI models built with Nvidia",
+      "url": "https://www.maddyness.com/2026/12/18/mistral-boucle-lannee-en-degainant-deux-nouveaux-modeles-dia-developpes-avec-nvidia/"
+    },
+    {
+      "title": "a16z star Martin Casado on why we shouldn't fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse"
+    },
+    {
+      "title": "Was 2026 a good year for European tech? Sifted's reporters on their highs and lows",
+      "url": "https://sifted.eu/articles/podcast-2026-highs-and-lows"
+    },
+    {
+      "title": "EU-Startups",
+      "url": "https://www.eu-startups.com/"
+    }
+  ]
+}
