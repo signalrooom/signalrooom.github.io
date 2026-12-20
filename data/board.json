@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "companies": [
+  {
+   "name": "XIOS/3",
+   "website": "",
+   "what": "Makes AI-generated apps easier to maintain",
+   "amount": "€12M",
+   "stage": "Not disclosed",
+   "date": "Dec 2026",
+   "sector": "B2B software",
+   "country": "Sweden",
+   "careers": "https://www.welcometothejungle.com/en/jobs?query=XIOS",
+   "verified": false,
+   "roles": ""
+  },
+  {
+   "name": "Mentiora",
+   "website": "",
+   "what": "Customer data layer for enterprise AI",
+   "amount": "€12M",
+   "stage": "Seed",
+   "date": "Dec 2026",
+   "sector": "AI & data",
+   "country": "Europe",
+   "careers": "https://www.welcometothejungle.com/en/jobs?query=Mentiora",
+   "verified": false,
+   "roles": ""
+  },
+  {
+   "name": "Zinco",
+   "website": "https://zinco.ai",
+   "what": "Buys SME accounting and advisory firms and runs them on AI",
+   "amount": "$25M (≈ €23.3M)",
+   "stage": "Series A",
+   "date": "Dec 2026",
+   "sector": "B2B software",
+   "country": "Spain (Madrid)",
+   "careers": "https://www.welcometothejungle.com/en/jobs?query=Zinco",
+   "verified": false,
+   "roles": ""
+  },
   {
    "name": "simpleclub",
    "website": "https://www.simpleclub.com",
@@ -285,7 +324,7 @@
    "country": "France (Paris)",
    "careers": "https://www.ycombinator.com/companies/gojiberry-ai/jobs",
    "verified": true,
-   "roles": "Inbound Sales Development Representative (remote)"
+   "roles": "Founding Sales, Europe (remote), AI Growth Manager, Paid Ads (remote, Europe), Inbound SDR, Europe (remote)"
   },
   {
    "name": "LatentWorlds",
