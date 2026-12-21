@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "companies": [
+  {
+   "name": "Fonio",
+   "website": "https://www.fonio.ai",
+   "what": "AI phone, WhatsApp and website agents for small businesses",
+   "amount": "~$30M (≈ €26M), reported",
+   "stage": "Not disclosed",
+   "date": "Dec 2026",
+   "sector": "AI & data",
+   "country": "Austria (Vienna)",
+   "careers": "https://www.fonio.ai/en/careers/",
+   "verified": true,
+   "roles": "Business Development Representative DACH (Vienna), Sales Academy, 4-week SDR program (Vienna), Junior Customer Success Manager (Vienna or Barcelona), Account Executive Spain and Netherlands (Barcelona or Vienna), Account Manager DACH (Vienna), Head of Partnerships (Vienna), Performance Marketer (Vienna, Munich, Barcelona or London), Junior Financial Accountant (Vienna)"
+  },
+  {
+   "name": "Desert Ant Labs",
+   "website": "https://desertant.com",
+   "what": "Small AI models that run on phones and laptops",
+   "amount": "€21M (≈ $23M)",
+   "stage": "Seed",
+   "date": "Dec 2026",
+   "sector": "AI & data",
+   "country": "Netherlands (Amsterdam)",
+   "careers": "https://www.linkedin.com/company/desert-ant-labs/jobs/",
+   "verified": false,
+   "roles": ""
+  },
   {
    "name": "XIOS/3",
    "website": "",
@@ -16,13 +42,13 @@
   },
   {
    "name": "Mentiora",
-   "website": "",
+   "website": "https://mentiora.ai",
    "what": "Customer data layer for enterprise AI",
    "amount": "€12M",
    "stage": "Seed",
    "date": "Dec 2026",
    "sector": "AI & data",
-   "country": "Europe",
+   "country": "Switzerland (Zurich)",
    "careers": "https://www.welcometothejungle.com/en/jobs?query=Mentiora",
    "verified": false,
    "roles": ""
@@ -36,9 +62,9 @@
    "date": "Dec 2026",
    "sector": "B2B software",
    "country": "Spain (Madrid)",
-   "careers": "https://www.welcometothejungle.com/en/jobs?query=Zinco",
-   "verified": false,
-   "roles": ""
+   "careers": "https://https-careers-zinco-ai-jobs.factorial.es/",
+   "verified": true,
+   "roles": "M&A and Corporate Development (Madrid), Partnerships & Business Development Manager (Madrid), Account Manager (Madrid), Product Manager (Madrid), Tax & Accounting Consultant, AI-First (Madrid)"
   },
   {
    "name": "simpleclub",
@@ -1122,18 +1148,6 @@
    "sector": "Deep tech",
    "country": "US (Los Angeles)",
    "careers": "https://www.welcometothejungle.com/fr/jobs?query=Helicon",
-   "verified": false
-  },
-  {
-   "name": "Mister IA",
-   "website": "https://www.mister-ia.com",
-   "what": "AI training and consulting for companies (founded by an ESCP alumnus)",
-   "amount": "$11.4M",
-   "stage": "Venture",
-   "date": "Q2 2026",
-   "sector": "AI",
-   "country": "France (Paris)",
-   "careers": "https://www.welcometothejungle.com/fr/jobs?query=Mister+IA",
    "verified": false
   },
   {

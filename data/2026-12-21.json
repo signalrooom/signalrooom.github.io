@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-21",
+  "headline": "Vienna's Fonio has reportedly lined up nearly $30M for its AI phone agents, twice its target, and Amsterdam's Desert Ant Labs raises a €21M seed to run AI on phones and laptops: a strong Monday morning for DACH and Benelux.",
+  "summary": "Two early-stage AI rounds surfaced this morning, one still unconfirmed by the company. Also today: growth money is back in Europe but concentrated, lenders are reportedly getting stricter with OpenAI, and Fonio and Zinco have business roles open.",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "items": [
+        {
+          "title": "Voice AI becomes the way into small businesses",
+          "body": "Fonio has reportedly lined up nearly $30M (Dec 21) on $19.2M ARR from about 8,400 customers, starting with the phone and moving to WhatsApp and a general business agent. It follows Austria's One100 (€2M, Dec 16) for medical practices, Paris-based Blynt (€5.5M, Dec 11) for custom voice models and Ghent's Donna ($12M, Dec 8) for field sales. Worth digging: vertical phone agents in France and DACH (trades, clinics, property management). Key question: do customers stay after the first year? Fonio's own retention data rests on a few young cohorts."
+        },
+        {
+          "title": "Smaller models are leaving the cloud",
+          "body": "Desert Ant Labs raised €21M (Dec 21) to run speech, vision and text models on phones and laptops. In the days before, Nvidia released an open coding model that it serves on a single GPU (Dec 18), Meta's Muse Glimmer 1.5 ran on one 24GB card (Dec 19) and Mistral shipped two open models built with Nvidia (Dec 18). Fonio also hosts its own open Gemma model and cites data sovereignty. Worth digging: tools to deploy, update and monitor models on devices and on-premise, especially for industrial and healthcare software in DACH."
+        },
+        {
+          "title": "Growth money is back in Europe, but not for everyone",
+          "body": "Sifted counts €55.9B raised by European growth and late-stage startups so far in 2026, up from €34.1B in all of 2025, yet its Dec 21 piece looks at scaleups that have not raised since 2021 or 2022. Dawn Capital scrapped its next fund (reported Dec 4), and an Origins cofounder told Sifted (Dec 21) that LPs increasingly pick their own winners. Worth digging: B2B software companies funded in 2021 and 2022 that are now close to profitability. Ask about cash runway, and whether insiders would support a round at a reset price."
+        }
+      ]
+    },
+    {
+      "key": "eu",
+      "title": "Europe rounds",
+      "intro": "Two relevant rounds since Sunday 9am, both reported this morning. No large US software round was found in the window, so that section is skipped today.",
+      "items": [
+        {
+          "title": "Fonio",
+          "amount": "~$30M (≈ €26M), reported",
+          "stage": "Not disclosed",
+          "country": "Austria (Vienna)",
+          "investors": "Not disclosed; strategic investors reportedly joining. 20VC led the $17M seed this summer",
+          "body": "AI phone, WhatsApp and website agents for small businesses: $19.2M ARR in October, 35% monthly growth and about 8,400 customers in eleven markets, according to documents seen by Trending Topics. The outlet says commitments are about double the $15M target; Fonio declined to comment, so treat the round as unconfirmed. Link: fourth European voice AI deal this month after Donna, Blynt and One100. Fit: European B2B software with applied AI and strong growth. Pricing is already high: the seed was done at $140M and the new valuation is said to be well above $170M.",
+          "fit": true,
+          "url": "https://www.trendingtopics.eu/fonio-funding-round-30-million-dollars/",
+          "source": "Trending Topics",
+          "announced": "2026-12-21"
+        },
+        {
+          "title": "Desert Ant Labs",
+          "amount": "€21M (≈ $23M)",
+          "stage": "Seed",
+          "country": "Netherlands (Amsterdam)",
+          "investors": "Plural and Relentless (co-leads)",
+          "body": "Small speech, text and vision models that app developers run directly on phones and laptops, plus the engine to execute them. Spun out of Detail Technologies. Free up to 100,000 monthly active devices, then a flat fee per device; no paying customers yet, per the CEO. Link: same week as Nvidia's and Meta's compact open models. Fit: European AI infrastructure for developers, still before revenue.",
+          "url": "https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/",
+          "source": "Fortune",
+          "announced": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "items": [
+        {
+          "title": "Fintech and the UK led Europe's €1.8B week",
+          "body": "Tech.eu's full recap (Dec 21) puts fintech first with €598M, ahead of AI (€421M) and transportation (€368M). The UK led with €611M, then Portugal (€361M, almost all of it EV-charging company Powerdot) and France (€260M, of which €229M is Mistral's debt). Without Mistral, France raised only about €31M.",
+          "url": "https://tech.eu/2026/12/21/european-tech-weekly-recap-over-eur18b-invested-across-85-deals/",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "European growth funding is up 64% on 2025",
+          "body": "Growth and late-stage startups have raised €55.9B in equity so far this year, against €34.1B in all of 2025 (Dec 21). Sifted also lists companies likely to raise in the next 12 months, a useful starting point for 2027 follow-on and secondary deals.",
+          "url": "https://sifted.eu/articles/european-scaleups-havent-raised-since-2021-22-what-are-2027-plans/",
+          "source": "Sifted"
+        },
+        {
+          "title": "Are LPs falling out of love with VC funds?",
+          "body": "Origins cofounder Salomon Aiach says LPs increasingly choose their own deals. His new firm, Adasa Capital, has invested $86M in 17 companies in six months (Dec 21). If the model spreads, classic funds will need to show what they add beyond access.",
+          "url": "https://sifted.eu/articles/are-lps-falling-out-of-love-with-traditional-vc-funds/",
+          "source": "Sifted"
+        },
+        {
+          "title": "French Tech's 2026 in ten events",
+          "body": "Maddyness looks back (Dec 21) on Mistral's €3B raise at a valuation above €21B, AMI Labs' $1B+ launch, Pasqal's Nasdaq listing and Walmart's purchase of ad tech Vibe, but also the liquidation of robot maker Enchanted Tools after nearly €60M raised.",
+          "url": "https://www.maddyness.com/2026/12/21/mistral-ai-hugging-face-alan-les-10-actualites-qui-ont-marque-la-french-tech-en-2026/",
+          "source": "Maddyness"
+        },
+        {
+          "title": "Data rooom: week 51 not out yet",
+          "body": "We found no Les Pépites Tech recap for the week of Dec 14 this morning. The latest figure remains week 50: €114.1M across ten rounds.",
+          "url": "https://lespepitestech.com/blog/2026/12/14/1141-millions-deuros-leves-par-les-startups-francaises-semaine-50-2026",
+          "source": "Les Pépites Tech"
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "Lenders reportedly tighten terms for OpenAI",
+          "body": "Fortune reported on Dec 20, as relayed by AI Weekly, that lenders offer OpenAI shorter financing contracts with full repayment at the end. OpenAI's annualized revenue was about $50B in late November, against about $81B for Anthropic in late October. Why it matters: if capital gets more expensive for labs, API prices and terms could move, so check how easily a startup can switch models.",
+          "url": "https://aiweekly.co/alerts/openai-faces-tighter-loan-terms-as-anthropic-hits-81b-rate",
+          "source": "AI Weekly"
+        },
+        {
+          "title": "Nadella wants cyber defense AI sold at compute cost",
+          "body": "Microsoft's CEO argues (Dec 20) that AI now favors attackers, and asks labs to give security teams early access to models and to price multi-model defense at compute cost. Why it matters: cheaper models would help security startups' margins, but their value has to sit in workflow, data and response, not in access to a model.",
+          "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+          "source": "The Decoder"
+        },
+        {
+          "title": "Nvidia opens a coding model that runs on one GPU",
+          "body": "Nemotron-Labs Cascade-3 (Dec 18) has 30B parameters, of which about 3B are active at a time. Nvidia reports 75.7 on SWE Verified; there are no independent results yet. Why it matters: private coding agents get cheaper to host for banks, defense and industrial companies that cannot send code to a US cloud.",
+          "url": "https://mlq.ai/news/nvidia-releases-open-nemotron-cascade-3-a-3b-active-coding-agent-model/",
+          "source": "MLQ.ai"
+        },
+        {
+          "title": "Clear rules beat prices for managing teams of agents",
+          "body": "Worth catching up on: in tests published on Dec 9, Anthropic found that a written instruction took urgent fixes merged on time from 20% to 100%, while charging agents per request changed nothing. Why it matters: it is a concrete checklist for judging agent orchestration startups. Ask who owns each task, and how rules get retired.",
+          "url": "https://anthropic.com/research/multi-agent-governance",
+          "source": "Anthropic"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "20VC Newsletter, Dec 20",
+          "body": "Creandum's Peter Specht says early investors now want zero to $5M to $10M ARR rather than tripling. Jason Lemkin and Rory O'Driscoll name three themes for 2027: automated software development, the agent stack and cybersecurity.",
+          "url": "https://20vc.substack.com/p/20vc-newsletter-20th-december-2026",
+          "source": "20VC"
+        },
+        {
+          "title": "“These European scaleups haven't raised since 2021-22. What are their 2027 plans?” (Sifted)",
+          "body": "Who may come back to market next year, and a good prompt for your own watchlist. Subscription may be needed.",
+          "url": "https://sifted.eu/articles/european-scaleups-havent-raised-since-2021-22-what-are-2027-plans/",
+          "source": "Sifted"
+        },
+        {
+          "title": "“European tech policy in 2027: What to expect” (Sifted)",
+          "body": "The policies founders and investors should track over the next 12 months, starting with EU Inc, whose fate is still in the European Parliament's hands. Subscription may be needed.",
+          "url": "https://sifted.eu/articles/european-tech-policy-2027/",
+          "source": "Sifted"
+        }
+      ]
+    },
+    {
+      "key": "hiring",
+      "title": "They raised, they'll hire",
+      "intro": "Recently funded European startups with open business roles. Roles checked on the companies' careers pages as of Dec 20.",
+      "items": [
+        {
+          "title": "Fonio",
+          "amount": "~$30M (≈ €26M), reported",
+          "stage": "Not disclosed",
+          "country": "Austria (Vienna), also Barcelona, Munich and Warsaw",
+          "body": "AI phone and chat agents for small businesses; a new round of nearly $30M was reported on Dec 21 (not confirmed by the company), after a $17M seed this summer. About 60 roles listed, most of them in sales, customer success and marketing.",
+          "roles": "Business Development Representative DACH (Vienna), Sales Academy, 4-week SDR program (Vienna), Junior Customer Success Manager (Vienna or Barcelona), Account Executive Spain and Netherlands (Barcelona or Vienna), Account Manager DACH (Vienna), Head of Partnerships (Vienna), Performance Marketer (Vienna, Munich, Barcelona or London), Junior Financial Accountant (Vienna)",
+          "careers": "https://www.fonio.ai/en/careers/",
+          "url": "https://www.trendingtopics.eu/fonio-funding-round-30-million-dollars/",
+          "source": "Trending Topics",
+          "announced": "2026-12-21"
+        },
+        {
+          "title": "Zinco",
+          "amount": "$25M (≈ €23.3M)",
+          "stage": "Series A",
+          "country": "Spain (Madrid)",
+          "body": "Buys accounting and advisory firms for small businesses and moves them onto one AI platform; raised $25M on Dec 15.",
+          "roles": "M&A and Corporate Development (Madrid), Partnerships & Business Development Manager (Madrid), Account Manager (Madrid), Product Manager (Madrid), Tax & Accounting Consultant, AI-First (Madrid)",
+          "careers": "https://https-careers-zinco-ai-jobs.factorial.es/",
+          "url": "https://emprendedores.es/startups/zinco-ronda-25-millones-dolares/",
+          "source": "Emprendedores",
+          "announced": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Trending Topics: Fonio raises nearly $30M",
+      "url": "https://www.trendingtopics.eu/fonio-funding-round-30-million-dollars/"
+    },
+    {
+      "title": "Fortune: Desert Ant Labs raises $23M seed",
+      "url": "https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/"
+    },
+    {
+      "title": "Tech.eu weekly recap, Dec 21",
+      "url": "https://tech.eu/2026/12/21/european-tech-weekly-recap-over-eur18b-invested-across-85-deals/"
+    },
+    {
+      "title": "Sifted: scaleups that haven't raised since 2021-22",
+      "url": "https://sifted.eu/articles/european-scaleups-havent-raised-since-2021-22-what-are-2027-plans/"
+    },
+    {
+      "title": "Sifted: are LPs falling out of love with VC funds?",
+      "url": "https://sifted.eu/articles/are-lps-falling-out-of-love-with-traditional-vc-funds/"
+    },
+    {
+      "title": "Maddyness: ten events that shaped French Tech in 2026",
+      "url": "https://www.maddyness.com/2026/12/21/mistral-ai-hugging-face-alan-les-10-actualites-qui-ont-marque-la-french-tech-en-2026/"
+    },
+    {
+      "title": "AI Weekly: OpenAI faces tighter loan terms (citing Fortune)",
+      "url": "https://aiweekly.co/alerts/openai-faces-tighter-loan-terms-as-anthropic-hits-81b-rate"
+    },
+    {
+      "title": "The Decoder: Nadella on AI and cyber defense",
+      "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/"
+    },
+    {
+      "title": "MLQ.ai: Nvidia Nemotron Cascade-3",
+      "url": "https://mlq.ai/news/nvidia-releases-open-nemotron-cascade-3-a-3b-active-coding-agent-model/"
+    },
+    {
+      "title": "Anthropic: multi-agent governance",
+      "url": "https://anthropic.com/research/multi-agent-governance"
+    },
+    {
+      "title": "20VC Newsletter, Dec 20",
+      "url": "https://20vc.substack.com/p/20vc-newsletter-20th-december-2026"
+    },
+    {
+      "title": "Fonio careers",
+      "url": "https://www.fonio.ai/en/careers/"
+    },
+    {
+      "title": "Zinco careers",
+      "url": "https://https-careers-zinco-ai-jobs.factorial.es/"
+    }
+  ]
+}
