@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-22",
+  "headline": "A pre-Christmas lull for rounds: Delft's OASYS NOW raises a €3M seed so hospitals can use patient data without it leaving the building, while Anthropic resets the model race with Claude Opus 5.6 and Sonnet 5.6.",
+  "summary": "Only two small European B2B software rounds in the window, both on themes we have tracked all month: health data infrastructure and AI for audit and accounting firms. The bigger story is a year-end model release at flat prices and agent commerce getting real merchant tooling.",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "items": [
+        {
+          "title": "AI for accounting and audit firms: the cluster keeps growing, now down to audit",
+          "body": "Stockholm's Audro raised a small first round on Dec 21 to automate Swedish audit work with AI agents under auditor oversight. It follows Madrid's Zinco ($25M, Dec 15) buying accounting firms to run them on AI, Milan's Sibill (€25.6M Series B, Dec 16) selling to accountants, and Copenhagen's Sumary ($29M raised) already used by Deloitte and Grant Thornton. Worth digging: statutory audit is the next layer after bookkeeping; look for French (commissaires aux comptes) and DACH (Wirtschaftsprüfer) teams building audit workflow AI, where regulation keeps local players protected."
+        },
+        {
+          "title": "The health data layer gets funded alongside the healthcare back office",
+          "body": "OASYS NOW (Delft) raised a €3M seed on Dec 22 to pseudonymise patient records inside the hospital so data can be used for care and research. Last week we flagged AI for the healthcare back office twice (Doctario on Dec 17, Ellipsis Health and SuperDial on Dec 17 and 18). Worth digging: the European Health Data Space rules will force hospitals to share data for secondary use; privacy-preserving data infrastructure sold to hospital IT is an under-covered B2B category in France and Germany."
+        },
+        {
+          "title": "Year-end model race: better models, same prices, more open weights",
+          "body": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on Dec 21 at unchanged prices, ranking above OpenAI's GPT-6.3 Astra (shipped Dec 12) on the Artificial Analysis index. The same weekend Prime Intellect released INTELLECT-4, a 284B open-weight agent model under MIT (Dec 20), and Amsterdam's Desert Ant Labs raised €21M to run models on devices (Dec 21). Worth digging: capability per euro keeps improving for application companies; ask SaaS companies how their gross margins moved over 2026 and whether they route across models."
+        },
+        {
+          "title": "Agent commerce gets merchant-side tooling",
+          "body": "Adobe launched tools on Dec 21 for retailers to verify and sell to AI shopping agents, saying AI-referred traffic converts 72% better; Robinhood opened agent trading via MCP the same weekend, and United Airlines said on Dec 19 it can cancel bookings made by AI agents. KIME (€5.8M, Dec 18) and InSpace (€7.5M) already sell brand visibility inside AI answers. Worth digging: agent identity, consent and fraud controls for European merchants and travel players, where PSD3 and GDPR add a compliance angle."
+        }
+      ]
+    },
+    {
+      "key": "eu",
+      "title": "Europe rounds",
+      "intro": "A thin pre-Christmas window: two small European B2B software rounds announced between Dec 21, 9am and this morning, and no new French or DACH software round found.",
+      "items": [
+        {
+          "title": "OASYS NOW",
+          "amount": "€3M",
+          "stage": "Seed",
+          "country": "Netherlands (Delft)",
+          "investors": "Royalis Investments and InnovationQuarter Capital (co-leads), with existing investors General Catalyst and TenNine VC",
+          "body": "Software that lets hospitals use patient record data, including PDFs and scans, for care and research without identifiable data leaving the hospital, via its “Privacy Mirror” pseudonymisation layer. Link: health back office rounds last week (Doctario, Dec 17). Fit: Benelux B2B data and compliance software, though a €3M seed is small; one to watch for a Series A.",
+          "fit": true,
+          "url": "https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy",
+          "source": "Tech.eu",
+          "announced": "2026-12-22"
+        },
+        {
+          "title": "Audro",
+          "amount": "$474K (≈ €405K)",
+          "stage": "Pre-seed",
+          "country": "Sweden (Stockholm)",
+          "investors": "One undisclosed investor",
+          "body": "AI agents that automate Swedish audit workflows with auditor oversight, sold to audit firms. Link: Zinco (Dec 15), Sibill (Dec 16) and Sumary in AI for accounting firms. Fit: B2B applied AI for a regulated profession, but very early stage.",
+          "source": "Specter",
+          "announced": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "items": [
+        {
+          "title": "Drafted Ventures closes a €26M fund-of-funds for emerging VCs",
+          "body": "Founded by Christoph Zoeller (Instaffo) and Fedor Holz, the vehicle will back about 20 early-stage European VC managers, announced Dec 21. Another sign LPs are routing money to small emerging managers while some traditional funds struggle to close.",
+          "url": "https://fundmomentum.vc/blog/drafted-ventures-fund-i-26m-fund-of-funds-2026",
+          "source": "Fund Momentum"
+        },
+        {
+          "title": "Software consolidation in last week's European M&A",
+          "body": "Tech.eu's weekly recap (Dec 21) lists Munich's Yoummday buying London's Limitless, Berlin proptech McMakler acquiring fintech Justhome, and Paris-based Greenly taking over a British food carbon-footprint specialist after a Swedish rival. Small buy-and-build deals are how Series B/C companies are using cash in a tight market.",
+          "url": "https://tech.eu/2026/12/21/european-tech-weekly-recap-over-eur18b-invested-across-85-deals",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "European mobility VC funding hits a seven-year low",
+          "body": "EU-Startups reports (Dec 21) mobility VC funding at its lowest in seven years, as EIT Urban Mobility outlines a €16M funding program for 2027. Capital keeps concentrating in AI, defense and energy software.",
+          "url": "https://www.eu-startups.com/2026/12/as-european-mobility-vc-funding-hits-a-seven-year-low-eit-urban-mobility-outlines-e16-million-funding-opportunity",
+          "source": "EU-Startups"
+        },
+        {
+          "title": "Sifted maps Europe's AI manufacturing startups",
+          "body": "Sifted (Dec 22) lists 17 AI manufacturing startups picked by VCs including Speedinvest, Northzone, Planet A, Crane and Antler, while noting that German factory startup Daedalus is in insolvency proceedings. Factory software is getting crowded at seed, and execution risk is real.",
+          "url": "https://sifted.eu/articles/17-ai-manufacturing-startups-to-watch-according-to-vcs/",
+          "source": "Sifted"
+        },
+        {
+          "title": "Data rooom: week 51 not out yet",
+          "body": "Les Pépites Tech has not yet published its French Tech recap for the week of Dec 14; the Data rooom will update when it does."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 at unchanged prices",
+          "body": "Released Dec 21 at $4/$20 (Opus) and $2/$10 (Sonnet) per million tokens, with vendor-reported gains in coding, document reading and automation, a proactive agent (Claude Duet) and zero data retention for Opus. Why it matters: better models at flat prices keep improving unit economics for AI application companies, and enterprise data controls lower the barrier in regulated sectors.",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "source": "Anthropic"
+        },
+        {
+          "title": "Anthropic pilots a 14-day “speed limit” on AI self-improvement",
+          "body": "New frontier models will be used only for safety work, not capabilities research, for their first 14 days (Dec 21). Why it matters: frontier labs are starting to self-regulate release cycles, which could shape how fast new capabilities reach enterprise customers.",
+          "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "source": "Anthropic"
+        },
+        {
+          "title": "Adobe launches tools for retailers to serve AI shopping agents",
+          "body": "A protocol to verify agent identities and a Commerce Business Agent that offers agents tailored products and discounts with consent; Adobe says AI-referred traffic converts 72% better. Why it matters: agent commerce is moving from demos to merchant infrastructure, opening room for identity, fraud and analytics startups.",
+          "url": "https://www.techrepublic.com/article/news-adobe-commerce-ai-shopping-agents/",
+          "source": "TechRepublic"
+        },
+        {
+          "title": "Prime Intellect releases INTELLECT-4, a 284B open-weight agent model",
+          "body": "MIT-licensed mixture-of-experts model (13B active parameters) built for long-running agents that act by writing code, released Dec 20. Why it matters: strong open weights give European B2B companies a sovereign, self-hosted option, a frequent ask from regulated customers.",
+          "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release",
+          "source": "MarkTechPost"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "“17 AI manufacturing startups to watch, according to VCs” (Sifted)",
+          "body": "Who European VCs back in factory and supply chain automation, useful to map a crowded seed category.",
+          "url": "https://sifted.eu/articles/17-ai-manufacturing-startups-to-watch-according-to-vcs/",
+          "source": "Sifted"
+        },
+        {
+          "title": "“The investors behind Europe's 2026 unicorns” (Sifted)",
+          "body": "55 new unicorns in 2026, 27 of them AI-native: a quick read on which funds were early.",
+          "url": "https://sifted.eu/articles/the-investors-behind-europes-2026-unicorns/",
+          "source": "Sifted"
+        },
+        {
+          "title": "“Are LPs falling out of love with traditional VC funds?” (Sifted)",
+          "body": "Context for today's fund-of-funds news and the mid-stage squeeze we flagged last week.",
+          "url": "https://sifted.eu/articles/are-lps-falling-out-of-love-with-traditional-vc-funds/",
+          "source": "Sifted"
+        }
+      ]
+    },
+    {
+      "key": "hiring",
+      "title": "They raised, they'll hire",
+      "intro": "Recently funded European startups with open business roles. Roles checked on Dec 22; a quiet pre-holiday week, so only one company qualified today.",
+      "items": [
+        {
+          "title": "Rematiq",
+          "amount": "$23M (≈ €19.7M)",
+          "stage": "Series A",
+          "country": "Germany (Berlin), US (New York)",
+          "body": "AI-native product compliance platform for life sciences and medtech; raised a $23M Series A co-led by Acton Capital and Karma Ventures on Dec 10, and kept adding business roles last week.",
+          "roles": "Growth & Partnerships (Berlin), Enterprise Business Development Representative (Berlin, New York), Enterprise Account Executive (Berlin, New York), Content Marketing Manager (Berlin), Events & Field Marketing Manager (Berlin), AI Deployment Strategist (Berlin), Senior AI Product Manager (Berlin), Talent Acquisition Manager Sales & Marketing (Berlin)",
+          "careers": "https://builtin.com/company/rematiq-gmbh/jobs",
+          "url": "https://techfundingnews.com/rematiq-raises-23m-series-a-led-by-acton-and-karma-to-automate-life-sciences-compliance-with-ai/",
+          "source": "Tech Funding News",
+          "announced": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "OASYS NOW raises €3M to unlock hospital data without compromising patient privacy (Tech.eu)",
+      "url": "https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy"
+    },
+    {
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 (Anthropic)",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "title": "Piloting a speed limit on AI self-improvement (Anthropic)",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+    },
+    {
+      "title": "Adobe unveils tools for retailers to manage AI shopping agents (TechRepublic)",
+      "url": "https://www.techrepublic.com/article/news-adobe-commerce-ai-shopping-agents/"
+    },
+    {
+      "title": "Prime Intellect INTELLECT-4 release (MarkTechPost)",
+      "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release"
+    },
+    {
+      "title": "Drafted Ventures closes €26M fund-of-funds (Fund Momentum)",
+      "url": "https://fundmomentum.vc/blog/drafted-ventures-fund-i-26m-fund-of-funds-2026"
+    },
+    {
+      "title": "European tech weekly recap: over €1.8B invested across 85+ deals (Tech.eu)",
+      "url": "https://tech.eu/2026/12/21/european-tech-weekly-recap-over-eur18b-invested-across-85-deals"
+    },
+    {
+      "title": "European mobility VC funding hits a seven-year low (EU-Startups)",
+      "url": "https://www.eu-startups.com/2026/12/as-european-mobility-vc-funding-hits-a-seven-year-low-eit-urban-mobility-outlines-e16-million-funding-opportunity"
+    },
+    {
+      "title": "17 AI manufacturing startups to watch, according to VCs (Sifted)",
+      "url": "https://sifted.eu/articles/17-ai-manufacturing-startups-to-watch-according-to-vcs/"
+    },
+    {
+      "title": "Rematiq raises $23M Series A (Tech Funding News)",
+      "url": "https://techfundingnews.com/rematiq-raises-23m-series-a-led-by-acton-and-karma-to-automate-life-sciences-compliance-with-ai/"
+    }
+  ]
+}
