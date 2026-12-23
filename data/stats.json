@@ -1,19 +1,14 @@
 {
- "source": "Les Pépites Tech weekly recaps of French startup funding, 10 weeks (Oct 5 to Dec 13, 2026)",
- "period": "Oct 5 to Dec 13, 2026",
+ "source": "Les Pépites Tech weekly recaps of French startup funding, 10 weeks (Oct 12 to Dec 20, 2026)",
+ "period": "Oct 12 to Dec 20, 2026",
  "kpis": {
-  "total": 1777.6,
-  "deals": 106,
-  "median": 5.0,
-  "ai_share": 30,
+  "total": 1544.2,
+  "deals": 95,
+  "median": 4.0,
+  "ai_share": 28,
   "weeks": 10
  },
  "weeks": [
-  {
-   "week": "Week of Oct 5",
-   "total": 267.1,
-   "deals": 14
-  },
   {
    "week": "Week of Oct 12",
    "total": 108.8,
@@ -58,24 +53,29 @@
    "week": "Week of Dec 7",
    "total": 114.1,
    "deals": 10
+  },
+  {
+   "week": "Week of Dec 14",
+   "total": 33.8,
+   "deals": 3
   }
  ],
  "stages": [
   {
    "label": "Pre-seed",
-   "value": 12
+   "value": 13
   },
   {
    "label": "Seed",
-   "value": 52
+   "value": 47
   },
   {
    "label": "Series A",
-   "value": 24
+   "value": 21
   },
   {
    "label": "Series B",
-   "value": 3
+   "value": 1
   },
   {
    "label": "Series C+",
@@ -83,19 +83,19 @@
   },
   {
    "label": "Other",
-   "value": 12
+   "value": 10
   }
  ],
  "sectors": [
   {
    "label": "AI & software",
-   "deals": 32,
-   "amount": 427.7
+   "deals": 27,
+   "amount": 343.0
   },
   {
    "label": "Health & bio",
-   "deals": 20,
-   "amount": 195.4
+   "deals": 19,
+   "amount": 155.5
   },
   {
    "label": "Hardware & robotics",
@@ -104,48 +104,52 @@
   },
   {
    "label": "Climate & energy",
-   "deals": 14,
-   "amount": 127.7
+   "deals": 13,
+   "amount": 135.0
   },
   {
    "label": "Data & fintech",
-   "deals": 9,
-   "amount": 127.6
+   "deals": 8,
+   "amount": 47.6
   },
   {
    "label": "Consumer",
-   "deals": 8,
-   "amount": 31.8
+   "deals": 7,
+   "amount": 16.9
   },
   {
    "label": "Cybersecurity",
-   "deals": 4,
-   "amount": 72.3
+   "deals": 2,
+   "amount": 59.3
   }
  ],
  "investors": [
   {
    "label": "Bpifrance",
-   "value": 26
+   "value": 22
   },
   {
    "label": "Kima Ventures",
-   "value": 12
+   "value": 11
   },
   {
    "label": "Business Angels",
-   "value": 10
+   "value": 11
   },
   {
    "label": "UI Investissement",
    "value": 5
   },
   {
-   "label": "Serena",
-   "value": 4
+   "label": "Drysdale Ventures",
+   "value": 5
   },
   {
    "label": "Daphni",
+   "value": 4
+  },
+  {
+   "label": "Serena",
    "value": 4
   },
   {
@@ -153,15 +157,11 @@
    "value": 4
   },
   {
-   "label": "Drysdale Ventures",
-   "value": 4
-  },
-  {
-   "label": "Speedinvest",
+   "label": "Ovni Capital",
    "value": 3
   },
   {
-   "label": "Omnes Capital",
+   "label": "Y Combinator",
    "value": 3
   }
  ],
@@ -187,11 +187,6 @@
    "stage": "Series C+"
   },
   {
-   "label": "Spiko",
-   "value": 80,
-   "stage": "Series B"
-  },
-  {
    "label": "White Circle",
    "value": 55.3,
    "stage": "Series A"
@@ -202,9 +197,14 @@
    "stage": "Other"
   },
   {
-   "label": "Wiremind",
-   "value": 35,
-   "stage": "Other"
+   "label": "Calcore",
+   "value": 31,
+   "stage": "Seed"
+  },
+  {
+   "label": "Elax Énergie",
+   "value": 30,
+   "stage": "Series A"
   }
  ]
 }

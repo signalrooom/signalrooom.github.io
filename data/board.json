@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "companies": [
+  {
+   "name": "Petrichor",
+   "website": "https://petrichor.ai",
+   "what": "AI revenue platform that unifies CRM, email and call data to find prospects and run outreach and customer success",
+   "amount": "€2.6M",
+   "stage": "Pre-seed",
+   "date": "Dec 2026",
+   "sector": "AI & software",
+   "country": "Serbia (Belgrade)",
+   "careers": "https://www.welcometothejungle.com/en/jobs?query=Petrichor",
+   "verified": false,
+   "roles": ""
+  },
+  {
+   "name": "Earendil",
+   "website": "https://earendil.com",
+   "what": "Open-source infrastructure for AI agents (Pi agent harness and Pi Roam agent OS)",
+   "amount": "$25M (≈ €23M)",
+   "stage": "Seed",
+   "date": "Dec 2026",
+   "sector": "AI & software",
+   "country": "Austria (Vienna)",
+   "careers": "https://www.welcometothejungle.com/en/jobs?query=Earendil",
+   "verified": false,
+   "roles": ""
+  },
   {
    "name": "OASYS NOW",
    "website": "https://www.oasysnow.com",

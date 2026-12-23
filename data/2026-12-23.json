@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-23",
+  "headline": "SAP enters exclusive talks to buy Paris-based Pigment for a reported ~€3B, the biggest French software exit in years, on an otherwise quiet pre-Christmas morning with a single European round: Belgrade's Petrichor (€2.6M pre-seed).",
+  "summary": "European software M&A takes the spotlight as SAP keeps buying AI data and planning tools in Europe, while AI agents open a new security front (Trivore, JFrog, Ivanti). Round flow is at its year-end low.",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "items": [
+        {
+          "title": "SAP pays up for European AI planning: Pigment at about €3B",
+          "body": "SAP entered exclusive talks on Dec 22 to buy Paris-based Pigment for a reported ~€3B, two months after its $250M Series E at $2.3B, and after buying Prior Labs (Germany, ~€1B, May 2026) and Dremio this year. The same week Paris's Matys raised €2.8M (Dec 17) for an AI analyst meant to replace BI dashboards. European data and planning software now has a clear strategic buyer willing to pay above the last round. Worth digging: FP&A, S&OP and AI analytics startups in France and DACH that plug into ERPs, and which Pigment challengers now become the obvious targets for Oracle, Workday or Salesforce."
+        },
+        {
+          "title": "AI agents need identity and supply chain security",
+          "body": "Finland's Trivore raised €9M on Dec 21 partly to build identity and lifecycle management for AI agents, and Vienna's Earendil raised a $25M seed (Dec 21) for open-source agent infrastructure. On Dec 23 JFrog documented 8,000+ malicious AI coding “skills” pushing an infostealer, and on Dec 22 Ivanti pulled its cloud ITSM offline after an AI-powered attack. Worth digging: European startups doing agent identity, permissions and skill or plugin scanning, a natural sequel to the AI security megarounds of Dec 16."
+        },
+        {
+          "title": "Year-end lull in French rounds",
+          "body": "Les Pépites Tech's week 51 recap (Dec 14 to 20) counts only €33.8M raised by French startups across 3 rounds, most of it Calcore's €31M seed for AI data centers, down from €114.1M in week 50 and €186.6M in week 49. Today's window brought just one European B2B software round. Worth digging: use the quiet weeks to reconnect with founders who will open rounds in January."
+        }
+      ]
+    },
+    {
+      "key": "eu",
+      "title": "Europe rounds",
+      "intro": "A thin pre-Christmas window: one European B2B software round announced since yesterday morning. Earendil (Vienna, $25M seed) and Trivore (Turku, €9M) were announced on Dec 21, before the window, and appear in the signals.",
+      "items": [
+        {
+          "title": "Petrichor",
+          "amount": "€2.6M",
+          "stage": "Pre-seed",
+          "country": "Serbia (Belgrade)",
+          "investors": "LAUNCHub Ventures and Day One Capital (co-leads)",
+          "body": "AI revenue platform that unifies CRM, email, call and meeting data to find prospects, draft outreach and run marketing and customer success tasks; claims €280K ARR nine weeks after launch, reportedly the largest pre-seed in the Western Balkans. Link: another AI go-to-market tool after KIME (Copenhagen, Dec 18). Fit: applied AI B2B software in Europe, but very early stage and outside France, DACH and Benelux.",
+          "url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round",
+          "source": "EU-Startups",
+          "announced": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "key": "us",
+      "title": "Big US rounds",
+      "intro": "Almost no large US software rounds landed in the window as the holidays set in; the week's big AI checks went to Asia (Korea's Pickle, $73M Series A) and Plaud ($73M, Dec 21). AI tools for investors keep attracting fintech specialists.",
+      "items": [
+        {
+          "title": "Sterling Labs",
+          "amount": "$30M (≈ €25.5M)",
+          "stage": "Seed",
+          "country": "US (San Francisco)",
+          "investors": "Lightspeed and Ribbit Capital (co-leads), DRW and Motive Partners",
+          "body": "AI investment research and portfolio tools for retail investors covering ~1,000 US listed companies, at a $125M post-money valuation.",
+          "url": "https://www.citybiz.co/article/950157/sterling-labs-raises-30m-seed-round-to-bring-ai-powered-investment-research-to-retail-investors/",
+          "source": "citybiz",
+          "announced": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "items": [
+        {
+          "title": "SAP enters exclusive talks to buy Pigment, reportedly for about €3B",
+          "body": "The Paris planning platform passed $100M ARR in 2026 (customers include Unilever, Siemens, Danone, Snowflake) and raised a $250M Series E at $2.3B in October. Pigment would become SAP's reference planning platform; closing expected in H1 2027 after works council and regulatory review. It would be SAP's largest deal since Qualtrics and one of the biggest French software exits.",
+          "url": "https://www.lemondeinformatique.fr/it-direction/sap-veut-racheter-pigment-pour-accelerer-dans-l-ia-d-entreprise",
+          "source": "Le Monde Informatique"
+        },
+        {
+          "title": "Quantum Systems extends its Series D to an $11B valuation",
+          "body": "The Munich drone maker topped up its $1.2B Series D, lifting its valuation from $8B to $11B ahead of a planned IPO: German defense tech keeps absorbing late stage capital.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/dronemaker-quantum-systems-extends-round-to-hit-11-billion-value-on-path-to-ipo",
+          "source": "Bloomberg"
+        },
+        {
+          "title": "French startups raised €33.8M in week 51",
+          "body": "Les Pépites Tech's recap lists Calcore (€31M seed, AI data centers, Serena and Impala), Matys (€2.8M) and an undisclosed minority stake in Doctolib taken by Rodolphe Saadé, with Athos topping up.",
+          "url": "https://lespepitestech.com/node/35886",
+          "source": "Les Pépites Tech"
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "Ivanti pulls its cloud ITSM offline after an AI-powered attack",
+          "body": "Customer IT credentials were exposed. Why it matters: AI-assisted attacks now hit SaaS vendors' own platforms, which raises the bar on security diligence for any B2B software investment.",
+          "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+          "source": "The Register"
+        },
+        {
+          "title": "8,000+ malicious AI coding skills deliver an infostealer",
+          "body": "JFrog researchers describe a campaign abusing a skills marketplace for coding agents. Why it matters: agent plugins are the new software supply chain, and nobody owns its security yet.",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+          "source": "JFrog"
+        },
+        {
+          "title": "Google tests ads inside AI Overviews and AI Mode",
+          "body": "AI answers are squeezing Google's search ad business, so ads move into the answers. Why it matters: it validates the “AI visibility” category (KIME, Dec 18) and changes acquisition costs for every B2B software company that relies on search.",
+          "url": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1",
+          "source": "WSJ"
+        },
+        {
+          "title": "Mistral launches Mistral Discovery, an internal research team",
+          "body": "A ~12 person team focused on longer-horizon research. Why it matters: Europe's model champion is investing in frontier research rather than just enterprise deployment, a signal for its sovereign AI positioning in 2027.",
+          "url": "https://mistral.ai/news/mistral-discovery/",
+          "source": "Mistral AI"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "Machines I built in my sleep (One Useful Thing)",
+          "body": "Ethan Mollick's hands-on test of Claude Opus 5.6 across thousands of job tasks: a grounded look at how much knowledge work agents can now deliver.",
+          "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+          "source": "One Useful Thing"
+        },
+        {
+          "title": "The Week's 10 Biggest Funding Rounds: Databricks, Ramp lead a pre-holiday lineup",
+          "body": "Crunchbase's recap of a week with four $1B-plus rounds, useful context on where late stage capital is concentrating.",
+          "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
+          "source": "Crunchbase News"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "EU-Startups: Petrichor raises €2.6M",
+      "url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round"
+    },
+    {
+      "title": "Le Monde Informatique: SAP wants to buy Pigment to accelerate in enterprise AI",
+      "url": "https://www.lemondeinformatique.fr/it-direction/sap-veut-racheter-pigment-pour-accelerer-dans-l-ia-d-entreprise"
+    },
+    {
+      "title": "Les Pépites Tech: €33.8M raised by French startups, week 51, 2026",
+      "url": "https://lespepitestech.com/node/35886"
+    },
+    {
+      "title": "EU-Startups: Earendil raises €23M",
+      "url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents"
+    },
+    {
+      "title": "The SaaS News: Trivore raises €9M",
+      "url": "https://www.thesaasnews.com/news/trivore-raises-9m-growth-capital/"
+    },
+    {
+      "title": "citybiz: Sterling Labs raises $30M seed",
+      "url": "https://www.citybiz.co/article/950157/sterling-labs-raises-30m-seed-round-to-bring-ai-powered-investment-research-to-retail-investors/"
+    },
+    {
+      "title": "Techmeme river",
+      "url": "https://www.techmeme.com/river"
+    }
+  ]
+}

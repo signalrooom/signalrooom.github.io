@@ -52,6 +52,10 @@
     {
       "start": "2026-12-07",
       "total": 114.1
+    },
+    {
+      "start": "2026-12-14",
+      "total": 33.8
     }
   ],
   "deals": [
@@ -1690,6 +1694,43 @@
       "investors": [
         "InsurAngels",
         "Vessoa"
+      ]
+    },
+    {
+      "week": "2026-12-14",
+      "name": "Calcore",
+      "amount": 31,
+      "stage": "Seed",
+      "sector": "Climate & energy",
+      "investors": [
+        "Serena",
+        "Impala",
+        "Business Angels"
+      ]
+    },
+    {
+      "week": "2026-12-14",
+      "name": "Matys",
+      "amount": 2.8,
+      "stage": "Pre-seed",
+      "sector": "AI & software",
+      "investors": [
+        "Global Founders Capital",
+        "Drysdale Ventures",
+        "Origins",
+        "Kima Ventures",
+        "Oprtrs Club"
+      ]
+    },
+    {
+      "week": "2026-12-14",
+      "name": "Doctolib",
+      "amount": null,
+      "stage": "Other",
+      "sector": "Health & bio",
+      "investors": [
+        "Rodolphe Saadé",
+        "Athos"
       ]
     }
   ]
