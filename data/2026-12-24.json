@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-24",
+  "headline": "A Christmas Eve lull with no new European B2B software round: OpenAI pushes GPT-6.3 Astra into ChatGPT for Financial Services, and Spain's Kintai lands an up to €250M debt line for SME lending.",
+  "summary": "No European software equity round in the window; the day's story is frontier labs moving into finance and security workflows, and incumbents buying AI-native software (Zeno, Pigment).",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "items": [
+        {
+          "title": "Frontier labs move into finance and security workflows",
+          "body": "OpenAI put GPT-6.3 Astra inside ChatGPT for Financial Services on Dec 23, a day after shipping GPT-6.2 Cyber to select red-team customers (Dec 22). On Dec 23 Anthropic said its Claude-driven scanner led to 21,337 open-source bug patches in 11 weeks, and Google DeepMind rolled out an agent that checks AI actions before they run. Worth digging: which European finance AI and AI security startups own a workflow or data layer that a general-purpose lab can't replicate (runtime agent oversight, regulated audit trails, sector data)."
+        },
+        {
+          "title": "Incumbents keep buying AI-native workflow software",
+          "body": "Wolters Kluwer agreed to buy Rotterdam legal AI startup Zeno for up to €30M (Dec 18), and SAP entered exclusive talks for Paris-based Pigment at a reported ~€3B (Dec 22). Both buyers are paying for AI products already embedded in professional workflows rather than building them. Worth digging: European legal, tax and accounting AI startups at Seed to Series A whose natural acquirers (DATEV, Cegid, Lefebvre Dalloz, Sage, Thomson Reuters) still lack an AI layer."
+        },
+        {
+          "title": "Christmas Eve lull: the year-end money is debt, not equity",
+          "body": "No European B2B software equity round was announced between Dec 23 and this morning. The largest European financings were non-dilutive: Spain's Kintai lined up an up to €250M senior facility from Pollen Street Capital for SME lending (Dec 23), and Sweden's Einride secured over €18.7M backed by a customer contract (Dec 23). Worth digging: which Series A/B fintech and asset-heavy software companies are pairing small equity rounds with large debt lines going into 2027."
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "items": [
+        {
+          "title": "Kintai lines up an up to €250M facility from Pollen Street Capital",
+          "body": "The Spanish SME lending fintech signed a senior debt line with the British investor on Dec 23 to scale its loan book. A reminder that lending-led fintechs grow on credit lines, not only VC equity.",
+          "url": "https://ibsintelligence.com/ibsi-news/kintai-secures-e250m-facility-from-pollen-street-to-expand-sme-lending/",
+          "source": "IBS Intelligence"
+        },
+        {
+          "title": "Wolters Kluwer buys Rotterdam's Zeno for up to €30M",
+          "body": "The information services group acquired the Dutch legal AI provider, used by 200+ Dutch law firms (announced Dec 18). Another incumbent buying an AI-native product in professional services, days before SAP's Pigment talks.",
+          "url": "https://siliconcanals.com/wolters-kluwer-acquires-zeno-legal-ai",
+          "source": "Silicon Canals"
+        },
+        {
+          "title": "Which European AI startups raised the most in 2026",
+          "body": "Tech Funding News ranks the year's biggest European AI rounds, topped by Mistral AI's €3B Series D (Dec 23). Useful reference for year-end memos on where AI capital concentrated.",
+          "url": "https://techfundingnews.com/which-european-ai-startups-raised-the-most-in-2026-mistral-ais-e3b-series-d-tops-the-list/",
+          "source": "Tech Funding News"
+        },
+        {
+          "title": "“Too little, too late: Germany needs a founder strategy”",
+          "body": "Deutsche Startups argues Berlin's startup policy still falls short on capital access and bureaucracy (Dec 23), a recurring theme as EU Inc and pension fund reforms get debated for 2027.",
+          "url": "https://www.deutsche-startups.de/2026/12/23/too-little-too-late-deutschland-braucht-eine-gruenderstrategie/",
+          "source": "deutsche-startups.de"
+        },
+        {
+          "title": "Data rooom: week 52 not out yet",
+          "body": "Les Pépites Tech's latest recap covers week 51 (€33.8M raised by French startups), already in the Data rooom. Week 52 will follow after Christmas."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "OpenAI puts GPT-6.3 Astra inside ChatGPT for Financial Services",
+          "body": "OpenAI says the model beats Claude Fable 5.2 on internal investment banking tasks at roughly 70% lower cost, and adds a new financial search (Dec 23). Why it matters: labs are now selling vertical packages straight to banks and funds, squeezing horizontal finance copilots.",
+          "url": "https://thenextweb.com/news/openai-chatgpt-financial-services-gpt-6-3-astra-search-update",
+          "source": "The Next Web"
+        },
+        {
+          "title": "Anthropic: Claude-driven scanner led to 21,337 open-source patches in 11 weeks",
+          "body": "The scanner sent 85,077 vulnerability reports to 594 projects (Dec 23). Why it matters: AI-found vulnerabilities at this scale shift the bottleneck to triage and patching, a gap for security tooling startups.",
+          "url": "https://aiweekly.co/alerts/anthropic-oss-scanner-85077-reports-21337-patches",
+          "source": "AI Weekly"
+        },
+        {
+          "title": "Google DeepMind rolls out a real-time security oversight agent",
+          "body": "A built-in agent checks actions before they run and reportedly cut successful prompt injections nearly threefold in red-team tests (Dec 23). Why it matters: agent runtime security is becoming a platform feature, raising the bar for standalone vendors.",
+          "url": "https://aiweekly.co/alerts/google-deepmind-rolls-out-real-time-security-oversight-agent-cuts-successful",
+          "source": "AI Weekly"
+        },
+        {
+          "title": "China weighs a rare-earth export ban if the US AI chip bill becomes law",
+          "body": "Beijing is reportedly considering curbs up to a full ban if the chip export bill, passed by Congress 331-0, is signed (Dec 23). Why it matters: compute and hardware supply risk stays a 2027 variable for AI infrastructure plays.",
+          "url": "https://aiweekly.co/alerts/china-weighs-rare-earth-export-ban-if-trump-signs-chip-bill",
+          "source": "AI Weekly"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "Podcast: European tech's biggest stories of 2026, from AI agents to EU Inc (Tech.eu)",
+          "body": "A year-end conversation on agents, EU Inc and what comes next. Good holiday listen to frame 2027.",
+          "url": "https://tech.eu/2026/12/23/european-techs-biggest-stories-of-2026-from-ai-agents-to-eu-inc-and-what-comes-next/",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "“Where will the 100x returns come from? 4 UK investors on the hype they're questioning for 2027”",
+          "body": "Investors push back on robotics, IPO and US money narratives (Dec 23).",
+          "url": "https://techfundingnews.com/investor-predictions-2027-robotics-ipos-us-money/",
+          "source": "Tech Funding News"
+        },
+        {
+          "title": "“Europe's 20 largest equity deals of the year” (Sifted)",
+          "body": "The year's biggest European equity rounds in one list.",
+          "url": "https://sifted.eu/articles/europe-20-largest-equity-deals-2026",
+          "source": "Sifted"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kintai lines up an up to €250M facility from Pollen Street Capital",
+      "url": "https://ibsintelligence.com/ibsi-news/kintai-secures-e250m-facility-from-pollen-street-to-expand-sme-lending/"
+    },
+    {
+      "title": "Wolters Kluwer buys Rotterdam's Zeno for up to €30M",
+      "url": "https://siliconcanals.com/wolters-kluwer-acquires-zeno-legal-ai"
+    },
+    {
+      "title": "Which European AI startups raised the most in 2026",
+      "url": "https://techfundingnews.com/which-european-ai-startups-raised-the-most-in-2026-mistral-ais-e3b-series-d-tops-the-list/"
+    },
+    {
+      "title": "“Too little, too late: Germany needs a founder strategy”",
+      "url": "https://www.deutsche-startups.de/2026/12/23/too-little-too-late-deutschland-braucht-eine-gruenderstrategie/"
+    },
+    {
+      "title": "OpenAI puts GPT-6.3 Astra inside ChatGPT for Financial Services",
+      "url": "https://thenextweb.com/news/openai-chatgpt-financial-services-gpt-6-3-astra-search-update"
+    },
+    {
+      "title": "Anthropic: Claude-driven scanner led to 21,337 open-source patches in 11 weeks",
+      "url": "https://aiweekly.co/alerts/anthropic-oss-scanner-85077-reports-21337-patches"
+    },
+    {
+      "title": "Google DeepMind rolls out a real-time security oversight agent",
+      "url": "https://aiweekly.co/alerts/google-deepmind-rolls-out-real-time-security-oversight-agent-cuts-successful"
+    },
+    {
+      "title": "China weighs a rare-earth export ban if the US AI chip bill becomes law",
+      "url": "https://aiweekly.co/alerts/china-weighs-rare-earth-export-ban-if-trump-signs-chip-bill"
+    },
+    {
+      "title": "Podcast: European tech's biggest stories of 2026, from AI agents to EU Inc (Tech.eu)",
+      "url": "https://tech.eu/2026/12/23/european-techs-biggest-stories-of-2026-from-ai-agents-to-eu-inc-and-what-comes-next/"
+    },
+    {
+      "title": "“Where will the 100x returns come from? 4 UK investors on the hype they're questioning for 2027”",
+      "url": "https://techfundingnews.com/investor-predictions-2027-robotics-ipos-us-money/"
+    },
+    {
+      "title": "“Europe's 20 largest equity deals of the year” (Sifted)",
+      "url": "https://sifted.eu/articles/europe-20-largest-equity-deals-2026"
+    },
+    {
+      "title": "Sweden's Einride secures over €18.72 million in non-dilutive financing",
+      "url": "https://www.eu-startups.com/2026/12/swedens-einride-secures-over-e18-72-million-in-non-dilutive-financing-backed-by-a-new-customer-contract/"
+    },
+    {
+      "title": "Anthropic and OpenAI launch new AI models with stronger offensive cyber capabilities",
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
+    }
+  ]
+}
