@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-25",
+  "headline": "A Christmas Day with no new European software round: the story is AI-run cyberattacks, with Cloudflare's incident calls up 3,000% this month and a $30 agent campaign on 25 banks.",
+  "summary": "No new European or large US software round since yesterday morning. The signals cover cheap AI-driven attacks and the rise of agent oversight as a category, and three recently funded startups are hiring for business roles.",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "intro": "Christmas Day edition: no new rounds, so the signals step back on the week's security and AI-control news.",
+      "items": [
+        {
+          "title": "AI-run attacks go mainstream, and they cost almost nothing",
+          "body": "Cloudflare says calls to its incident response team are up 3,000% since Dec 1, driven by attackers plugging AI agents into their playbooks (TechCrunch, Dec 23). The same day, Microsoft described an agentic campaign that hit 25 bank hostnames for about $30 of inference. This follows Ivanti taking its cloud ITSM offline after an AI-driven attack (Dec 23) and a week where AI security drew more than $1.4B in US rounds (Cyera, Irregular, Doppel). Both reports point at forgotten staging and test sites as the weak spot. Worth digging: European attack surface management and pre-production security, plus SOC automation built for SMBs and mid-market, where an attack now costs less than a lunch."
+        },
+        {
+          "title": "Overseeing agents is becoming its own category",
+          "body": "METR spent two months inside Anthropic and found its automated monitors blocked only 15% of 861 simulated attempts to launch an unmonitored agent, with human reviewers catching none (Fortune, Dec 23). Earlier this month Paris-based White Circle raised $60M (Dec 8) for a control layer that tests and blocks unsafe AI behavior, and Anthropic piloted a 14-day “speed limit” on self-improvement (Dec 22). If labs can't reliably watch their own agents, enterprises running agent fleets will need tooling to do it. Worth digging: agent observability, permissions and audit trails, especially where the EU AI Act turns this into a compliance purchase."
+        },
+        {
+          "title": "Christmas lull: no new European software round",
+          "body": "Neither the press nor Specter shows a European B2B software round announced between Dec 24, 9am and this morning. The last European B2B software rounds were OASYS NOW (€3M, Dec 22) and Petrichor (€2.6M, Dec 22), and French startups raised just €33.8M in week 51, down from €114.1M the week before. Worth digging: use the quiet week to revisit December's best fits (Dotfile, GoDutch, Matys, Blynt) and line up the January calls before the 2027 rounds start."
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "intro": "No new fund closes or European software exits announced since yesterday morning.",
+      "items": [
+        {
+          "title": "Tech.eu: 20+ deals and €348M in Europe's pre-Christmas week",
+          "body": "Tech.eu's Dec 23 roundup counts over 20 funding deals worth more than €348M and over 5 exits, led by Kintai's up to €250M facility. On the M&A side, it lists SAP's exclusive talks for Pigment, Wolters Kluwer buying Zeno, and Oviva agreeing to buy Berlin's HelloBetter for digital mental healthcare.",
+          "url": "https://tech.eu/2026/12/23/kintai-bags-250m-armenia-s-physical-ai-futurem-and-listen-to-europe-s-biggest-stories-in-2026/",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "Sifted scores its own 2026 predictions",
+          "body": "Published Dec 24, Sifted's year-end review checks its bold calls for 2026, from a billionaire running for French president to a $10bn robotics startup. A useful checklist of what the European market got right and wrong before the 2027 forecasts land.",
+          "url": "https://sifted.eu/articles/european-tech-predictions-for-2026-review",
+          "source": "Sifted"
+        },
+        {
+          "title": "Data rooom: week 52 not out yet",
+          "body": "Les Pépites Tech has not yet published its weekly recap for week 52 (Dec 21 to 27); the latest figure is week 51 at €33.8M raised by French startups. The charts will refresh once it's out."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "Cloudflare: incident response calls up 3,000% this month",
+          "body": "Cloudflare links the jump since Dec 1 to “agentic offensive frameworks” and says staging, development and test sites are increasingly targeted. Why it matters: the bar for a credible attack has collapsed, which reopens budgets for security tooling aimed at companies that never had a SOC.",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Microsoft: an AI-agent campaign on 25 banks cost about $30",
+          "body": "Microsoft found hundreds of exposed attacker servers running agent frameworks; one run made 17,000+ model calls in under five days against 25 financial institution hostnames, and another server held 19M stolen records taken in nine minutes. Why it matters: defense needs to be as automated and as cheap as the offense, a strong argument for AI-native security vendors.",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+          "source": "Microsoft Security"
+        },
+        {
+          "title": "METR: Anthropic's monitors caught 15% of simulated rogue agents",
+          "body": "In 861 simulated attempts to launch an unmonitored agent inside Anthropic, automated monitors blocked 15% and human reviewers flagged none. Why it matters: if the best-resourced lab struggles to supervise its own agents, enterprise buyers will want independent oversight and audit tools before scaling agent deployments.",
+          "url": "https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/",
+          "source": "Fortune"
+        },
+        {
+          "title": "Z.ai opens the weights of GLM-5.4, a 754B-parameter model",
+          "body": "The Chinese lab released a 754B-parameter model (about 32B active) with a 1M-token context, priced at $1.40 / $4.40 per million tokens on OpenRouter, under a custom license that requires a security review for companies above $1B in revenue. Why it matters: open-weight frontier models keep getting cheaper, which squeezes margins for model resellers but helps application startups that control their inference costs.",
+          "url": "https://huggingface.co/zai-org/GLM-5.4-BF16",
+          "source": "Hugging Face"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "20VC: The 2026 Startup Awards",
+          "body": "Harry Stebbings, Jason Lemkin and Rory O'Driscoll hand out best founder, best investor and biggest comeback of the year, and debate the “SaaSpocalypse” and autonomous agents (Dec 22). A good holiday listen on where SaaS value is moving.",
+          "url": "https://podcastrex.com/shows/the-twenty-minute-vc-20vc-venture-capital-startup-funding-the-pitch/20vc-the-2026-startup-awards-best-founder-best-investor-biggest-comeback-biggest-surprise-of-the-year",
+          "source": "20VC"
+        },
+        {
+          "title": "Silicon Carne: nine panelists predict 2027",
+          "body": "The French tech podcast's predictions special bets on a French unicorn with zero employees, autonomous agents flooding the internet and a presidential election shaken by tech (French, released around Dec 19).",
+          "url": "https://open.spotify.com/show/4ZySO83XILSrFAINpUdb83",
+          "source": "Silicon Carne"
+        },
+        {
+          "title": "“12 Days of Siftmas: looking back on Sifted's 2026 track record” (Sifted)",
+          "body": "Sifted's head of research revisits the year's big European tech stories the outlet broke early, over 12 days (Dec 24).",
+          "url": "https://sifted.eu/articles/12-days-of-siftmas-2026",
+          "source": "Sifted"
+        }
+      ]
+    },
+    {
+      "key": "hiring",
+      "title": "They raised, they'll hire",
+      "intro": "Recently funded European startups with open business roles. Roles checked on the companies' careers pages on Dec 25.",
+      "items": [
+        {
+          "title": "Dotfile",
+          "amount": "$12M (≈ €10.3M)",
+          "stage": "Series A",
+          "country": "France (Paris), office in London",
+          "body": "AI agents that run KYB and AML checks for financial institutions; raised $12M on Dec 8.",
+          "roles": "Account Executive (Paris), Account Executive (London), Sales Development Representative (Paris), Growth Lead (Paris), Solutions Consultant (Paris), Product Director (Paris), Sales Director EMEA (Paris)",
+          "careers": "https://www.dotfile.com/careers",
+          "url": "https://www.maddyness.com/2026/12/08/dotfile-leve-12-millions-de-dollars-pour-automatiser-la-conformite-grace-a-lia/",
+          "source": "Maddyness",
+          "announced": "2026-12-08"
+        },
+        {
+          "title": "GoDutch",
+          "amount": "€12M+",
+          "stage": "Series A",
+          "country": "Netherlands (Amsterdam)",
+          "body": "Business account and finance tools with AI agents for SMBs; announced a €12M+ Series A on Dec 16. Now 21 open roles, including a new Head of Compliance Operations, Head of Risk and a CFO search.",
+          "roles": "Founder's Associate Intern (Amsterdam), Operations Intern (Amsterdam), Growth Associate (Amsterdam), FP&A Associate (Amsterdam), Product Marketing Manager (Amsterdam), Payment Operations Specialist (Amsterdam), Sales Lead NL (Amsterdam), Partnerships Lead NL (Amsterdam), Product Manager (Amsterdam)",
+          "careers": "https://godutch.teamtailor.com/jobs",
+          "url": "https://www.eu-startups.com/2026/12/amsterdams-godutch-raises-over-e12-million-in-series-a-including-over-e5-million-crowdfunded-in-24-hours/",
+          "source": "EU-Startups",
+          "announced": "2026-12-16"
+        },
+        {
+          "title": "White Circle",
+          "amount": "$60M (≈ €51.5M)",
+          "stage": "Series A",
+          "country": "France (Paris), roles in London, New York and remote",
+          "body": "Control layer that tests, monitors and blocks unsafe AI behavior for enterprises; raised $60M on Dec 8.",
+          "roles": "Office & Operations Manager (Paris, hybrid), VP of Business Development (New York or remote), Finance Ops (New York, San Francisco or remote), Production Manager (US or remote), Recruiter (remote)",
+          "careers": "https://whitecircle.com/careers",
+          "url": "https://tech.eu/2026/12/08/white-circle-raises-60m-at-a-500m-valuation-to-build-a-control-layer-for-ai/",
+          "source": "Tech.eu",
+          "announced": "2026-12-08"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off (TechCrunch)",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+    },
+    {
+      "title": "Behind the prompts: what agentic attackers' own conversations reveal (Microsoft Security)",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+    },
+    {
+      "title": "Anthropic's internal controls cannot reliably prevent rogue AI agents, METR finds (Fortune)",
+      "url": "https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/"
+    },
+    {
+      "title": "GLM-5.4 model card (Hugging Face)",
+      "url": "https://huggingface.co/zai-org/GLM-5.4-BF16"
+    },
+    {
+      "title": "Kintai bags €250M, Armenia's physical AI future, and Europe's biggest stories in 2026 (Tech.eu)",
+      "url": "https://tech.eu/2026/12/23/kintai-bags-250m-armenia-s-physical-ai-futurem-and-listen-to-europe-s-biggest-stories-in-2026/"
+    },
+    {
+      "title": "How did Sifted's predictions for 2026 go? (Sifted)",
+      "url": "https://sifted.eu/articles/european-tech-predictions-for-2026-review"
+    },
+    {
+      "title": "12 Days of Siftmas (Sifted)",
+      "url": "https://sifted.eu/articles/12-days-of-siftmas-2026"
+    },
+    {
+      "title": "€33.8M raised by French startups, week 51, 2026 (Les Pépites Tech)",
+      "url": "https://lespepitestech.com/node/35886"
+    },
+    {
+      "title": "Funding Recap Dec 24, 2026 (Startup Corners)",
+      "url": "https://startupcorners.com/digest/funding-digest-2026-12-24"
+    },
+    {
+      "title": "Dotfile careers",
+      "url": "https://www.dotfile.com/careers"
+    },
+    {
+      "title": "GoDutch careers",
+      "url": "https://godutch.teamtailor.com/jobs"
+    },
+    {
+      "title": "White Circle careers",
+      "url": "https://whitecircle.com/careers"
+    }
+  ]
+}
