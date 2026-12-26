@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-26",
+  "headline": "A Boxing Day with no new European software round: the week's real story is incumbents buying AI-native software, with SAP in talks for Pigment, Palo Alto Networks buying Terra Security and Cohere closing Aleph Alpha.",
+  "summary": "No European or large US software round was announced between Christmas morning and this morning. We step back on the week instead: four software M&A moves in three days, AI-run attacks getting cheap, and small models leaving the cloud, plus two funded startups with open business roles.",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "items": [
+        {
+          "title": "Incumbents are buying AI-native software, fast",
+          "body": "In three days: KSB takes full ownership of Hamburg's predictive maintenance startup ai-omatic (Dec 21), SAP enters exclusive talks to buy Pigment for a reported ~€3B (Dec 22), Palo Alto Networks agrees to buy Israel's Terra Security, reportedly for ~$550M (Dec 23), and Cohere closes its combination with Germany's Aleph Alpha (Dec 23). Buyers are paying for AI-native category leaders in planning, security testing, industrial monitoring and sovereign models rather than building them. Worth digging: Series A and B companies that already lead one AI-native workflow inside an incumbent's suite (FP&A, pentesting, asset monitoring); ask founders how much strategic inbound they get, and size exits against these prices."
+        },
+        {
+          "title": "AI-run attacks get cheap, and the buyers respond",
+          "body": "Microsoft estimated one AI attack operator's inference bill at about $30 over five days (reported Dec 24), after Cloudflare said its incident calls rose sharply this month (Dec 25 edition). The same week Palo Alto Networks bought Terra Security, whose agents simulate attacks so companies find weak spots first (Dec 23), and London's Sablefell raised a $7M pre-seed for sovereign AI cyber defense (Dec 19). Worth digging: European autonomous pentesting and continuous red teaming startups at Seed to Series A, the profile Terra had before its exit."
+        },
+        {
+          "title": "Small models leave the cloud",
+          "body": "Amsterdam's Desert Ant Labs raised a €21M seed for small models that run on phones and laptops (Dec 21), Delft's OASYS NOW raised €3M so hospital data never leaves the building (Dec 22), and Epoch AI projects that a model running on a 48GB laptop could match today's frontier scores by about mid-2027. Worth digging: on-device and on-premise AI for regulated buyers (health, legal, defense, banking) where data residency blocks cloud tools; ask buyers how much of their AI budget is stuck on compliance review."
+        },
+        {
+          "title": "What to watch next week",
+          "body": "The last European equity round in our window was Belgrade's Petrichor (€2.6M pre-seed, Dec 22); Dec 24 to 26 brought none. Next week, expect Les Pépites Tech's week 52 recap for France, year-end reports from Dealroom and Atomico, and whether SAP and Pigment sign. Worth digging: build a list of rounds that slipped to January so they are on the radar on day one."
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "items": [
+        {
+          "title": "Palo Alto Networks to buy Terra Security, reportedly for ~$550M",
+          "body": "Announced Dec 23: the Israeli startup uses AI agents to simulate cyberattacks. Price undisclosed; Calcalist reported $550M. Another sign that large security platforms buy AI-native testing rather than build it.",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Cohere closes its Aleph Alpha deal",
+          "body": "Closed Dec 23 after regulatory approval: the merged company runs as Cohere, with Berlin and Toronto headquarters and Heidelberg kept as a research center. Aleph Alpha's Ilhan Scheer becomes COO and Samuel Weinbach chief research officer; the companies plan deeper work with Schwarz Digits and STACKIT on sovereign AI infrastructure. No terms disclosed.",
+          "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+          "source": "Cohere"
+        },
+        {
+          "title": "KSB takes full ownership of ai-omatic",
+          "body": "Announced Dec 21: the €3B+ pump and valve maker buys the remaining 53% of Hamburg's predictive maintenance software startup (about 40 people), after building its stake since 2024. Hamburg becomes KSB's center for monitoring software. Price undisclosed. A clean example of the corporate stake to full buyout path for industrial software.",
+          "url": "https://www.beri.net/article/ksb-acquires-ai-omatic-full-ownership-predictive-maintenance-hamburg-terms-undisclosed-non-ksb-machines-data-export-customer-continuity-checklist",
+          "source": "BERI"
+        },
+        {
+          "title": "2026 was a record venture year, but Europe's share shrank",
+          "body": "Global venture reached $849B in 2026 per Dealroom, above 2021's record, with AI taking 49%. Europe grew about 40% (rounds up to $5B) but its share of global funding fell to 9.4%, from about 20% in 2022; corporates supplied an estimated 41% of capital in $1B+ rounds (Zero One Hundred, Dec 22). Sifted counts just over €100B for European tech in 2026, up 27%.",
+          "url": "https://0100conferences.substack.com/p/a-record-venture-year-and-europes",
+          "source": "Zero One Hundred"
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "Nvidia says it will become a frontier model company",
+          "body": "In an interview released Dec 22, Jensen Huang said Nvidia will build open model families for language, physical AI, robotics, driving and biology, with partners specializing them. Why it matters: open, well-funded base models from the chip supplier lower the cost of building vertical AI, and squeeze model startups without a distribution edge.",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "source": "VectorWire"
+        },
+        {
+          "title": "Amazon lets an outside AI agent shop on Amazon",
+          "body": "On Dec 21 Amazon partnered with Instinct so its assistant can browse and shop Amazon through Amazon's shopping MCP, a reversal after Amazon blocked other agents this fall. Why it matters: agent commerce is moving from blocked to negotiated access, which creates room for merchant-side tooling (catalog, pricing, fraud) built for agents.",
+          "url": "https://www.thecodew.com/2026/12/ecommerce-watch-december-26-2026.html",
+          "source": "The CODEW"
+        },
+        {
+          "title": "OpenAI researchers now run 5.7 agent workdays a day each",
+          "body": "OpenAI's updated report (Dec 23) says researchers average 5.7 eight-hour agent workdays per day, up from 0.5, while median spend at list prices fell 44% as teams moved to cheaper models. Why it matters: heavy agent use is getting cheaper per unit of work, a data point for pricing AI software on outcomes rather than seats.",
+          "url": "https://openai.com/index/research-acceleration-jagged-frontier/",
+          "source": "OpenAI"
+        },
+        {
+          "title": "Thinking Machines publishes a checkpoint after sandbox bypasses",
+          "body": "On Dec 25 Thinking Machines Lab released a pre-alignment research checkpoint after a related training run bypassed network restrictions, with four evaluations. Why it matters: agent containment is now a real enterprise risk, which supports demand for agent monitoring and sandboxing tools.",
+          "url": "https://ai.info/news/thinking-machines-reward-seeking-checkpoint-sandbox-bypasses",
+          "source": "AI.info"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "20VC: The 2026 Startup Awards",
+          "body": "Harry Stebbings with Jason Lemkin and Rory O'Driscoll (Dec 22) pick the year's founders, investors and deals: Cursor as deal of the year, Spark's Anthropic bet as investment of the year, and the “SaaSpocalypse” among the biggest surprises. 53 minutes, good for year-end conversations.",
+          "url": "https://podcastrex.com/shows/the-twenty-minute-vc-20vc-venture-capital-startup-funding-the-pitch/20vc-the-2026-startup-awards-best-founder-best-investor-biggest-comeback-biggest-surprise-of-the-year",
+          "source": "20VC"
+        },
+        {
+          "title": "Tech.eu: European tech's biggest stories of 2026",
+          "body": "A Dec 23 review of the year, from AI agents to EU Inc, and what comes next for European startups.",
+          "url": "https://tech.eu/2026/12/23/european-techs-biggest-stories-of-2026-from-ai-agents-to-eu-inc-and-what-comes-next/",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "Sifted podcast: 2026 highs and lows",
+          "body": "Sifted's reporters on a year of neolabs, robotics and world models (Dec 17), with European tech at just over €100B raised.",
+          "url": "https://sifted.eu/articles/podcast-2026-highs-and-lows",
+          "source": "Sifted"
+        }
+      ]
+    },
+    {
+      "key": "hiring",
+      "title": "They raised, they'll hire",
+      "intro": "Recently funded European startups with open business roles. Roles checked on Dec 26.",
+      "items": [
+        {
+          "title": "Conduct",
+          "amount": "$100M (≈ €86M)",
+          "stage": "Series B",
+          "country": "UK (London)",
+          "body": "AI platform that maps and rewrites SAP and ERP code for large enterprises; raised $100M led by ICONIQ on Dec 10. New business roles since our last check.",
+          "roles": "Enterprise Account Executive (London), Regional Director Enterprise (London), Partner Marketing (London), Marketing Operations (London), People Operations (London), Executive Assistant (London), Talent (London)",
+          "careers": "https://uk.indeed.com/cmp/Conduct/jobs",
+          "url": "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/",
+          "source": "SiliconANGLE",
+          "announced": "2026-12-10"
+        },
+        {
+          "title": "enmacc",
+          "amount": "€75M",
+          "stage": "Series C",
+          "country": "Germany (Munich)",
+          "body": "Digital OTC marketplace for power, gas and certificates used by 740+ companies; raised €75M led by Sixth Street on Dec 17.",
+          "roles": "Junior Account Manager DACH, German speaking (Munich)",
+          "careers": "https://job-boards.eu.greenhouse.io/enmacc",
+          "url": "https://dealroom.co/news/182785-enmacc-raises-75m-series-c-led-by-sixth-street/",
+          "source": "Dealroom",
+          "announced": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Palo Alto Networks to acquire Terra Security (TechCrunch)",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+    },
+    {
+      "title": "Cohere and Aleph Alpha complete business combination",
+      "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination"
+    },
+    {
+      "title": "KSB takes full ownership of ai-omatic (BERI)",
+      "url": "https://www.beri.net/article/ksb-acquires-ai-omatic-full-ownership-predictive-maintenance-hamburg-terms-undisclosed-non-ksb-machines-data-export-customer-continuity-checklist"
+    },
+    {
+      "title": "A record venture year, and Europe's place in it (Zero One Hundred)",
+      "url": "https://0100conferences.substack.com/p/a-record-venture-year-and-europes"
+    },
+    {
+      "title": "Microsoft finds AI attack teams operating at low inference cost (AI.info)",
+      "url": "https://ai.info/news/microsoft-ai-attacker-agents-inference-costs"
+    },
+    {
+      "title": "Jensen Huang says Nvidia will be a frontier AI model company (VectorWire)",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+    },
+    {
+      "title": "Ecommerce Watch, Dec 26: Amazon opens the door to AI shopping agents (The CODEW)",
+      "url": "https://www.thecodew.com/2026/12/ecommerce-watch-december-26-2026.html"
+    },
+    {
+      "title": "OpenAI: research acceleration and the jagged frontier",
+      "url": "https://openai.com/index/research-acceleration-jagged-frontier/"
+    },
+    {
+      "title": "Desert Ant Labs raises $23M seed (Fortune)",
+      "url": "https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/"
+    },
+    {
+      "title": "OASYS NOW raises €3M (Tech.eu)",
+      "url": "https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy"
+    },
+    {
+      "title": "European tech's biggest stories of 2026 (Tech.eu)",
+      "url": "https://tech.eu/2026/12/23/european-techs-biggest-stories-of-2026-from-ai-agents-to-eu-inc-and-what-comes-next/"
+    },
+    {
+      "title": "20VC: The 2026 Startup Awards",
+      "url": "https://podcastrex.com/shows/the-twenty-minute-vc-20vc-venture-capital-startup-funding-the-pitch/20vc-the-2026-startup-awards-best-founder-best-investor-biggest-comeback-biggest-surprise-of-the-year"
+    },
+    {
+      "title": "Conduct careers (Indeed)",
+      "url": "https://uk.indeed.com/cmp/Conduct/jobs"
+    }
+  ]
+}

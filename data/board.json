@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "companies": [
   {
    "name": "Petrichor",
@@ -142,7 +142,7 @@
    "country": "Germany (Munich)",
    "careers": "https://job-boards.eu.greenhouse.io/enmacc",
    "verified": true,
-   "roles": "Junior Account Manager DACH (Munich), Senior International Account Manager (London), Account Manager Italy (Italy), Digital Growth Marketer (Munich), Finance Director (Munich), Head of Trading (Munich or London), Legal Counsel (Munich)"
+   "roles": "Junior Account Manager DACH, German speaking (Munich)"
   },
   {
    "name": "KIME",
@@ -350,7 +350,7 @@
    "country": "UK (London)",
    "careers": "https://builtinlondon.uk/company/conduct-conductai/jobs",
    "verified": true,
-   "roles": "Graduate Deployment Strategist (London), Deployment Strategist (London), Enterprise Account Executive (London), Regional Director Enterprise (London), Deal Lead, Analyst Relations, Content Strategist, Executive Assistant (London), Talent Operations (London)"
+   "roles": "Enterprise Account Executive (London), Regional Director Enterprise (London), Partner Marketing (London), Marketing Operations (London), People Operations (London), Executive Assistant (London), Talent (London)"
   },
   {
    "name": "Rematiq",
