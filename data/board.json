@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "companies": [
   {
    "name": "Petrichor",
@@ -233,7 +233,7 @@
    "country": "Italy (Milan)",
    "careers": "https://jobs.ashbyhq.com/sibill",
    "verified": true,
-   "roles": "Business Development Representative (Milan), Sales & Partnership Developer (Milan), Account Executive Inbound (Milan), Revenue Operations Specialist (Milan), Product Marketing Manager (Milan), BDR Team Leader (Milan), Office Manager & Executive Assistant (Milan), Senior Product Manager (Italy, remote)"
+   "roles": "Sales & Partnership Developer (Milan), Business Development Representative (Milan), Account Executive Inbound (Milan), BDR Team Leader (Milan), Revenue Operations Specialist (Milan), Product Marketing Manager (Milan), Office Manager & Executive Assistant (Milan), Senior Product Manager (Italy, remote)"
   },
   {
    "name": "BEO",
@@ -246,7 +246,7 @@
    "country": "Germany (Munich)",
    "careers": "https://jobs.ashbyhq.com/beo-energy",
    "verified": true,
-   "roles": "Entrepreneur in Residence, Intern (Munich), Business Development Representative (Munich), Brand & Marketing Lead (Munich), Technical Operations Manager (Munich)"
+   "roles": "Entrepreneur in Residence, Intern (Munich), Business Development Representative (Munich), Brand & Marketing Lead (Munich), Technical Operations Manager (Munich), Grid Manager (Munich), Technical Product Manager (Munich)"
   },
   {
    "name": "assemblean",

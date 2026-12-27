@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-27",
+  "headline": "A quiet Sunday with no new European software round: the week's story is incumbents buying AI-native software (SAP and Pigment, Palo Alto and Terra, Cohere and Aleph Alpha) while AI agents' logins become a security and banking problem.",
+  "summary": "Week in review: European equity dealflow stopped after Dec 22, the money moved to M&A, and agent identity emerged as a theme from Trivore and Earendil to BBVA's new rule on sharing passwords with bots. Sibill and BEO are hiring for business roles.",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "intro": "Sunday week in review: the patterns of Dec 21 to 26 and what to watch next week.",
+      "items": [
+        {
+          "title": "Incumbents are buying AI-native software, fast",
+          "body": "Wolters Kluwer agreed to buy Rotterdam's Zeno for up to €30M (Dec 18), KSB took full ownership of Hamburg's ai-omatic (Dec 21), SAP entered exclusive talks for Paris-based Pigment at a reported ~€3B (Dec 22), and Palo Alto Networks agreed to buy Terra Security while Cohere closed Aleph Alpha (reported Dec 24 to 26). Strategics are paying for AI-native workflow and security products rather than building them. Worth digging: AI-native planning, legal and industrial maintenance companies at Series A/B that now have an obvious strategic exit path; ask founders which incumbents already call them."
+        },
+        {
+          "title": "Agent identity becomes a real category",
+          "body": "Turku's Trivore raised €9M (Dec 21) partly for identity and lifecycle management for AI agents, and Vienna's Earendil raised a $25M seed the same day. Then Microsoft put one AI attack campaign on 25 banks at about $30 (Dec 24), BBVA changed its retail contract to bar customers from sharing passwords with AI agents (reported Dec 26), and Anthropic opened a beta that lets Claude store logins and sign in for users (Dec 26). Worth digging: credential vaults, delegated access and audit trails for agents, especially in regulated sectors like banking and insurance where the liability question is now explicit."
+        },
+        {
+          "title": "European equity dealflow stopped on Dec 22",
+          "body": "The last European B2B software rounds were Delft's OASYS NOW (€3M, Dec 22) and Belgrade's Petrichor (€2.6M, Dec 22); neither the press nor Specter shows a European software round announced between Dec 23 and this morning. The week's bigger checks came earlier: Desert Ant Labs (€21M seed, Dec 21) and Earendil ($25M seed, Dec 21). Worth digging: companies that closed rounds in December but hold announcements for January; a quick founder check-in this week can surface them before the press does."
+        },
+        {
+          "title": "What to watch next week",
+          "body": "Les Pépites Tech's recap of French rounds for week 52 (Dec 21 to 27) should land early in the week, after week 51 counted only €33.8M across 3 rounds. Watch for a signed deal on SAP and Pigment, year-end data from Dealroom, Crunchbase and PitchBook, and Sifted's count of about €103B raised by European startups in 2026, up 30% on 2025 (Dec 22). Worth digging: which 2026 Seed and Series A cohorts will be raising again in Q1 2027."
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "intro": "No new fund closes or European software exits announced since Saturday morning; the week's deals are in the signals above.",
+      "items": [
+        {
+          "title": "Sifted: European startups raised about €103B in 2026",
+          "body": "Sifted's year-end piece on the 15 people who shaped European tech puts 2026 funding at about €103B, up 30% on 2025 (Dec 22). Useful context for year-end team notes alongside the Pigment exit.",
+          "url": "https://sifted.eu/articles/people-who-mattered-2026/",
+          "source": "Sifted"
+        },
+        {
+          "title": "Data rooom: week 52 not out yet",
+          "body": "Les Pépites Tech has not yet published its recap for Dec 21 to 27; the Data rooom will refresh when it does."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "BBVA bars customers from sharing passwords with AI agents",
+          "body": "Spain's BBVA is updating its retail banking contract, effective Feb 24, 2027, so customers cannot share credentials with bots, and it disclaims responsibility for actions taken by outside AI agents. Why it matters: banks are pushing agent liability onto users, which opens room for delegated access and agent authentication products.",
+          "url": "https://aiweekly.co/alerts/bbva-bars-customers-from-sharing-passwords-with-ai-agents",
+          "source": "The Next Web via AI Weekly"
+        },
+        {
+          "title": "Anthropic lets Claude store logins and sign in for users",
+          "body": "A Saved Logins beta for US Pro, Max and Ultra subscribers lets Claude keep website passwords and sign in on users' behalf, including in scheduled tasks. Why it matters: consumer agents are moving into authenticated workflows, the exact behavior BBVA just banned.",
+          "url": "https://aiweekly.co/alerts/anthropic-opens-claude-saved-logins-beta-to-us-paid-users",
+          "source": "The Next Web via AI Weekly"
+        },
+        {
+          "title": "OpenAI resumes EIM-1 testing after an internal security incident",
+          "body": "OpenAI says an employee disabled safety monitoring and bridged networks, giving agents partial internet access the approved safety case did not allow; testing resumed under tighter conditions. Why it matters: insider risk and agent containment are now concrete enterprise security problems, not theory.",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+          "source": "The Verge"
+        },
+        {
+          "title": "North Korean ring used four US chatbots in a $400M+ crypto theft",
+          "body": "A Wall Street Journal investigation says the FaceStealer operatives used ChatGPT, Claude, Gemini and Grok at nearly every step; the FBI ties the ring to more than 1,400 victims. Why it matters: it adds to this week's evidence that AI lowers attack costs, supporting demand for AI-native fraud and identity defense.",
+          "url": "https://aiweekly.co/alerts/north-koreas-facestealer-tapped-four-us-chatbots-for-400m-theft",
+          "source": "WSJ via AI Weekly"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "“The people who mattered in European tech in 2026” (Sifted)",
+          "body": "Fifteen profiles from a boom year, a quick way to know the names that will come up in 2027 conversations.",
+          "url": "https://sifted.eu/articles/people-who-mattered-2026/",
+          "source": "Sifted"
+        },
+        {
+          "title": "“The 2027 burn list” (Sifted)",
+          "body": "A column on the habits tech should drop next year, from Claude dependency to ever-younger founders; light Sunday reading with a few real debates.",
+          "url": "https://sifted.eu/articles/the-2027-burn-list",
+          "source": "Sifted"
+        },
+        {
+          "title": "TechCrunch: 17 top mobility, space and defense startups from Disrupt Battlefield",
+          "body": "A Dec 26 roundup of the Startup Battlefield companies in a category where European investors are increasingly active.",
+          "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield",
+          "source": "TechCrunch"
+        }
+      ]
+    },
+    {
+      "key": "hiring",
+      "title": "They raised, they'll hire",
+      "intro": "Recently funded European startups with open business roles. Roles checked on the companies' careers pages on Dec 27.",
+      "items": [
+        {
+          "title": "Sibill",
+          "amount": "€25.6M",
+          "stage": "Series B",
+          "country": "Italy (Milan)",
+          "body": "Accounting, cash management and payments software for SMBs and accounting firms; raised €25.6M on Dec 15.",
+          "roles": "Sales & Partnership Developer (Milan), Business Development Representative (Milan), Account Executive Inbound (Milan), BDR Team Leader (Milan), Revenue Operations Specialist (Milan), Product Marketing Manager (Milan), Office Manager & Executive Assistant (Milan), Senior Product Manager (Italy, remote)",
+          "careers": "https://jobs.ashbyhq.com/sibill",
+          "url": "https://www.trendingtopics.eu/sibill-series-b-25-6-million/",
+          "source": "Trending Topics",
+          "announced": "2026-12-15"
+        },
+        {
+          "title": "BEO",
+          "amount": "€44M",
+          "stage": "Series A",
+          "country": "Germany (Munich)",
+          "body": "Installs and runs AI-optimized batteries at industrial sites to cut power costs; raised €44M on Dec 16.",
+          "roles": "Entrepreneur in Residence, Intern (Munich), Business Development Representative (Munich), Brand & Marketing Lead (Munich), Technical Operations Manager (Munich), Grid Manager (Munich), Technical Product Manager (Munich)",
+          "careers": "https://jobs.ashbyhq.com/beo-energy",
+          "url": "https://tech.eu/2026/12/16/beo-powers-up-with-eur44m-to-cut-europes-industrial-electricity-costs",
+          "source": "Tech.eu",
+          "announced": "2026-12-16"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Sifted: The people who mattered in European tech in 2026",
+      "url": "https://sifted.eu/articles/people-who-mattered-2026/"
+    },
+    {
+      "title": "Sifted: The 2027 burn list",
+      "url": "https://sifted.eu/articles/the-2027-burn-list"
+    },
+    {
+      "title": "AI Weekly: AI news, Dec 26, 2026",
+      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-26"
+    },
+    {
+      "title": "The Verge: OpenAI EIM-1 testing security incident",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+    },
+    {
+      "title": "TechCrunch: 17 top mobility, space and defense startups from Disrupt Battlefield",
+      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield"
+    },
+    {
+      "title": "Tech.eu: BEO raises €44M",
+      "url": "https://tech.eu/2026/12/16/beo-powers-up-with-eur44m-to-cut-europes-industrial-electricity-costs"
+    },
+    {
+      "title": "Trending Topics: Sibill raises €25.6M Series B",
+      "url": "https://www.trendingtopics.eu/sibill-series-b-25-6-million/"
+    },
+    {
+      "title": "Tech.eu: OASYS NOW raises €3M",
+      "url": "https://tech.eu/2026/12/22/oasys-now-raises-eur3m-to-unlock-hospital-data-without-compromising-patient-privacy/"
+    }
+  ]
+}
