@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-28",
+  "headline": "No new European software round on the Monday after Christmas: the story is AI-run attacks reaching ERP and developer tools, with 50+ Chinese payment firms hit through their ERP on Christmas Eve and Mistral disclosing an intrusion into its Vibe coding sandboxes.",
+  "summary": "Neither the press nor Specter shows a European B2B software round announced since Sunday morning, so today leans on signals: AI attacks are moving from bank fraud to ERP payment flows and dev sandboxes, and compute geopolitics tightens on Jan 2. KIME and Gojiberry are hiring for business roles.",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "items": [
+        {
+          "title": "AI-run attacks move from bank fraud to ERP payment flows and dev sandboxes",
+          "body": "On the night of Dec 24, attackers using AI tools broke into the ERP and office systems of 50+ Chinese third-party payment firms (mostly Kingdee and Yonyou customers) and sent unauthorized payment instructions to banks; Kingdee told clients to pause direct bank-linked payments (Bloomberg/Caixin, Dec 27). The same day Mistral disclosed that an intruder reached some Vibe coding sandboxes, with possible exposure of session content and source code (Bloomberg, Dec 27), and Singapore tied a 1.1M-person breach to offensive AI frameworks (Dec 27). This follows Ivanti pulling its cloud ITSM offline (Dec 22), Cloudflare's 3,000% jump in incident calls and Microsoft's $30 agent campaign on 25 banks (Dec 23). Worth digging: controls between ERP and bank (payment instruction verification, approval workflows, anomaly detection on outgoing payments) and sandbox security for AI coding tools; ask European CFO-stack and treasury startups whether customers now ask for this."
+        },
+        {
+          "title": "Agent identity: the fix everyone is reaching for",
+          "body": "Kingdee's answer to the Dec 24 attacks was extra verification before payments leave the ERP (Dec 25), Chinese banks added approval steps on corporate transfers, and BBVA barred customers from sharing passwords with AI agents (reported Dec 26). Finland's Trivore raised €9M from Viking Growth (Dec 21 to 22) partly to grow Trivore Agent Control, which manages identities and permissions for AI agents. Worth digging: European identity and access players adding agent controls, and Seed to Series A companies selling delegated access, credential vaults or audit trails for agents into banks and mid-market finance teams."
+        },
+        {
+          "title": "Compute gets more political on Jan 2",
+          "body": "The US Export Controls Modernization Act became law without Trump's signature and takes effect on Jan 2, banning exports of Nvidia's Blackwell chips to China (NBC, Dec 27); SK hynix started mass production of HBM4E the same day, and SoftBank paused the IPO of SB Energy, which is building a data center campus for OpenAI (Bloomberg, Dec 27). Scarce, political compute favors software that does more with less, like Amsterdam's Desert Ant Labs (€21M seed for on-device models, Dec 21). Worth digging: inference optimization and small model companies in Europe, and whether enterprise buyers now weigh compute supply risk in vendor choice."
+        },
+        {
+          "title": "Holiday freeze continues: last European software rounds were on Dec 22",
+          "body": "Neither the press nor Specter shows a European B2B software round announced between Dec 23 and this morning. Tech.eu's recap published today counts 20+ deals and €348.5M for the pre-Christmas week, but €250M of that is Kintai's debt line and AI rounds add up to only €46.9M. Worth digging: rounds closed in December but held for January announcements; a founder check-in this week can surface them first."
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "intro": "No new fund close or European software exit announced since Sunday morning.",
+      "items": [
+        {
+          "title": "Tech.eu: €348.5M across 20+ deals in Europe's pre-Christmas week",
+          "body": "Fintech took €250.2M (almost all Kintai's debt facility), AI €46.9M (Earendil, Desert Ant Labs) and transportation €19.2M (Einride). The recap also lists six exits, including Wolters Kluwer buying Zeno, team.blue taking a majority stake in Austria's OtterlyAI, Oviva agreeing to buy HelloBetter and the Advent and Generation carve-out of Transporeon from Trimble.",
+          "url": "https://tech.eu/2026/12/28/european-tech-weekly-recap-over-eur18b-invested-across-85-deals",
+          "source": "Tech.eu"
+        },
+        {
+          "title": "Data rooom: week 52 not out yet",
+          "body": "Les Pépites Tech has not yet published its recap of French rounds for Dec 21 to 27; the Data rooom will refresh when it does."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "AI-assisted attack hits 50+ Chinese payment firms through their ERP",
+          "body": "Attackers exploited flaws in Kingdee and Yonyou ERP and office automation systems to send unauthorized payment instructions to banks; one firm lost several million yuan, and Caixin calls it the first mainland case in a global wave of AI-assisted attacks on financial systems since late September. Why it matters: the ERP-to-bank link is now an attack surface, and finance software vendors will be asked for stronger payment controls.",
+          "url": "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html",
+          "source": "Bloomberg via Business Standard"
+        },
+        {
+          "title": "Mistral discloses unauthorized access to Vibe coding sandboxes",
+          "body": "An intruder reached some sandboxes created Nov 3 to 4; Mistral says the intrusion was contained but session content and source code may have been exposed. Why it matters: Europe's flagship AI lab now has a security incident to explain to enterprise buyers, and coding agent sandboxes join the list of assets CISOs must audit.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+          "source": "Bloomberg"
+        },
+        {
+          "title": "US chip export bill becomes law without Trump's signature",
+          "body": "The Export Controls Modernization Act takes effect on Jan 2, requires notice to Congress on China chip approvals and bans exports of Nvidia's Blackwell chips to China. Why it matters: compute supply stays political into 2027, which supports efficiency plays and keeps sovereignty in European AI buying decisions.",
+          "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+          "source": "NBC News"
+        },
+        {
+          "title": "Meta's news licensing deals top $100M a year",
+          "body": "Testimony in a publisher's copyright case puts Meta's news deals above a $100M annual run rate, with separate prices for real-time AI use and archive training. Why it matters: content licensing is becoming a real cost line for AI products, and a revenue line for data owners.",
+          "url": "https://ai.info/news/meta-news-licensing-deals-100-million-annual-rate",
+          "source": "ai.info"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "“AI companies are raising billions for products few want” (Sifted)",
+          "body": "A sharp year-end look at the gap between AI funding and real usage in Europe; useful filter questions for Q1 dealflow.",
+          "url": "https://sifted.eu/articles/ai-companies-are-raising-billions-for-products-nobody-wants/",
+          "source": "Sifted"
+        },
+        {
+          "title": "“The 2026 Stratechery Year in Review” (Stratechery)",
+          "body": "Ben Thompson's recap of the year's biggest tech stories, from AI computers to the agent transition, before his winter break.",
+          "url": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
+          "source": "Stratechery"
+        }
+      ]
+    },
+    {
+      "key": "hiring",
+      "title": "They raised, they'll hire",
+      "intro": "Recently funded European startups with open business roles. Roles checked on Dec 28.",
+      "items": [
+        {
+          "title": "Gojiberry",
+          "amount": "$4M (≈ €3.4M)",
+          "stage": "Seed",
+          "country": "France (Paris), remote across Europe",
+          "body": "AI sales agent that finds high-intent B2B leads and runs multichannel outreach; raised a $4M seed backed by Y Combinator, announced Dec 16, after reaching $5M ARR.",
+          "roles": "Founding Sales, Europe (remote), Inbound SDR, Europe (remote), Sales Development Representative (remote), Account Executive, AI / GTM (US, remote)",
+          "careers": "https://www.ycombinator.com/companies/gojiberry-ai/jobs",
+          "url": "https://theaiinsider.tech/2026/12/16/y-combinator-backs-gojiberry-with-4m-seed-round-for-its-ai-sales-agent/",
+          "source": "The AI Insider",
+          "announced": "2026-12-16"
+        },
+        {
+          "title": "KIME",
+          "amount": "€5.8M",
+          "stage": "Seed",
+          "country": "Denmark (Copenhagen), office in Stockholm",
+          "body": "Helps brands show up in answers from AI assistants like ChatGPT, Claude and Gemini; raised a €5.8M seed announced Dec 17.",
+          "roles": "Business Development Representative (Stockholm), Account Executive (Copenhagen or Stockholm), Marketing Lead (Copenhagen or Stockholm), RevOps Lead (Copenhagen or Stockholm), Performance Marketer / AI Ads Strategist (Copenhagen or Stockholm), GEO Specialist / AI Strategist (Copenhagen or Stockholm)",
+          "careers": "https://www.thehub.io/startups/kime",
+          "url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+          "source": "Tech.eu",
+          "announced": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "AI-driven cyberattacks hit China's payment firms on Christmas Eve (Bloomberg via Business Standard)",
+      "url": "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html"
+    },
+    {
+      "title": "France's Mistral AI suffered cyberattack in November, AFP says (Bloomberg)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says"
+    },
+    {
+      "title": "Trump won't sign AI chip export bill (NBC News)",
+      "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
+    },
+    {
+      "title": "European tech weekly recap: Over €348.5M invested across 20+ deals (Tech.eu)",
+      "url": "https://tech.eu/2026/12/28/european-tech-weekly-recap-over-eur18b-invested-across-85-deals"
+    },
+    {
+      "title": "Viking Growth invests €9M in Trivore (Biometric Update)",
+      "url": "https://www.biometricupdate.com/202612/viking-growth-invests-e9m-in-trivore-to-expand-european-identity-security-business"
+    },
+    {
+      "title": "The Daily, Dec 27, 2026 (ai.info)",
+      "url": "https://ai.info/daily/2026-12-27"
+    },
+    {
+      "title": "AI News Today (AI Weekly)",
+      "url": "https://aiweekly.co/ai-news-today"
+    },
+    {
+      "title": "Y Combinator backs Gojiberry with $4M seed (The AI Insider)",
+      "url": "https://theaiinsider.tech/2026/12/16/y-combinator-backs-gojiberry-with-4m-seed-round-for-its-ai-sales-agent/"
+    },
+    {
+      "title": "KIME raises €5.8M (Tech.eu)",
+      "url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/"
+    }
+  ]
+}
