@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-29",
+  "headline": "The holiday freeze holds with no new European software round, while Sifted's year-end count shows 2026 European exits down 21% but at higher prices, and Microsoft ships GPT-6.3 Astra and Claude Opus 5.6 into Copilot.",
+  "summary": "A quiet Tuesday for rounds: the story is consolidation (fewer, bigger European exits) and frontier models flowing straight into incumbent suites, plus all three big AI labs now blocking AI-assisted code-breaking. Fonio is still hiring across sales and customer success, with new roles for France, Poland and Brazil.",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "items": [
+        {
+          "title": "European exits: fewer deals, bigger checks",
+          "body": "Sifted counts 704 European startup exits in 2026, down 21% from 894 in 2025, but the companies that sold fetched more (Dec 29). The last ten days fit the pattern: SAP in exclusive talks for Pigment at a reported ~€3B (Dec 23), Wolters Kluwer buying Rotterdam's Zeno for up to €30M (Dec 24), Palo Alto Networks taking Terra Security for a reported ~$550M and Cohere closing Aleph Alpha (Dec 26). Worth digging: Series A/B AI-native workflow software in categories where a suite vendor (SAP, Wolters Kluwer, Palo Alto) has a visible gap."
+        },
+        {
+          "title": "Frontier models now ship inside the incumbent suite within days",
+          "body": "On Dec 28, Microsoft added OpenAI's GPT-6.3 Astra and Anthropic's Claude Opus 5.6 and Sonnet 5.6 to Microsoft 365 Copilot, Copilot Studio, Foundry and GitHub Copilot, less than a week after Anthropic released the 5.6 models (Dec 22) and OpenAI pushed GPT-6.3 Astra into financial services (Dec 24). Worth digging: for European vertical AI apps, the model is no longer the moat; ask founders what they own that Copilot cannot copy (proprietary workflow data, integrations, regulated distribution)."
+        },
+        {
+          "title": "AI labs lock down code-breaking: post-quantum becomes a budget line",
+          "body": "Google added cryptanalysis safeguards to Gemini 4 Carbon and Neon on Dec 27, after Anthropic and OpenAI flagged weaknesses in some internet cryptography (Dec 5) and Anthropic banned using Claude to break widely used cryptography (Dec 8), all following the NSA's Dec 2 advisory to speed up post-quantum migration. Worth digging: European cybersecurity startups doing cryptographic inventory and post-quantum migration for banks, telcos and critical infrastructure, a regulated buying trigger that lands in 2027 budgets."
+        },
+        {
+          "title": "Holiday freeze: still no European software round in thesis",
+          "body": "The only European rounds published on Dec 28 were two small Nordic deals (Crowdster's €1.68M for real estate crowdlending, SomebodyMakeIt's €570K), and Les Pépites Tech has not yet published its week 52 recap. The last thesis-relevant European rounds date from Dec 22 (OASYS NOW, Audro). Worth digging: use the quiet week to prepare January sourcing lists; deal announcements usually resume around Jan 5 to 7."
+        }
+      ]
+    },
+    {
+      "key": "eu",
+      "title": "Europe rounds",
+      "intro": "Holiday freeze: no European B2B software round at Seed to Series B between Dec 28, 9am and this morning. One small AI deal, listed for completeness.",
+      "items": [
+        {
+          "title": "SomebodyMakeIt",
+          "amount": "€570K (total funding)",
+          "stage": "Pre-seed",
+          "country": "Norway (Oslo)",
+          "investors": "Innovation Norway, Random Ventures, Peter Vesterbacka and angels from Norway, Finland and Sweden",
+          "body": "AI platform that connects consumer brands with producers and sales partners to launch products. Fit: low; a B2B marketplace rather than core software, and a very small round.",
+          "url": "https://www.eu-startups.com/2026/12/oslo-based-somebodymakeit-raises-e570k-in-total-funding-backed-by-angry-birds-peter-vesterbacka/",
+          "source": "EU-Startups",
+          "announced": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "key": "us",
+      "title": "Big US rounds",
+      "intro": "No large US software round in the window: the US is also in holiday mode. The only notable deal is in AI training data, a category that keeps raising as labs need speech, video and robotics data; the year's biggest AI checks (Ramp, Databricks, Cyera) closed before Christmas.",
+      "items": [
+        {
+          "title": "Perit AI",
+          "amount": "$11M (≈ €9.4M)",
+          "stage": "Seed",
+          "country": "US (San Francisco)",
+          "investors": "Not disclosed (Y Combinator F26 company)",
+          "body": "Produces and licenses AI training data across speech, image, video and robotics; reports 4,000+ hours of audio delivered and 240 staff. Link: data for physical AI echoes Robbyant's $840M Series A in China this morning (see AI & software).",
+          "source": "Specter",
+          "announced": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "items": [
+        {
+          "title": "Sifted: European exits fell 21% in 2026, but sold for more",
+          "body": "Sifted counts 704 European startup exits in 2026 versus 894 in 2025, and maps the year's most active acquirers (names tagged include SAP, Cohere, Mistral, Legora, Factorial, Delivery Hero, Uber and Verdane). Why it matters: AI-native startups are now buyers too (Mistral, Legora, Factorial), which widens the exit route for Seed to Series B software.",
+          "url": "https://sifted.eu/articles/the-most-active-acquirers-of-european-startups-in-2026",
+          "source": "Sifted"
+        },
+        {
+          "title": "Data rooom: week 52 not out yet",
+          "body": "Les Pépites Tech has not yet published its French funding recap for the week of Dec 21; the charts stay on week 51."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "Microsoft puts GPT-6.3 Astra and Claude Opus 5.6 into Copilot",
+          "body": "Announced Dec 28: the models roll out across Microsoft 365 Copilot (Word, Excel, PowerPoint), Copilot Cowork, Copilot Studio, Foundry and GitHub Copilot; Opus 5.6 needs customers to authorize data retention, and Microsoft opened early access to OpenAI's GPT-Ada. Why it matters: enterprise buyers get frontier models inside tools they already pay for, which raises the bar for standalone AI apps.",
+          "url": "https://dataconomy.com/2026/12/28/microsoft-adds-latest-openai-and-anthropic-models-to-its",
+          "source": "Dataconomy"
+        },
+        {
+          "title": "Google blocks Gemini from breaking widely used cryptography",
+          "body": "From Dec 27, Gemini 4 Carbon and Neon refuse requests that would weaken widely used cryptography, and Google's prohibited use policy now says so, joining Anthropic and OpenAI. Defensive work (post-quantum porting, security reviews) stays allowed. Why it matters: AI is now a stated threat to encryption, which pulls forward post-quantum migration budgets.",
+          "url": "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography/",
+          "source": "SiliconANGLE"
+        },
+        {
+          "title": "Ant Group's Robbyant raises about $840M for robot AI models",
+          "body": "Ant Group's robotics unit closed a CNY 6B (≈ $840M) Series A to build embodied AI models (Dec 29). Why it matters: physical AI is drawing Series A checks the size of late-stage rounds, and the training data and simulation layers around it are where Europe can play.",
+          "url": "https://technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-million-in-series-a-funding/",
+          "source": "TechNode"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "“Dedicated cryptanalysis safeguards for Gemini” (Google DeepMind)",
+          "body": "Google's own explanation of what it now blocks and what stays allowed, useful background for any cybersecurity deal touching encryption or post-quantum migration.",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "source": "Google DeepMind"
+        },
+        {
+          "title": "“The most active acquirers of European startups in 2026” (Sifted)",
+          "body": "Who bought European startups this year and why fewer exits fetched more money: a quick map of likely buyers for 2027.",
+          "url": "https://sifted.eu/articles/the-most-active-acquirers-of-european-startups-in-2026",
+          "source": "Sifted"
+        }
+      ]
+    },
+    {
+      "key": "hiring",
+      "title": "They raised, they'll hire",
+      "intro": "Recently funded European startups with open business roles. Roles checked on Dec 29.",
+      "items": [
+        {
+          "title": "Fonio",
+          "amount": "~$30M (≈ €26M), reported",
+          "stage": "Not disclosed",
+          "country": "Austria (Vienna), also Barcelona, Munich, Warsaw and São Paulo",
+          "body": "AI phone and chat agents for small businesses; a round of nearly $30M was reported on Dec 21. Since the Dec 21 edition it has opened new go-to-market roles for France, Poland and Brazil, plus finance and growth leadership: 49 roles listed, 36 of them commercial.",
+          "roles": "Sales Development Representative France (Barcelona or Vienna), Sales Academy, 4-week SDR program (Vienna), Business Development Representative DACH (Vienna), Junior Customer Success Manager DACH (Vienna), Account Manager DACH (Vienna), Partnership Account Executive DACH (Vienna), Head of Partnerships (Vienna), Head of Growth (Vienna, Munich, Barcelona or London), SEO Manager (Vienna, Munich or Barcelona), Head of Finance (Vienna), Junior Financial Accountant (Vienna)",
+          "careers": "https://www.fonio.ai/en/careers/",
+          "url": "https://www.trendingtopics.eu/fonio-funding-round-30-million-dollars/",
+          "source": "Trending Topics",
+          "announced": "2026-12-21"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "The most active acquirers of European startups in 2026 (Sifted)",
+      "url": "https://sifted.eu/articles/the-most-active-acquirers-of-european-startups-in-2026"
+    },
+    {
+      "title": "Microsoft adds latest OpenAI and Anthropic models to its platforms (Dataconomy)",
+      "url": "https://dataconomy.com/2026/12/28/microsoft-adds-latest-openai-and-anthropic-models-to-its"
+    },
+    {
+      "title": "Google rolls out safeguards to stop Gemini from being used to break cryptography (SiliconANGLE)",
+      "url": "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography/"
+    },
+    {
+      "title": "Robbyant raises nearly $900M in Series A funding (TechNode)",
+      "url": "https://technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-million-in-series-a-funding/"
+    },
+    {
+      "title": "Oslo-based SomebodyMakeIt raises €570K (EU-Startups)",
+      "url": "https://www.eu-startups.com/2026/12/oslo-based-somebodymakeit-raises-e570k-in-total-funding-backed-by-angry-birds-peter-vesterbacka/"
+    },
+    {
+      "title": "Malmö-based Crowdster raises €1.68M (EU-Startups)",
+      "url": "https://www.eu-startups.com/2026/12/malmo-based-crowdster-raises-e1-68-million-to-take-its-real-estate-crowdlending-platform-across-europe"
+    },
+    {
+      "title": "European tech weekly recap: over €348.5M across 20+ deals (Tech.eu)",
+      "url": "https://tech.eu/2026/12/28/european-tech-weekly-recap-over-eur18b-invested-across-85-deals"
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini (Google DeepMind)",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+      "title": "Fonio careers",
+      "url": "https://www.fonio.ai/pt-br/careers/"
+    }
+  ]
+}
