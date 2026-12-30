@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-30",
+  "headline": "Another day with no new European VC round in software: Indra's sovereign AI arm buys Madrid's Graphext assets, MotorK raises €4.6M at a 53% discount to unlock EIB debt, and AWS brings OpenAI's Codex agents inside the AWS perimeter.",
+  "summary": "The holiday freeze holds for venture rounds (last European Seed to Series B software rounds Dec 22), so the day's news is consolidation and AI infrastructure: another AI data tool absorbed by an incumbent, and coding agents moving behind enterprise identity controls as gateway keys become an attack target. Viktor opened a new Operations role in Warsaw.",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "items": [
+        {
+          "title": "Incumbents keep absorbing AI data tooling, now in Spain",
+          "body": "IndraMind, Indra Group's sovereign AI unit, is buying the technology assets of Madrid's Graphext (no-code AI data analysis, 13,000+ users, €7M+ raised) on Dec 29, after SAP's exclusive talks for Pigment (Dec 23), Wolters Kluwer's Zeno deal (Dec 24) and Cohere closing Aleph Alpha (Dec 26). The asset-only structure suggests a soft landing rather than a premium exit. Worth digging: European AI data and analytics tools with sub-€10M raised and real usage, which defense, telco and public-sector groups now buy to build “sovereign AI” stacks."
+        },
+        {
+          "title": "Coding agents move behind enterprise identity, and gateway keys become the target",
+          "body": "AWS previewed Bedrock Managed Agents for OpenAI late on Dec 28: Codex's agent loop running on Bedrock with AWS IAM instead of OpenAI API keys, days after Microsoft put GPT-6.3 Astra and Claude Opus 5.6 into Copilot (Dec 28). On Dec 29, an attacker was reported to have stolen a company's LiteLLM master key and minted a $1M-budget virtual key with nine valid model-provider keys behind it. Worth digging: AI gateway, key and spend governance for European enterprises (who holds the model credentials, who caps spend), a natural add-on to the agent identity theme flagged Dec 27 and 28."
+        },
+        {
+          "title": "Late-stage software funding: listed small caps pay up for capital",
+          "body": "Milan's MotorK (dealer software, ~270 staff, listed in Amsterdam) priced a €4.625M reserved share issue at €1, about 53% below its Dec 23 close, mostly from investors linked to a director, to meet the condition for a €10M first tranche of a €40M EIB facility (Dec 29). It mirrors the year-end pattern of debt over equity seen with Kintai's €250M facility (Dec 24). Worth digging: public-market software small caps trading below private Series B valuations, and whether that compresses exit prices for vertical SaaS in 2027."
+        },
+        {
+          "title": "Holiday freeze: no European Seed to Series B software round for a week",
+          "body": "No European Seed to Series B software round was announced in the window; the last ones date back to Dec 22 (OASYS NOW, Audro). Expect the first real batch on Jan 5 to 7 as embargoes restart. Worth digging: use the quiet week to revisit December rounds with follow-on potential."
+        }
+      ]
+    },
+    {
+      "key": "eu",
+      "title": "Europe rounds",
+      "intro": "No new European Seed to Series B VC round in B2B software was announced between Dec 29, 9am and this morning. The only fresh software financing is a listed company's capital increase.",
+      "items": [
+        {
+          "title": "MotorK",
+          "amount": "€4.625M share issue, unlocks €10M EIB tranche",
+          "stage": "Other",
+          "country": "Italy (Milan)",
+          "investors": "Investors linked to director Roy Toren and Anfield Ltd; European Investment Bank (up to €40M debt)",
+          "body": "AI-enabled CRM and marketing software for car dealers and OEMs (SparK platform, 700+ customers using its AI agents). Shares issued at €1, about 53% below the Dec 23 close; the raise unlocks the first €10M of a €40M EIB facility for new AI products. Link: debt-heavy year-end financing, as with Kintai (Dec 24). Fit: vertical B2B SaaS, but a listed company raising at a steep discount, outside Seed to Series B.",
+          "url": "https://www.eu-startups.com/2026/12/milans-motork-announces-e4-625-million-share-issue-meets-key-condition-for-e10-million-first-tranche-of-eib-financing/",
+          "source": "EU-Startups",
+          "announced": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "items": [
+        {
+          "title": "Indra's IndraMind buys Graphext's technology assets",
+          "body": "The sovereign AI unit of Spain's Indra Group is acquiring Graphext's four products (Graphext, Datoflow, Datocat, Achent) and their IP to expand its agentic AI capabilities; terms undisclosed (Dec 29). Graphext, a no-code AI data analysis tool, had 13,000+ users and raised €7M+. Why it matters: defense and IT groups are now buyers for European AI data tools, often through asset deals.",
+          "url": "https://www.eu-startups.com/2026/12/indra-groups-indramind-to-acquire-madrid-based-graphexts-tech-assets-to-expand-its-agentic-ai-capabilities/",
+          "source": "EU-Startups"
+        },
+        {
+          "title": "EIB backs MotorK with up to €40M in venture debt",
+          "body": "Second EIB financing for MotorK after 2018, in three tranches for AI product development across Italy, Spain, Germany and France through 2030 (Dec 29). Why it matters: the EIB remains one of the few active growth lenders to European software over the holidays.",
+          "url": "https://www.eu-startups.com/2026/12/milans-motork-announces-e4-625-million-share-issue-meets-key-condition-for-e10-million-first-tranche-of-eib-financing/",
+          "source": "EU-Startups"
+        },
+        {
+          "title": "Data rooom: week 52 not out yet",
+          "body": "Les Pépites Tech has not yet published its recap for the week of Dec 21 (French startups' weekly total); the charts still end at week 51 (€33.8M)."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "AWS previews Bedrock Managed Agents for OpenAI",
+          "body": "OpenAI's Codex agent loop now runs as a managed Bedrock service in select regions: model calls and sessions stay on AWS, commands run on customer compute or AgentCore, and access uses AWS IAM instead of OpenAI keys; no extra fee during the preview (Dec 28). Why it matters: buying agents through the existing cloud contract removes a procurement hurdle and squeezes standalone agent-hosting startups.",
+          "url": "https://thenextweb.com/news/aws-bedrock-managed-agents-openai-codex-preview",
+          "source": "The Next Web"
+        },
+        {
+          "title": "Attacker mints a $1M LiteLLM key after a front-end breach",
+          "body": "Using a Next.js flaw, an attacker reached a company's Kubernetes cluster, took the LiteLLM master key from environment variables and created a virtual key with a $1M budget, with Anthropic, OpenAI, Gemini, Replicate and ElevenLabs keys behind it (Dec 29). Why it matters: AI gateways concentrate every model credential and budget in one place, a new security and FinOps problem for enterprises.",
+          "url": "https://aiweekly.co/alerts/attacker-mints-1m-litellm-virtual-key-via-react2shell-flaw",
+          "source": "The Hacker News via AI Weekly"
+        },
+        {
+          "title": "Anthropic removes a hidden device-check test from Claude Desktop",
+          "body": "Anthropic confirmed a December fraud-prevention test on under 10% of consumer Claude Desktop accounts that collected device identifiers (not chats) to catch account resellers, and said it deleted the data and removed the code after a researcher exposed the module (Dec 28 to 29). Why it matters: enterprise buyers will ask harder questions about what AI desktop clients collect, a tailwind for European privacy and endpoint-governance tools.",
+          "url": "https://bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "DeepSeek trains on Huawei Ascend as well as Nvidia",
+          "body": "DeepSeek says V4.1-Flash (released Dec 14) was trained jointly on Nvidia and Huawei Ascend 950DT chips, and Moonshot's Kimi runs inference on Ascend (Nikkei, Dec 29). Why it matters: after the US chip export law (Dec 28 edition), a credible non-Nvidia stack in China keeps open-weight model prices falling, which benefits European apps built on open models.",
+          "url": "https://aiweekly.co/alerts/deepseek-moonshot-tap-huawei-ascend-chips-to-cut-nvidia-reliance",
+          "source": "Nikkei via AI Weekly"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "“Can Europe's cloud startups win public contracts in 2027?” (EU-Startups)",
+          "body": "A review of 16 public cloud procurement lots in Germany, France, the Netherlands and EU institutions finds no confirmed direct startup win, only Mistral AI as a subcontractor to Proximus. Useful reality check on the “sovereign cloud” pitch in decks.",
+          "url": "https://www.eu-startups.com/2026/12/can-europes-cloud-startups-win-public-contracts-in-2027/",
+          "source": "EU-Startups"
+        },
+        {
+          "title": "“We dug, we pestered, we published: our favorite scoops of 2026” (TechCrunch)",
+          "body": "TechCrunch's year in scoops: a quick way to recap the biggest startup stories of 2026.",
+          "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+          "source": "TechCrunch"
+        }
+      ]
+    },
+    {
+      "key": "hiring",
+      "title": "They raised, they'll hire",
+      "intro": "Recently funded European startups with open business roles. Roles checked on Dec 30; few new postings this holiday week.",
+      "items": [
+        {
+          "title": "Viktor",
+          "amount": "$100M (≈ €86M)",
+          "stage": "Series B",
+          "country": "Poland (Warsaw), offices in Dublin and Munich",
+          "body": "AI coworker that works inside Slack and Teams; raised a $100M Series B at a $2B valuation on Dec 7.",
+          "roles": "Operations (Warsaw, new on Dec 28)",
+          "careers": "https://viktor.com/careers",
+          "url": "https://sifted.eu/articles/viktor-ai-startup-funding-round",
+          "source": "Sifted",
+          "announced": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Indra Group's IndraMind to acquire Madrid-based Graphext's tech assets (EU-Startups)",
+      "url": "https://www.eu-startups.com/2026/12/indra-groups-indramind-to-acquire-madrid-based-graphexts-tech-assets-to-expand-its-agentic-ai-capabilities/"
+    },
+    {
+      "title": "Milan's MotorK announces €4.625M share issue, meets key condition for €10M EIB tranche (EU-Startups)",
+      "url": "https://www.eu-startups.com/2026/12/milans-motork-announces-e4-625-million-share-issue-meets-key-condition-for-e10-million-first-tranche-of-eib-financing/"
+    },
+    {
+      "title": "AWS details its Codex-powered OpenAI agents, free during preview (The Next Web)",
+      "url": "https://thenextweb.com/news/aws-bedrock-managed-agents-openai-codex-preview"
+    },
+    {
+      "title": "Anthropic removes Claude app system scanner after backlash (BleepingComputer)",
+      "url": "https://bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash"
+    },
+    {
+      "title": "AI News, December 29, 2026 (AI Weekly)",
+      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-29"
+    },
+    {
+      "title": "Can Europe's cloud startups win public contracts in 2027? (EU-Startups)",
+      "url": "https://www.eu-startups.com/2026/12/can-europes-cloud-startups-win-public-contracts-in-2027/"
+    },
+    {
+      "title": "Our favorite scoops of 2026 (TechCrunch)",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+    },
+    {
+      "title": "Operations at Viktor (startup.jobs)",
+      "url": "https://startup.jobs/operations-viktor-com-11379398"
+    },
+    {
+      "title": "33.8 million euros raised by French startups, week 51, 2026 (Les Pépites Tech)",
+      "url": "https://lespepitestech.com/node/35886"
+    }
+  ]
+}
