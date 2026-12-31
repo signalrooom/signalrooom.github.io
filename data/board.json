@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "companies": [
+    {
+      "name": "Rerun",
+      "website": "https://www.rerun.io",
+      "what": "Open-source tooling and database to log, store and replay robot camera and sensor data",
+      "amount": "SEK 380M (≈ $36M), reported",
+      "stage": "Series A",
+      "date": "Dec 2026",
+      "sector": "AI & data",
+      "country": "Sweden (Stockholm)",
+      "careers": "https://www.linkedin.com/company/rerun-io/jobs/",
+      "verified": false,
+      "roles": ""
+    },
+    {
+      "name": "Yaarz",
+      "website": "https://www.yaarz.io",
+      "what": "SaaS platform for selling merchandise at live events and venues",
+      "amount": "$1.1M (≈ €950K)",
+      "stage": "Seed",
+      "date": "Dec 2026",
+      "sector": "B2B software",
+      "country": "France (Paris)",
+      "careers": "https://www.linkedin.com/company/yaarz/jobs/",
+      "verified": false,
+      "roles": ""
+    },
     {
       "name": "Petrichor",
       "website": "https://petrichor.ai",
@@ -555,9 +581,9 @@
       "date": "Dec 2026",
       "sector": "AI & software",
       "country": "UK (London)",
-      "careers": "https://modelml.com/careers",
+      "careers": "https://www.ycombinator.com/companies/model-ml/jobs",
       "verified": true,
-      "roles": "Strategic Account Executive (London, New York or Singapore)"
+      "roles": "Data, Strategy & Ops (London), Operations (London), Marketing Lead (London), Content Strategist (London), GTM Lead (New York), Growth (Singapore, Hong Kong, India, US or remote), Product Growth (New York or London)"
     },
     {
       "name": "Hiverge",

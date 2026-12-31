@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-31",
+  "headline": "New Year's Eve brings no new European Seed to Series B software round, but Stockholm's Rerun surfaces with a SEK 380M (~$36M) Series A for robotics data infrastructure, as Google discloses theft of Gemini 4 model code.",
+  "summary": "Physical AI data tooling is becoming a European category (Rerun after LatentWorlds), frontier labs are now targets themselves, and year-end capital keeps arriving as debt and PE rather than VC equity.",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "items": [
+        {
+          "title": "Physical AI's data layer is being built in Europe",
+          "body": "Breakit and Ventureburn reported on Dec 30 that Stockholm's Rerun raised SEK 380M (~$36M) led by Spark Capital at ~$185M valuation (Specter dates the round Dec 15). It follows Delft's LatentWorlds, which raised a $31M seed led by Northzone on Dec 10 for the same problem: collecting, storing and replaying robot sensor data. Worth digging: the next layer up (robot evaluation, simulation, fleet data ops) and DACH industrial automation teams around Munich that will buy this tooling, a natural angle for European B2B investors."
+        },
+        {
+          "title": "Frontier labs are now the target, not just the tool",
+          "body": "Alphabet filed an 8-K on Dec 29 saying an attacker copied Gemini 4 Hydrogen and Carbon code from a cloud test environment on Dec 24 and 25; Reuters reported on Dec 30 that Anthropic saw unsuccessful attempts around the same time. This adds to Mistral's Vibe sandbox intrusion (Dec 28) and the $1M LiteLLM key minted after a front-end breach (Dec 30). Worth digging: European security startups covering AI supply chains, model and code IP protection, and secrets management for AI gateways."
+        },
+        {
+          "title": "Year-end capital is debt and PE, not VC equity",
+          "body": "Orbit Capital closed its growth debt fund II at a €120M hard cap on Dec 30 (€3M to €15M tickets, post-Series A, CEE and DACH), Carlyle joined CVC in UK health software group System C the same day, and MotorK's €4.6M raise unlocked EIB debt (Dec 29). Oracle is also reportedly lining up ~$15.7B from Broadcom to finance OpenAI chips. Worth digging: which DACH software companies above €3M revenue now choose venture debt over a Series B, and at what terms."
+        },
+        {
+          "title": "Holiday freeze: nine days without a European software round",
+          "body": "No European Seed to Series B B2B software VC round has been announced since Dec 22; the only fresh software financing in the window is a ~$1.1M seed for Paris-based Yaarz (Specter, Dec 30). Worth digging: use the quiet week to map early-January announcements, typically embargoed rounds from mid-December closings."
+        }
+      ]
+    },
+    {
+      "key": "eu",
+      "title": "Europe rounds",
+      "intro": "No new European Seed to Series B VC round in B2B software was announced between Dec 30, 9am and this morning. One small Paris seed surfaced in Specter; Rerun's Series A, reported Dec 30, is dated Dec 15 in Specter and sits in VC & ecosystem.",
+      "items": [
+        {
+          "title": "Yaarz",
+          "amount": "$1.1M (≈ €950K)",
+          "stage": "Seed",
+          "country": "France (Paris)",
+          "investors": "Not disclosed",
+          "body": "SaaS platform that lets live events and venues sell merchandise (ordering, payments, logistics); founded 2024, ~15 staff. Fit: French B2B SaaS, but a very small round in events and retail tech.",
+          "source": "Specter",
+          "announced": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "items": [
+        {
+          "title": "Rerun reportedly raises SEK 380M (~$36M) led by Spark Capital",
+          "body": "Stockholm-based Rerun builds open-source tooling and a database to log, store and replay camera and sensor data for robots, drones and cars (SDK used by Hugging Face's LeRobot, Google, Meta, Nvidia). Series A with Costanoa, Point Nine, Seedcamp and Sunflower; valuation ~$185M, up more than 180%. First reported Dec 29 to 30; Specter dates the round Dec 15, so it is not listed as a fresh round.",
+          "url": "https://ventureburn.com/rerun-raises-36-million-for-robotics-physical-ai-data/",
+          "source": "Ventureburn"
+        },
+        {
+          "title": "Orbit Capital closes Growth Debt Fund II at €120M hard cap",
+          "body": "Prague and Warsaw-based Orbit beat its €100M target, backed by the EIF, Erste, PFR Ventures and Future Tech Poland. It lends €3M to €15M to post-Series A tech companies with €3M+ revenue and 30% growth in CEE and DACH, a direct alternative to Series B equity.",
+          "url": "https://www.eu-startups.com/2026/12/prague-based-orbit-capital-reaches-final-close-for-growth-debt-fund-ii-at-its-hard-cap-of-e120-million/",
+          "source": "EU-Startups"
+        },
+        {
+          "title": "Carlyle invests in UK health software group System C",
+          "body": "Carlyle brings debt and equity to System C (CareFlow, BadgerNet, Liquidlogic; social care software in 60% of UK councils), while CVC stays majority owner after six years. Terms undisclosed; the group is shifting toward AI after an acquisition-led build.",
+          "url": "https://www.eu-startups.com/2026/12/uk-based-system-c-brings-in-carlyle-as-investor-with-cvc-keeping-majority-stake/",
+          "source": "EU-Startups"
+        },
+        {
+          "title": "Data rooom: week 52 not out yet",
+          "body": "Les Pépites Tech has not published its recap for the week of Dec 21 yet; the last available week (Dec 14) totaled €33.8M, €31M of it Calcore."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "Google discloses theft of Gemini 4 model code; Anthropic reportedly also targeted",
+          "body": "Alphabet's Dec 29 8-K says an attacker used an employee credential to copy code for Gemini 4 Hydrogen and Carbon from a standalone test environment on Dec 24 and 25, with no sign of tampering or customer data access. Reuters reported Dec 30 that Anthropic saw unsuccessful attempts at the same time. Why it matters: model IP is now a top target, which pulls security budgets toward AI environments and credentials.",
+          "url": "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "Oracle reportedly lines up ~$15.7B from Broadcom to finance OpenAI chips",
+          "body": "CNBC reported on Dec 30 that Oracle is arranging up to ~$15.7B of financing tied to Broadcom-built OpenAI chips, after the WSJ reported Broadcom, Oracle and SpaceX tapping private credit for AI hardware. Why it matters: AI infrastructure is increasingly debt-financed, which raises the cost of a capex slowdown for the whole software stack.",
+          "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+          "source": "CNBC"
+        },
+        {
+          "title": "South Korea approves a KRW 4.6T plan for a private-led frontier AI company",
+          "body": "Seoul approved a KRW 4.645T plan to back a private-led frontier model company from 2027. Why it matters: another sovereign AI program, after Europe's own, that will buy compute and local enterprise tooling rather than US APIs alone.",
+          "url": "https://www.unite.ai/south-korea-approves-frontier-ai-plan-for-private-led-company/",
+          "source": "Unite.AI"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "20VC: 2027 predictions, the biggest acquisition and whether the IPO floodgates open",
+          "body": "Harry Stebbings' Dec 28 episode on what 2027 holds for exits and AI valuations; useful framing for year-start pipeline reviews.",
+          "url": "https://www.saasrise.com/podcasts/20vc/20vc-2027-predictions-biggest-acquisition-of-2027-will-ipo-floodgates-open-which",
+          "source": "20VC"
+        },
+        {
+          "title": "“Europe's tech leaders share their New Year's resolutions for 2027” (Sifted)",
+          "body": "Published this morning: founders and investors on delegation, focus and what to do with the time AI saves.",
+          "url": "https://sifted.eu/articles/europes-tech-leaders-share-their-new-years-resolutions-for-2027",
+          "source": "Sifted"
+        }
+      ]
+    },
+    {
+      "key": "hiring",
+      "title": "They raised, they'll hire",
+      "intro": "Recently funded European startups with open business roles. Roles checked on Dec 30 to 31; postings are thin over the holidays.",
+      "items": [
+        {
+          "title": "Model ML",
+          "amount": "$250M",
+          "stage": "Series B",
+          "country": "UK (London), offices in New York, Singapore and Hong Kong",
+          "body": "AI agents that build financial models, decks and documents for banks and advisory firms; raised $250M at a $1.5B valuation led by General Atlantic and QED on Dec 3, and has added business roles since.",
+          "roles": "Data, Strategy & Ops (London), Operations (London), Marketing Lead (London), Content Strategist (London), GTM Lead (New York), Growth (Singapore, Hong Kong, India, US or remote), Product Growth (New York or London)",
+          "careers": "https://www.ycombinator.com/companies/model-ml/jobs",
+          "url": "https://news.crunchbase.com/venture/biggest-startup-rounds-science-neurotech-model-ml-galvanize-therapeutics",
+          "source": "Crunchbase News",
+          "announced": "2026-12-03"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rerun Raises $36 Million Series A for Robotics and Physical AI Data Tools (Ventureburn)",
+      "url": "https://ventureburn.com/rerun-raises-36-million-for-robotics-physical-ai-data/"
+    },
+    {
+      "title": "Swedish robot stealth company Rerun raises SEK 380 million (Breakit)",
+      "url": "https://www.breakit.se/artikel/48388/svenska-robot-doldisen-rerun-tar-in-380-miljoner-kronor"
+    },
+    {
+      "title": "Orbit Capital reaches final close for Growth Debt Fund II at €120M (EU-Startups)",
+      "url": "https://www.eu-startups.com/2026/12/prague-based-orbit-capital-reaches-final-close-for-growth-debt-fund-ii-at-its-hard-cap-of-e120-million/"
+    },
+    {
+      "title": "System C brings in Carlyle as investor (EU-Startups)",
+      "url": "https://www.eu-startups.com/2026/12/uk-based-system-c-brings-in-carlyle-as-investor-with-cvc-keeping-majority-stake/"
+    },
+    {
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach (BleepingComputer)",
+      "url": "https://bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach"
+    },
+    {
+      "title": "Oracle and Broadcom financing for OpenAI chips (CNBC)",
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+    },
+    {
+      "title": "South Korea approves frontier AI plan (Unite.AI)",
+      "url": "https://www.unite.ai/south-korea-approves-frontier-ai-plan-for-private-led-company/"
+    },
+    {
+      "title": "33.8 million euros raised by French startups, week 51, 2026 (Les Pépites Tech)",
+      "url": "https://lespepitestech.com/blog/2026/12/21/338-millions-deuros-leves-par-les-startups-francaises-semaine-51-2026"
+    },
+    {
+      "title": "Europe's tech leaders share their New Year's resolutions for 2027 (Sifted)",
+      "url": "https://sifted.eu/articles/europes-tech-leaders-share-their-new-years-resolutions-for-2027"
+    },
+    {
+      "title": "Model ML jobs (Y Combinator)",
+      "url": "https://www.ycombinator.com/companies/model-ml/jobs"
+    }
+  ]
+}
