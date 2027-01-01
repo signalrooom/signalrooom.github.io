@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "companies": [
+    {
+      "name": "Arenko",
+      "website": "https://www.arenko.group",
+      "what": "Software to optimize battery storage and renewable assets with AI forecasting and automated trading",
+      "amount": "£3.24M (≈ €3.8M)",
+      "stage": "Not disclosed",
+      "date": "Dec 2026",
+      "sector": "Climate & energy software",
+      "country": "UK (London)",
+      "careers": "https://www.linkedin.com/company/arenko-cleantech/jobs/",
+      "verified": false,
+      "roles": ""
+    },
     {
       "name": "Rerun",
       "website": "https://www.rerun.io",
@@ -711,7 +724,7 @@
       "country": "Germany (Berlin)",
       "careers": "https://reonic.com/en-gb/about/jobs/",
       "verified": true,
-      "roles": "Founders Associate Marketing (Berlin), Venture Development Intern (Berlin), Go-to-Market AI & Data Intern (Berlin), GTM Academy (Berlin), Sales Development Representative France (Berlin), Technical Account Manager France (Berlin), Business Development Representative Germany (Berlin), Growth & Account Manager DACH (Berlin), Marketing Manager DACH (Berlin)"
+      "roles": "Founders Associate Marketing (Berlin), Go-to-Market AI & Data Intern (Berlin), Venture Development Intern, New Products (Berlin), GTM Academy (Berlin), Business Development Representative Germany (Berlin), Sales Development Representative France (Berlin), Growth & Account Manager DACH (Berlin), Technical Account Manager France (Berlin), Marketing Manager DACH (Berlin), Event & Community Manager (Berlin)"
     },
     {
       "name": "Miyon",
