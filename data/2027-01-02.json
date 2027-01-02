@@ -1,0 +1,146 @@
+{
+  "date": "2027-01-02",
+  "headline": "Still no new European software round on the second day of 2027: PitchBook puts 2026 US venture at a record $618.5B with 80% to AI, Zapier's breach shows automation workflows leaking API keys, and Brussels plans to reopen copyright rules for AI training.",
+  "summary": "A quiet Saturday with no fresh Seed to Series B software deal in Europe or a big US round in the window. The stories are capital concentration in US AI, a new breach surface in no-code automation, and a European push on AI training licenses; Dotfile and GoDutch are still hiring business profiles.",
+  "sections": [
+    {
+      "key": "signals",
+      "title": "What's emerging",
+      "items": [
+        {
+          "title": "Automation and agent plumbing is now the breach surface",
+          "body": "Zapier disclosed on Dec 31 (reported Jan 1) that an attacker used a staff Looker account from March to July 2026 to query customer records and Zap configurations, and warned that API keys pasted into workflow steps should be treated as exposed. It follows AI-run attacks reaching 50+ Chinese payment firms through their ERP and Mistral's Vibe sandbox intrusion (Dec 28 edition). Worth digging: secrets detection, non-human identity and credential rotation for automation and agent platforms, a category where Europe already has players such as GitGuardian."
+        },
+        {
+          "title": "Europe moves to price AI training data",
+          "body": "The FT reported on Jan 2 that the Commission plans a targeted copyright review to strengthen rights holders' bargaining power with AI labs, with Henna Virkkunen saying they “have to get fair compensation”; the CCIA warned of legal uncertainty for AI investment. No draft or timetable yet. Worth digging: content licensing marketplaces, data provenance and attribution tooling, and whether European applied AI startups trained on licensed or proprietary data gain a moat if the rules tighten."
+        },
+        {
+          "title": "US capital concentrates further, but the AI share is already peaking",
+          "body": "PitchBook's preliminary count (reported Jan 1) puts 2026 US venture at $618.5B, nearly double 2025, with 80% to AI, yet AI's share of Q4 deal value fell to 63% and LP commitments rose 60% into 14% fewer funds. Europe closed at €81B per Sifted (Dec 31). Worth digging: whether non-AI B2B software rounds get cheaper and easier to win in H1 2027 as capital crowds into megafunds and megarounds."
+        },
+        {
+          "title": "Holiday freeze: 11 days without a European software round",
+          "body": "No European Seed to Series B B2B software round has been announced since Dec 22; the only new entries this week were a filings-revealed top-up at Arenko (Dec 31) and an undisclosed seed at Virtuoptica (Jan 1). Worth digging: the first Monday of January (Jan 4) usually brings embargoed rounds signed in Q4, so watch Maddyness, Tech.eu and Les Pépites Tech's week 52 and week 53 recaps."
+        }
+      ]
+    },
+    {
+      "key": "vc",
+      "title": "VC & ecosystem",
+      "items": [
+        {
+          "title": "PitchBook: US startups raised a record $618.5B in 2026, 80% to AI",
+          "body": "Preliminary data: $618.5B vs $321.8B in 2025, about $494.8B to AI. Q4 deal value was $96.9B (down 4.2% on Q3), with Blue Origin's $10B about a tenth of it; Anthropic's IPO was 89% of global Q4 exit value. LPs committed $129.8B to US funds (up 60%) while fund count fell 14% to 928. Why it matters: fewer, bigger managers, and competition for AI deals stays fierce in 2027.",
+          "url": "https://thenextweb.com/news/us-startups-record-618-5-billion-2026-ai-80-percent-pitchbook",
+          "source": "The Next Web"
+        },
+        {
+          "title": "Data rooom: week 52 not out yet",
+          "body": "Les Pépites Tech has not published its week 52 recap of French rounds; the Data rooom stays on week 51 (Dec 14 to 20)."
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI & software",
+      "items": [
+        {
+          "title": "Zapier breach exposes customer records and workflow credentials",
+          "body": "A third party used a staff account's Looker access (Mar 30 to Jul 27, 2026) to query names, emails, password hashes, support tickets and Zap settings, including paused and deleted Zaps. Zapier asks customers to rotate any secret pasted into Webhooks, Code steps or URLs. Why it matters: automation and agent platforms hold customers' keys to every other SaaS, which makes secrets hygiene a board-level buying criterion.",
+          "url": "https://cybersecuritynews.com/zapier-data-breach/",
+          "source": "Cybersecurity News"
+        },
+        {
+          "title": "EU plans a copyright review for AI training licenses",
+          "body": "The Commission wants licensing models between AI developers and rights holders; tech lobby CCIA warns it could chill AI investment in Europe. Current rules are unchanged and no text exists yet. Why it matters: training data costs and compliance could become a line item for European model builders and applied AI startups alike.",
+          "url": "https://letsdatascience.com/news/eu-plans-copyright-review-for-ai-training-licensing-ft-repor-fd696d52",
+          "source": "Financial Times, via LDS"
+        }
+      ]
+    },
+    {
+      "key": "read",
+      "title": "Read & listen",
+      "items": [
+        {
+          "title": "Simon Willison: 2026 in LLMs",
+          "body": "His yearly review frames 2026 as the year of “tools in a loop”: agents that call tools repeatedly became the default way LLMs do real work. A good primer for diligence on any agentic product.",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+          "source": "simonwillison.net"
+        },
+        {
+          "title": "20VC: 2027 Predictions",
+          "body": "Harry Stebbings and co-hosts on the biggest acquisition of 2027, whether the IPO window opens, which SaaS category AI disrupts first and whether traditional SaaS survives agents.",
+          "url": "https://thetwentyminutevc.libsyn.com/20vc-2027-predictions-biggest-acquisition-of-2027-will-ipo-floodgates-open-which-mag-7-stock-to-buy-vs-short-which-major-tech-ceo-will-lose-their-job-in-2027",
+          "source": "20VC"
+        }
+      ]
+    },
+    {
+      "key": "hiring",
+      "title": "They raised, they'll hire",
+      "intro": "Recently funded European startups with open business roles. Roles checked on Jan 2.",
+      "items": [
+        {
+          "title": "Dotfile",
+          "amount": "$12M (≈ €10.3M)",
+          "stage": "Series A",
+          "country": "France (Paris), office in London",
+          "body": "AI agents that run KYB and AML checks for financial institutions; raised $12M on Dec 8.",
+          "roles": "Sales Development Representative (Paris), Account Executive (Paris), Account Executive (London), Sales Director EMEA (Paris), Growth Lead (Paris), Solutions Consultant (Paris), Product Director (Paris)",
+          "careers": "https://www.dotfile.com/careers",
+          "url": "https://www.maddyness.com/2026/12/08/dotfile-leve-12-millions-de-dollars-pour-automatiser-la-conformite-grace-a-lia/",
+          "source": "Maddyness",
+          "announced": "2026-12-08"
+        },
+        {
+          "title": "GoDutch",
+          "amount": "€12M+",
+          "stage": "Series A",
+          "country": "Netherlands (Amsterdam)",
+          "body": "Business account and finance tools with AI agents for SMBs; announced a €12M+ Series A on Dec 16.",
+          "roles": "GTM and Marketing Manager (Amsterdam, hybrid), PR & Communications Manager (Amsterdam)",
+          "careers": "https://godutch.teamtailor.com/jobs",
+          "url": "https://www.eu-startups.com/2026/12/amsterdams-godutch-raises-over-e12-million-in-series-a-including-over-e5-million-crowdfunded-in-24-hours/",
+          "source": "EU-Startups",
+          "announced": "2026-12-16"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "US startups raised a record $618.5B in 2026, 80% to AI (The Next Web, PitchBook data)",
+      "url": "https://thenextweb.com/news/us-startups-record-618-5-billion-2026-ai-80-percent-pitchbook"
+    },
+    {
+      "title": "Zapier Confirms Data Breach Affecting Customer Records and Automation Configurations (Cybersecurity News)",
+      "url": "https://cybersecuritynews.com/zapier-data-breach/"
+    },
+    {
+      "title": "EU plans copyright review for AI training licensing, FT reports (LDS)",
+      "url": "https://letsdatascience.com/news/eu-plans-copyright-review-for-ai-training-licensing-ft-repor-fd696d52"
+    },
+    {
+      "title": "2026 in LLMs (Simon Willison)",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+    },
+    {
+      "title": "20VC: 2027 Predictions",
+      "url": "https://thetwentyminutevc.libsyn.com/20vc-2027-predictions-biggest-acquisition-of-2027-will-ipo-floodgates-open-which-mag-7-stock-to-buy-vs-short-which-major-tech-ceo-will-lose-their-job-in-2027"
+    },
+    {
+      "title": "Dotfile raises $12M to automate compliance with AI (Maddyness)",
+      "url": "https://www.maddyness.com/2026/12/08/dotfile-leve-12-millions-de-dollars-pour-automatiser-la-conformite-grace-a-lia/"
+    },
+    {
+      "title": "Dotfile jobs (Built In)",
+      "url": "https://builtin.com/company/dotfile/jobs"
+    },
+    {
+      "title": "GoDutch raises over €12M in Series A (EU-Startups)",
+      "url": "https://www.eu-startups.com/2026/12/amsterdams-godutch-raises-over-e12-million-in-series-a-including-over-e5-million-crowdfunded-in-24-hours/"
+    }
+  ]
+}

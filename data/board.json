@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "companies": [
     {
       "name": "Arenko",
@@ -207,7 +207,7 @@
       "country": "Netherlands (Amsterdam)",
       "careers": "https://godutch.teamtailor.com/jobs",
       "verified": true,
-      "roles": "Founder's Associate Intern (Amsterdam), Operations Intern (Amsterdam), Growth Associate (Amsterdam), FP&A Associate (Amsterdam), Product Marketing Manager (Amsterdam), Customer Success Manager (Amsterdam), Sales Lead NL (Amsterdam), Partnerships Lead NL (Amsterdam), Product Manager (Amsterdam)"
+      "roles": "GTM and Marketing Manager (Amsterdam, hybrid), PR & Communications Manager (Amsterdam)"
     },
     {
       "name": "AI Clearing",
@@ -544,7 +544,7 @@
       "country": "France (Paris)",
       "careers": "https://www.dotfile.com/careers",
       "verified": true,
-      "roles": "Account Executive (Paris), Account Executive (London), Sales Development Representative (Paris), Growth Lead (Paris), Solutions Consultant (Paris), Product Director (Paris), Sales Director EMEA (Paris)"
+      "roles": "Sales Development Representative (Paris), Account Executive (Paris), Account Executive (London), Sales Director EMEA (Paris), Growth Lead (Paris), Solutions Consultant (Paris), Product Director (Paris)"
     },
     {
       "name": "Arondite",
